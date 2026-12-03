@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Creative Cut Content Studio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a studio's production board, terse and exact.
+   IDEA: the pinned month sheet on an editor's wall: status, 20 slots, proofs.
+   PICTURE: the calendar itself, with real cover proofs for every slot.
+   COLOUR and TYPE: Creative Cut ink #0a0a0c, paper, lime #c8f53c accent; Bebas Neue display + Inter.
+   LAYOUT: status band with the one action, findings strip, calendar grid of proofs, exports. */
+:root{color-scheme:light dark;--bg:light-dark(#f4f4f2,#0a0a0c);--ink:light-dark(#0a0a0c,#f4f4f2);--mute:light-dark(#5b5b60,#a2a2a8);--line:light-dark(#d9d9d4,#26262b);--card:light-dark(#fff,#141418);--lime:#c8f53c;--forest:#1d4228}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(24px,4vw,56px) max(5vw,16px)}.wrap{max-width:1240px;margin:0 auto}
+.top{background:#0a0a0c;color:#f4f4f2}
+h1{font:400 clamp(44px,7vw,84px)/.95 "Bebas Neue",Impact,sans-serif;margin:0;letter-spacing:.5px}
+h2{font:400 36px/1.05 "Bebas Neue",Impact,sans-serif;margin:0 0 14px}
+.row{display:flex;flex-wrap:wrap;gap:16px 32px;align-items:flex-end;justify-content:space-between}
+.meta{display:flex;flex-wrap:wrap;gap:8px 24px;margin-top:14px;color:#c9c9cf}
+.meta b{color:#fff;font-weight:600}
+.ok{display:inline-flex;align-items:center;gap:8px;background:var(--lime);color:#0a0a0c;font-weight:600;padding:4px 12px;border-radius:999px;font-size:14px}
+.run{display:flex;flex-direction:column;align-items:flex-start;gap:6px}
+button{font:600 17px Inter,sans-serif;min-height:48px;padding:0 24px;border-radius:10px;border:0;background:var(--lime);color:#0a0a0c;cursor:pointer}
+button:focus-visible,a:focus-visible{outline:3px solid #7aa7ff;outline-offset:2px}
+.run small{color:#a2a2a8;font-size:13px}
+.panel{display:none;margin-top:18px;background:#16161b;border:1px solid #2c2c33;border-radius:12px;padding:18px 20px;max-width:760px}
+.panel.on{display:block}.panel p{margin:0 0 10px}.panel code{white-space:nowrap;background:#0a0a0c;padding:2px 6px;border-radius:4px;color:var(--lime)}
+.ghost{background:transparent;color:#f4f4f2;border:1px solid #3a3a42;min-height:44px;font-size:15px}
+.find{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:0;border-top:1px solid var(--line)}
+.find div{padding:16px 18px 16px 0;border-bottom:1px solid var(--line)}
+.find strong{display:block;font:400 34px/1 "Bebas Neue",sans-serif;margin-bottom:4px}
+.find span{color:var(--mute);font-size:15px}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px}
+.filters button{min-height:40px;padding:0 14px;font-size:14px;background:var(--card);color:var(--ink);border:1px solid var(--line)}
+.filters button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.cal{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,220px),1fr));gap:18px}
+.slot{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;display:flex;flex-direction:column}
+.slot img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:top;display:block;background:#0a0a0c}
+.slot.story img{aspect-ratio:4/5}
+.slot .b{padding:12px 14px 14px;display:flex;flex-direction:column;gap:6px;flex:1}
+.d{display:flex;justify-content:space-between;gap:8px;font-size:13px;color:var(--mute);white-space:nowrap}
+.t{font-weight:600;font-size:15px;line-height:1.3}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;font-size:12px}
+.tags i{font-style:normal;border:1px solid var(--line);border-radius:999px;padding:2px 8px}
+.tags i.us{background:#1240e0;color:#fff;border-color:#1240e0}.tags i.in{background:var(--forest);color:#fff;border-color:var(--forest)}
+.tags i.tm{background:var(--lime);color:#0a0a0c;border-color:var(--lime)}
+.n{font-size:13px;color:var(--mute)}
+.ex{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:12px}
+.ex a{display:block;padding:14px 16px;border:1px solid var(--line);border-radius:10px;color:var(--ink);text-decoration:none;background:var(--card)}
+.ex a b{display:block}.ex a span{font-size:14px;color:var(--mute)}
+.ex a:hover{border-color:var(--ink)}
+footer{color:var(--mute);font-size:14px}
+@media(prefers-reduced-motion:no-preference){.slot{transition:transform .15s}.slot:hover{transform:translateY(-2px)}}
+</style></head><body>
+<header class="band top"><div class="wrap">
+ <div class="row">
+  <div><h1>Creative Cut Content Studio</h1>
+   <div class="meta"><span>Month <b>December 2026</b></span><span>Last run <b>3 Dec 2026</b></span><span class="ok">Complete · 20/20 pass QA</span><span>Not published: waiting for Hemant's review</span></div></div>
+  <div class="run"><button id="run" aria-expanded="false" aria-controls="how">Run Monthly Pack</button><small>Display-only here: shows how to start the real run</small></div>
+ </div>
+ <div class="panel" id="how" role="region" aria-label="How to run the monthly pack">
+  <p>This page cannot start runs. The real run is the manual scheduled task <b>"Creative Cut — Run Monthly Instagram Pack"</b> (<code>trig_019jCr6g6EXPoCUP1a3Pg4oz</code>). It has no schedule and only runs when you start it.</p>
+  <p>To start it, open your scheduled tasks on claude.ai/code and choose <b>Run now</b>, or ask Claude in any Claude Code session: <i>"fire the Creative Cut monthly pack task"</i>. It runs next month's pack. A month that is already complete is never overwritten: say "revision" to get a labelled <code>-r2</code> copy.</p>
+  <button class="ghost" id="copy">Copy the request</button> <span id="copied" class="n" aria-live="polite"></span>
+ </div>
+</div></header>
+
+<section class="band"><div class="wrap">
+ <h2>What the research found</h2>
+ <div class="find">
+  <div><strong>2,654 videos</strong><span>from 108 YouTube searches. 84 shortlisted and compared with each creator's usual numbers. 45 GitHub repos and 43 claims checked</span></div>
+  <div><strong>26× reach</strong><span>Claude/agentic titles: median 2,141 views/day vs 82 for pure craft tutorials (observed)</span></div>
+  <div><strong>106× normal</strong><span>Claude + Blender commercials tutorial vs its creator's baseline. Blender 5.3 overview hit 142×</span></div>
+  <div><strong>Hinglish gap</strong><span>"…kaise banaye" titles median 13,321 views/day. Hindi coverage of Adobe's Nov releases lags</span></div>
+  <div><strong>Saturated</strong><span>"INSANE" hype (47 titles), money claims (27), "AI will replace editors" debates</span></div>
+  <div><strong>Blocked</strong><span>Instagram and Insights (login/429), Adobe and blender.org pages (403). 2 unverifiable claims dropped</span></div>
+ </div>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+ <h2>December calendar</h2>
+ <div class="filters" role="group" aria-label="Filter calendar">
+  <button data-f="all" aria-pressed="true">All 20</button><button data-f="US" aria-pressed="false">US · English</button><button data-f="IN" aria-pressed="false">India · Hinglish</button>
+  <button data-f="Carousel" aria-pressed="false">Carousels</button><button data-f="Story" aria-pressed="false">Stories</button><button data-f="Static" aria-pressed="false">Static</button>
+ </div>
+ <div class="cal" id="cal"></div>
+ <p class="n">Previews show each post's first slide. Full slides, captions, alt text and editable sources are in the pack folders below.</p>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+ <h2>Exports</h2>
+ <div class="ex">
+  <a href="https://github.com/creativecutzzz-byte/Creativecut-crm/tree/claude/sharp-knuth-2x6s6x/content-studio/packs/2026-12"><b>December 2026 pack</b><span>All 20 posts: PNGs in slide order, post.html, captions, alt text, sticker guides</span></a>
+  <a href="https://github.com/creativecutzzz-byte/Creativecut-crm/blob/claude/sharp-knuth-2x6s6x/content-studio/packs/2026-12/plan/calendar.csv"><b>Editorial calendar</b><span>calendar.csv: dates, IST/ET times, market, timely flags</span></a>
+  <a href="https://github.com/creativecutzzz-byte/Creativecut-crm/blob/claude/sharp-knuth-2x6s6x/content-studio/packs/2026-12/research/summary.md"><b>Research summary</b><span>summary.md, claims.csv (43), sources.md, shortlist.csv</span></a>
+  <a href="https://github.com/creativecutzzz-byte/Creativecut-crm/blob/claude/sharp-knuth-2x6s6x/content-studio/packs/2026-12/README.md"><b>Review notes</b><span>6 checks to clear before publishing</span></a>
+ </div>
+ <p class="n">The zip (creative-cut-2026-12-content-pack.zip, 50 MB) is rebuilt with <code>run_month.py export 2026-12</code>. Links open the private GitHub repo.</p>
+</div></section>
+<footer class="band" style="padding-top:0"><div class="wrap">Creative Cut · creativecut.in · Updated by the monthly run. Last update 3 Dec 2026.</div></footer>
+<script>
+{
+const CAL=__CAL__;
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fmtDate=s=>{const [y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d).toLocaleDateString('en-US',{month:'short',day:'numeric'})};
+const cal=document.getElementById('cal');
+function render(f){
+ cal.innerHTML=CAL.filter(r=>f==='all'||r.market===f||r.format===f).map(r=>`
+ <article class="slot ${r.format.toLowerCase()}">
+  <img src="p/${esc(r.id)}.jpg" alt="First slide of ${esc(r.id)}: ${esc(r.title)}" loading="lazy">
+  <div class="b"><div class="d"><span>#${esc(r.order)} · ${esc(r.day)} ${esc(fmtDate(r.date))}</span><span>${esc(r.time_local)}</span></div>
+  <div class="t">${esc(r.id)} · ${esc(r.title)}</div>
+  <div class="n">${esc(r.format)} · ${esc(r.slides)} ${r.slides>1?'slides':'frame'} · ${esc(r.status)}</div>
+  <div class="tags"><i class="${r.market==='US'?'us':'in'}">${esc(r.market)} · ${esc(r.language)}</i>${r.timely.startsWith('yes')?'<i class="tm">Timely</i>':''}${r.supports?`<i>Supports ${esc(r.supports)}</i>`:''}</div></div>
+ </article>`).join('');
+}
+render('all');
+document.querySelectorAll('.filters button').forEach(b=>b.addEventListener('click',()=>{
+ document.querySelectorAll('.filters button').forEach(x=>x.setAttribute('aria-pressed',x===b));render(b.dataset.f);}));
+const run=document.getElementById('run'),how=document.getElementById('how');
+run.addEventListener('click',()=>{const on=how.classList.toggle('on');run.setAttribute('aria-expanded',on);});
+document.getElementById('copy').addEventListener('click',async()=>{
+ const t='Fire the scheduled task "Creative Cut — Run Monthly Instagram Pack" (trig_019jCr6g6EXPoCUP1a3Pg4oz).';
+ try{await navigator.clipboard.writeText(t);document.getElementById('copied').textContent='Copied';}catch(e){document.getElementById('copied').textContent=t;}
+});
+}
+</script></body></html>

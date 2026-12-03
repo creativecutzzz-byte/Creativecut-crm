@@ -1,0 +1,50 @@
+[
+ {
+  "at": "2026-12-03T08:30:08+00:00",
+  "event": "build",
+  "passed": 20,
+  "failed": 0,
+  "skipped": 0,
+  "counts": {
+   "carousel": 10,
+   "story": 5,
+   "static": 5
+  }
+ },
+ {
+  "at": "2026-12-03T08:30:33+00:00",
+  "event": "export",
+  "zip": "exports/creative-cut-2026-12-content-pack.zip",
+  "items": 20
+ },
+ {
+  "at": "2026-12-03T08:30:47+00:00",
+  "event": "build",
+  "passed": 1,
+  "failed": 0,
+  "skipped": 19,
+  "counts": {
+   "carousel": 10,
+   "story": 5,
+   "static": 5
+  }
+ },
+ {
+  "at": "2026-12-03T08:30:47+00:00",
+  "event": "build",
+  "passed": 0,
+  "failed": 0,
+  "skipped": 20,
+  "counts": {
+   "carousel": 10,
+   "story": 5,
+   "static": 5
+  }
+ },
+ {
+  "at": "2026-12-03T08:30:49+00:00",
+  "event": "export",
+  "zip": "exports/creative-cut-2026-12-content-pack.zip",
+  "items": 20
+ }
+]

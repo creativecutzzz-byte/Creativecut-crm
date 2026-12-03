@@ -1,0 +1,7 @@
+Slide 1: Cover: '5 expressions to ask AI for' with a 4-step check, for After Effects.
+Slide 2: Code card: wiggle(2, 30) for a hand-held shake and loopOut('cycle') to repeat keyframes, with an example prompt.
+Slide 3: Code card: valueAtTime(time - 0.1) on the Leader layer's position to follow with a delay for cascades.
+Slide 4: Code card: linear() mapping a 0 to 100 slider control to 0 to 360 degrees rotation.
+Slide 5: Code card: overshoot bounce expression using nearest keyframe velocity with amplitude, frequency and decay.
+Slide 6: Light checklist: have AI explain line by line, watch the error bar, scrub extreme frames, test a layer rename.
+Slide 7: Closing slide asking which expression breaks for you, with save and comment prompt.

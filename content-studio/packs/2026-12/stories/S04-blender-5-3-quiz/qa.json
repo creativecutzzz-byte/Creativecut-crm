@@ -1,0 +1,26 @@
+{
+ "post": "S04",
+ "format": "story",
+ "slides": 1,
+ "fonts": {
+  "bebas": true,
+  "satoshi": true,
+  "mono": true
+ },
+ "blocking": [],
+ "detail": [
+  {
+   "w": 1080,
+   "h": 1920,
+   "minCore": 44,
+   "minMeta": 24,
+   "fill": 55,
+   "issues": [],
+   "png_size": [
+    1080,
+    1920
+   ],
+   "file": "slide-01.png"
+  }
+ ]
+}

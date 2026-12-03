@@ -1,0 +1,69 @@
+{
+ "id": "P05",
+ "format": "static",
+ "language": "English",
+ "pillar": "Proof / portfolio",
+ "title": "43 projects across 7 kinds of work",
+ "tag": "Our work",
+ "top_right": "creativecut.in/work",
+ "slides": [
+  {
+   "layout": "point",
+   "kicker": "Since 2022 · 25+ brands & creators",
+   "headline": "<em>43</em> projects. 7 kinds of work.",
+   "hclass": "h3",
+   "visual": {
+    "type": "bars",
+    "items": [
+     {
+      "label": "Creator & social reels",
+      "pct": 100,
+      "display": "10"
+     },
+     {
+      "label": "Product & brand ads",
+      "pct": 90,
+      "display": "9"
+     },
+     {
+      "label": "SaaS & tech explainers",
+      "pct": 80,
+      "display": "8"
+     },
+     {
+      "label": "Real estate",
+      "pct": 50,
+      "display": "5"
+     },
+     {
+      "label": "Motion graphics",
+      "pct": 50,
+      "display": "5"
+     },
+     {
+      "label": "AI creatives",
+      "pct": 40,
+      "display": "4"
+     },
+     {
+      "label": "Events",
+      "pct": 20,
+      "display": "2"
+     }
+    ]
+   },
+   "source": "creativecut.in/work · portfolio counts"
+  }
+ ],
+ "caption": "43 projects, 25+ brands and creators, 7 kinds of work, all on one monthly plan: editing, motion graphics, ad creatives and AI-assisted content.\n\nSee the work: creativecut.in/work\n\n#videoproduction #motiongraphics #saasvideo #videoediting #creativecut",
+ "alt": [
+  "Bar chart poster of Creative Cut's 43 portfolio projects by type: creator reels 10, product and brand ads 9, SaaS explainers 8, real estate 5, motion graphics 5, AI creatives 4, events 2."
+ ],
+ "sources": [
+  {
+   "label": "Creative Cut — Our work (43 projects)",
+   "url": "https://creativecut.in/work"
+  }
+ ],
+ "market": "US"
+}

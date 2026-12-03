@@ -1,0 +1,214 @@
+{
+ "id": "C04",
+ "format": "carousel",
+ "language": "English",
+ "pillar": "Tested AI workflow / safety",
+ "title": "5 checks before you connect Claude to After Effects, Blender or Premiere",
+ "tag": "AI workflow · MCP",
+ "slides": [
+  {
+   "layout": "cover",
+   "kicker": "Claude + AE / Blender / Premiere",
+   "headline": "5 checks <em>before</em> you install",
+   "size": 176,
+   "sub": "MCP servers let AI drive your creative apps. Powerful, but that code runs on your machine, next to your client files."
+  },
+  {
+   "layout": "point",
+   "kicker": "MCP in 10 seconds",
+   "headline": "AI → bridge → your app",
+   "hclass": "h3",
+   "visual": {
+    "type": "flow",
+    "steps": [
+     {
+      "k": "AI",
+      "x": "Claude / any MCP client",
+      "y": "You type the prompt"
+     },
+     {
+      "k": "MCP",
+      "x": "MCP server (local)",
+      "y": "Runs on your machine via npx / uvx"
+     },
+     {
+      "k": "⇄",
+      "x": "Bridge add-on / panel",
+      "y": "AE panel, Blender add-on, Premiere extension"
+     },
+     {
+      "k": "APP",
+      "x": "After Effects · Blender · Premiere",
+      "y": "Layers, keyframes and files get edited",
+      "human": true
+     }
+    ]
+   },
+   "after": "Whatever you install gets <b>access to your project files</b>."
+  },
+  {
+   "layout": "point",
+   "kicker": "Real data · GitHub, Dec 3 2026",
+   "headline": "Popular repos, checked",
+   "hclass": "h3",
+   "visual": {
+    "type": "table",
+    "cols": [
+     "Repo",
+     "Stars",
+     "Last push",
+     "License"
+    ],
+    "mono_cols": [
+     1,
+     2,
+     3
+    ],
+    "rows": [
+     [
+      "ahujasid/mcp-for-blender",
+      "36.9k",
+      "3 Dec",
+      "GPL-3.0"
+     ],
+     [
+      "samuelgursky/davinci-resolve-mcp",
+      "4.6k",
+      "3 Dec",
+      "MIT"
+     ],
+     [
+      "hetpatel-11/Adobe_Premiere_Pro_MCP",
+      "975",
+      "28 Nov",
+      "MIT"
+     ],
+     [
+      "Dakkshin/after-effects-mcp",
+      "974",
+      "<span class=\"no\">1 Apr</span>",
+      "MIT"
+     ],
+     [
+      "kumoproductions/mcp-aftereffects",
+      "203",
+      "23 Oct",
+      "MIT"
+     ]
+    ]
+   },
+   "after": "Stars ≠ safety. This is an example, not a ranking.",
+   "source": "GitHub REST API search, Dec 3 2026"
+  },
+  {
+   "layout": "list",
+   "kicker": "Checks 1–2",
+   "headline": "Official repo? <em>Maintained?</em>",
+   "items": [
+    {
+     "t": "Install only from the official source",
+     "d": "Blender MCP has many forks and zip-download mirrors. The original README now points new installs to mcp-for-blender."
+    },
+    {
+     "t": "Check the last update",
+     "d": "AE 27 shipped in November 2026. A repo untouched since April needs testing on the new version before you trust it."
+    }
+   ]
+  },
+  {
+   "layout": "list",
+   "kicker": "Checks 3–4",
+   "headline": "License and <em>install script</em>",
+   "items": [
+    {
+     "t": "Read the license",
+     "d": "MIT and GPL are fine for personal use. Check the terms before bundling a tool into client deliverables."
+    },
+    {
+     "t": "Understand the install command",
+     "d": "npx/uvx downloads and runs code. Bridge panels ask for extension permissions. Know what's running."
+    }
+   ]
+  },
+  {
+   "layout": "point",
+   "theme": "paper",
+   "kicker": "Check 5 · the big one",
+   "headline": "Never test on a <em>client</em> file first",
+   "hclass": "h3",
+   "body": "Test on a duplicate project. Keep backups on. Review every change the AI makes, especially expressions and deletions.",
+   "after": "Adobe previewed its own <b>official local MCP</b> at MAX 2026 (timing unclear). Until then, use community servers carefully."
+  },
+  {
+   "layout": "cta",
+   "theme": "forest",
+   "kicker": "This month's test",
+   "headline": "Which MCP should I <em>test</em>?",
+   "visual": {
+    "type": "chips",
+    "items": [
+     {
+      "t": "Blender MCP",
+      "on": true
+     },
+     {
+      "t": "AE MCP"
+     },
+     {
+      "t": "Premiere MCP"
+     },
+     {
+      "t": "Resolve MCP"
+     }
+    ]
+   },
+   "action": "Save this + vote in the comments"
+  }
+ ],
+ "caption": "Tutorials on connecting Claude to After Effects, Blender and Premiere are everywhere right now (in our scan, one Claude + Blender video was running at 106× its creator's normal views per day).\n\nBefore you install an MCP server:\n1. Install only from the official repo (skip forks and zip mirrors)\n2. Check when it was last updated (AE 27 shipped in November)\n3. Read the license\n4. Understand the install command (npx/uvx runs code)\n5. Never test on a client file first: duplicate, back up, review every change\n\nRepo data: GitHub API, Dec 3 2026. Stars aren't proof of safety.\n\nWhich MCP should I test this month? 👇\n\n#aitools #aftereffects #blender3d #premierepro #claude #motiondesign #creativecut",
+ "alt": [
+  "Cover: '5 checks before you install' about connecting Claude to After Effects, Blender or Premiere via MCP.",
+  "Flow diagram: AI client, local MCP server, bridge add-on or panel, then the creative app where files are edited.",
+  "Table of five GitHub MCP repos with stars, last push date and license as of 3 December 2026; the After Effects one last updated 1 April is highlighted.",
+  "Checks 1 and 2: install only from the official source, and check when the repo was last updated.",
+  "Checks 3 and 4: read the license and understand the install command.",
+  "Light slide, check 5: never test first on a client file; note that Adobe previewed an official local MCP at MAX 2026.",
+  "Closing slide asking which MCP to test, with option chips."
+ ],
+ "sources": [
+  {
+   "label": "GitHub — ahujasid/mcp-for-blender",
+   "url": "https://github.com/ahujasid/mcp-for-blender"
+  },
+  {
+   "label": "Blender MCP README (new installs → mcp-for-blender)",
+   "url": "https://raw.githubusercontent.com/ahujasid/blender-mcp/HEAD/README.md"
+  },
+  {
+   "label": "GitHub — Dakkshin/after-effects-mcp",
+   "url": "https://github.com/Dakkshin/after-effects-mcp"
+  },
+  {
+   "label": "GitHub — kumoproductions/mcp-aftereffects",
+   "url": "https://github.com/kumoproductions/mcp-aftereffects"
+  },
+  {
+   "label": "GitHub — hetpatel-11/Adobe_Premiere_Pro_MCP",
+   "url": "https://github.com/hetpatel-11/Adobe_Premiere_Pro_MCP"
+  },
+  {
+   "label": "GitHub — samuelgursky/davinci-resolve-mcp",
+   "url": "https://github.com/samuelgursky/davinci-resolve-mcp"
+  },
+  {
+   "label": "cut.pro — Adobe MAX 2026: Premiere agent, local MCP",
+   "url": "https://cut.pro/en/blog/adobe-max-premiere-firefly-agents-mcp-2026"
+  },
+  {
+   "label": "Thomas Lundström — Claude + Blender for AI commercials (106× creator normal)",
+   "url": "https://www.youtube.com/watch?v=jc0Qh09Qrlo"
+  }
+ ],
+ "review_notes": "GitHub numbers are a snapshot from 3 Dec 2026; refresh with scripts in research/ before publishing. Adobe local MCP timing is reported by third parties only.",
+ "market": "US"
+}

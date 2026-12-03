@@ -1,0 +1,13 @@
+Premiere 27 me Lumetri Color panel retire ho gaya aur Color Mode out of beta aa gaya.
+
+Short version:
+• Grading ab edit timeline ke bagal me (Color Mode)
+• Lumetri effect abhi bhi kaam karta hai, purane grades editable
+• Missing: RGB curves (ProVideo Coalition review)
+• Running Lumetri-heavy project? Adobe ki salah: 26.x me khatam karo
+
+Bonus: ab Live Ripple Edit off kar sakte ho, Enhance Audio ke naye controls, 8 naye effects.
+
+Color Mode me kya confuse kar raha hai? Comment karo, next breakdown unhi pe 👇
+
+#premierepro #videoediting #colorgrading #adobe #editingtips #creativecut

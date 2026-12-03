@@ -1,0 +1,6 @@
+Slide 1: Cover: 'Maine apna caption plugin kyun banaya', behind the scenes of Creative Captions for After Effects.
+Slide 2: Problem slide: most caption tools upload client footage to the cloud; Hinglish captions need manual fixing.
+Slide 3: Flow: select audio in After Effects, local speech model, word-level timing, styled editable caption layers.
+Slide 4: Specs table: 37+ styles, 22+ languages with English, Hindi and Hinglish on Basic, 24 sound effects on Pro, After Effects 2022+ on Windows and Mac, about 1 to 2 GB disk.
+Slide 5: Light honest-fit slide: not for After Effects older than 2022, not a mobile app, Mac needs Homebrew, whisper-cpp and ffmpeg.
+Slide 6: Closing slide: link in bio, tools.creativecut.in, 14-day money-back guarantee on first purchase.

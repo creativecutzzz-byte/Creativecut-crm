@@ -1,0 +1,41 @@
+{
+ "id": "S02",
+ "format": "story",
+ "language": "Hinglish",
+ "pillar": "Engagement / supports C03",
+ "supports": "C03",
+ "title": "Question box: Color Mode confusion",
+ "tag": "Ask me",
+ "top_right": "creativecut.in",
+ "slides": [
+  {
+   "layout": "quote",
+   "kicker": "Premiere 27 · Color Mode",
+   "text": "Color Mode me <em>sabse</em> confusing kya laga?",
+   "body": "Lumetri panel retire ho gaya. Aapke sawaal bhejo, next breakdown unhi pe banega.",
+   "size": 150,
+   "theme": ""
+  }
+ ],
+ "sticker": {
+  "type": "question",
+  "copy": "Color Mode me kya samajh nahi aaya?",
+  "placement": {
+   "x": 140,
+   "y": 1130,
+   "w": 800,
+   "h": 340
+  }
+ },
+ "caption": "Story only. Add an Instagram question sticker in the dashed area (guide.png). Use answers to script the follow-up to C03.",
+ "alt": [
+  "Dark story frame asking 'Color Mode me sabse confusing kya laga?' with space for a question sticker."
+ ],
+ "sources": [
+  {
+   "label": "ProVideo Coalition — Premiere 27 with Color Mode",
+   "url": "https://www.provideocoalition.com/adobe-ships-premiere-27-with-color-mode/"
+  }
+ ],
+ "market": "IN"
+}

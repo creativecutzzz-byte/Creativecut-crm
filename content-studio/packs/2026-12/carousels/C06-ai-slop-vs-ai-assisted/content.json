@@ -1,0 +1,126 @@
+{
+ "id": "C06",
+ "format": "carousel",
+ "language": "English",
+ "pillar": "Point of view / client trust",
+ "title": "Your audience can spot AI slop. Here's where AI belongs in your video.",
+ "tag": "For brands & SaaS teams",
+ "slides": [
+  {
+   "layout": "cover",
+   "kicker": "For brands and SaaS teams",
+   "headline": "Your audience can spot <em>AI slop</em>",
+   "size": 176,
+   "sub": "Here's where AI genuinely improves a launch video, and where it quietly costs you trust."
+  },
+  {
+   "layout": "stat",
+   "kicker": "Sprout Social, 2026",
+   "value": "56%",
+   "headline": "of social users see AI slop often",
+   "body": "And half of Gen Z users say they've unfollowed or blocked a brand or creator over low-effort AI content.",
+   "source": "Sprout Social 2026 social media report (vendor research)"
+  },
+  {
+   "layout": "stat",
+   "kicker": "Animoto survey",
+   "value": "77.9%",
+   "size": 300,
+   "headline": "of consumers still trust videos with real people most",
+   "body": "Even as 84% of marketers say they use AI to make video.",
+   "source": "Animoto consumer survey on AI video (vendor research)"
+  },
+  {
+   "layout": "point",
+   "kicker": "The line we draw",
+   "headline": "Slop vs <em>assisted</em>",
+   "hclass": "h2",
+   "visual": {
+    "type": "split",
+    "left": {
+     "label": "Costs trust",
+     "items": [
+      "Fake faces and testimonials",
+      "Unlabeled AI voice-over",
+      "Generic AI b-roll that could be anyone's"
+     ]
+    },
+    "right": {
+     "label": "Improves the work",
+     "items": [
+      "Captions and transcripts",
+      "Audio cleanup, roto, resizing",
+      "Concept frames before the shoot"
+     ]
+    }
+   }
+  },
+  {
+   "layout": "list",
+   "kicker": "What stays human",
+   "headline": "The parts AI <em>doesn't</em> own",
+   "items": [
+    {
+     "t": "The story",
+     "d": "What your feature means to a real customer."
+    },
+    {
+     "t": "Timing and pacing",
+     "d": "Where the viewer needs a beat to understand the UI."
+    },
+    {
+     "t": "Taste and brand",
+     "d": "Whether it looks like you, not like a template."
+    },
+    {
+     "t": "Final review",
+     "d": "A person signs off every frame you publish."
+    }
+   ]
+  },
+  {
+   "layout": "stat",
+   "theme": "paper",
+   "kicker": "Top grievance",
+   "value": "28%",
+   "size": 300,
+   "headline": "say the worst offense is <em>unlabeled</em> AI",
+   "body": "So when we use AI on your project, we tell you where and why.",
+   "source": "Sprout Social 2026"
+  },
+  {
+   "layout": "cta",
+   "theme": "forest",
+   "kicker": "Launching something?",
+   "headline": "Get a free <em>15-second</em> teaser",
+   "body": "Send your product link. We'll animate one product screen, yours to keep whether or not we work together.",
+   "action": "DM us “teaser”"
+  }
+ ],
+ "caption": "AI is in every editing tool now, and audiences have noticed. In Sprout Social's 2026 report, 56% of users said they see AI slop often or very often, and the top grievance was AI content posted without a label.\n\nOur line:\n✕ Fake faces, unlabeled AI voice, generic AI b-roll\n✓ Captions, cleanup, resizing, concept frames\n\nStory, timing, taste and final review stay human, and we tell clients where AI was used.\n\nLaunching a feature? DM us “teaser” for a free 15-second motion teaser of one product screen.\n\nSources: Sprout Social 2026 social media report; Animoto AI video survey (both vendor research).\n\n#saasmarketing #videomarketing #motiondesign #productmarketing #aiworkflow #creativecut",
+ "alt": [
+  "Cover: 'Your audience can spot AI slop' for brands and SaaS teams.",
+  "Stat 56%: share of social users who see AI slop often, per Sprout Social 2026; half of Gen Z unfollowed or blocked a brand over it.",
+  "Stat 77.9%: consumers who still trust videos with real people most, per Animoto, while 84% of marketers use AI for video.",
+  "Comparison: what costs trust (fake faces, unlabeled AI voice, generic AI b-roll) versus what improves work (captions, cleanup, concept frames).",
+  "What stays human: story, timing and pacing, taste and brand, final review.",
+  "Light slide stat 28%: top grievance is unlabeled AI; we tell clients where AI is used.",
+  "Closing offer: free 15-second teaser of one product screen; DM 'teaser'."
+ ],
+ "sources": [
+  {
+   "label": "Sprout Social — Less slop, more intention: 2026 on social",
+   "url": "https://sproutsocial.substack.com/p/less-slop-more-intention-how-2026"
+  },
+  {
+   "label": "Animoto — What consumers think about AI-generated video",
+   "url": "https://animoto.com/blog/news/what-people-think-about-ai-video"
+  },
+  {
+   "label": "Creative Cut playbook — free teaser offer",
+   "url": "playbook/09-marketing-content-and-ads.md"
+  }
+ ],
+ "review_notes": "Stats are vendor research and labeled as such. Free teaser offer comes from the playbook; confirm capacity before publishing.",
+ "market": "US"
+}

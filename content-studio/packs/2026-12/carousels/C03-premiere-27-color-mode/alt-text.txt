@@ -1,0 +1,7 @@
+Slide 1: Cover: 'Lumetri panel retire ho gaya. Ab kya?' about Premiere 27 Color Mode.
+Slide 2: Diagram of a Premiere timeline in Color Mode with graded A-cam and B-cam clips; text says Lumetri panel retired but Lumetri effect remains.
+Slide 3: Before and after comparison: Premiere 26.x with Lumetri panel versus 27.0 with Color Mode workspace.
+Slide 4: List of what's missing: RGB curves, pen tablet sensitivity (user report), not a full Resolve replacement.
+Slide 5: Light slide with the safe upgrade rule: finish Lumetri-heavy projects in 26.x first.
+Slide 6: Other 27.0 changes: Enhance Audio controls, option to turn off Live Ripple Edit, 8 new effects, faster AI on NVIDIA RTX.
+Slide 7: Closing slide asking what's confusing about Color Mode, with a comment prompt.

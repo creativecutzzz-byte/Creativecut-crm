@@ -1,0 +1,7 @@
+Slide 1: Cover: '5 updates motion designers will use' for Blender 5.3.
+Slide 2: Feature 1: native Gaussian splats import and render, used as a scanned backdrop for product shots.
+Slide 3: Feature 2: DLSS viewport denoiser for Cycles on NVIDIA GPUs.
+Slide 4: Features 3 to 5: Video Sequencer ripple editing with OpenTimelineIO, built-in Loop Tools, Vulkan default.
+Slide 5: Light slide: finish running client projects in the version you started; install new versions separately.
+Slide 6: Test plan flow: scan a location, import splat in Blender 5.3, add product and lighting, render and note time.
+Slide 7: Closing slide: which feature will you try first; official overview video ran 142 times Blender's normal views.

@@ -1,0 +1,6 @@
+Slide 1: Cover: 'Shipped a feature? Don't post a screenshot' for SaaS teams.
+Slide 2: Storyboard timeline diagram of a 30-second launch video split into six numbered frames with hook, result and CTA text marks.
+Slide 3: Frames 1 to 3: hook in the customer's words, the screenshot unfreezes, zoom to one action.
+Slide 4: Frames 4 to 6: result state with measured numbers only, who it's for, logo and one CTA.
+Slide 5: Bar diagram of cut-downs: 30-second launch video, 15 to 20 second reel, 15-second ad, 6-second bumper.
+Slide 6: Closing offer: free 15-second teaser; DM 'teaser'.

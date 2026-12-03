@@ -1,0 +1,28 @@
+{
+ "id": "P02",
+ "format": "static",
+ "language": "English",
+ "pillar": "Point of view",
+ "title": "AI can cut the silences. It can't find the story.",
+ "tag": "Point of view",
+ "slides": [
+  {
+   "layout": "quote",
+   "kicker": "Editing in 2026",
+   "text": "AI can cut the silences. <em>It can't find the story.</em>",
+   "size": 150,
+   "body": "Tools now remove silences and bad takes automatically. Deciding what the video is actually about is still the job."
+  }
+ ],
+ "caption": "Silence removal, bad-take detection, auto reframe: the mechanical part of editing is getting automated fast (one AutoCut silence-removal tutorial in our December scan was pulling ~21,000 views a day).\n\nGood. That leaves more time for the part that matters: deciding what the video is about, what to cut, and when the viewer needs a beat.\n\nAgree or disagree? 👇\n\n#videoediting #editing #aiworkflow #storytelling #creativecut",
+ "alt": [
+  "Bold typographic poster: 'AI can cut the silences. It can't find the story.' with a line about deciding what the video is about."
+ ],
+ "sources": [
+  {
+   "label": "Jon Law — AutoCut silence removal tutorial (21k views/day)",
+   "url": "https://www.youtube.com/watch?v=fVyhKfEUF8w"
+  }
+ ],
+ "market": "US"
+}

@@ -1,0 +1,104 @@
+{
+ "post": "C02",
+ "format": "carousel",
+ "slides": 7,
+ "fonts": {
+  "bebas": true,
+  "satoshi": true,
+  "mono": true
+ },
+ "blocking": [],
+ "detail": [
+  {
+   "w": 1080,
+   "h": 1350,
+   "minCore": 44,
+   "minMeta": 24,
+   "fill": 83,
+   "issues": [],
+   "png_size": [
+    1080,
+    1350
+   ],
+   "file": "slide-01.png"
+  },
+  {
+   "w": 1080,
+   "h": 1350,
+   "minCore": 30,
+   "minMeta": 22,
+   "fill": 80,
+   "issues": [],
+   "png_size": [
+    1080,
+    1350
+   ],
+   "file": "slide-02.png"
+  },
+  {
+   "w": 1080,
+   "h": 1350,
+   "minCore": 42,
+   "minMeta": 20,
+   "fill": 90,
+   "issues": [],
+   "png_size": [
+    1080,
+    1350
+   ],
+   "file": "slide-03.png"
+  },
+  {
+   "w": 1080,
+   "h": 1350,
+   "minCore": 42,
+   "minMeta": 24,
+   "fill": 57,
+   "issues": [],
+   "png_size": [
+    1080,
+    1350
+   ],
+   "file": "slide-04.png"
+  },
+  {
+   "w": 1080,
+   "h": 1350,
+   "minCore": 34,
+   "minMeta": 22,
+   "fill": 66,
+   "issues": [],
+   "png_size": [
+    1080,
+    1350
+   ],
+   "file": "slide-05.png"
+  },
+  {
+   "w": 1080,
+   "h": 1350,
+   "minCore": 34,
+   "minMeta": 22,
+   "fill": 80,
+   "issues": [],
+   "png_size": [
+    1080,
+    1350
+   ],
+   "file": "slide-06.png"
+  },
+  {
+   "w": 1080,
+   "h": 1350,
+   "minCore": 36,
+   "minMeta": 24,
+   "fill": 74,
+   "issues": [],
+   "png_size": [
+    1080,
+    1350
+   ],
+   "file": "slide-07.png"
+  }
+ ]
+}

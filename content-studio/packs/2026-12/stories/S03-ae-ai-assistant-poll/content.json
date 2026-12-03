@@ -1,0 +1,45 @@
+{
+ "id": "S03",
+ "format": "story",
+ "language": "Hinglish",
+ "pillar": "Engagement / supports C02",
+ "supports": "C02",
+ "title": "Poll: tried the AE 27 AI Assistant?",
+ "tag": "Quick poll",
+ "top_right": "creativecut.in",
+ "slides": [
+  {
+   "layout": "quote",
+   "kicker": "After Effects 27",
+   "text": "AI Assistant <em>try</em> kiya?",
+   "body": "Takeaway: abhi beta hai, credits use karta hai, aur team plans pe admin enable karta hai. Access nahi dikh raha? Wahi reason ho sakta hai.",
+   "size": 170,
+   "theme": ""
+  }
+ ],
+ "sticker": {
+  "type": "poll",
+  "copy": "AE 27 AI Assistant?",
+  "options": [
+   "Haan, kaam ka hai",
+   "Abhi access nahi"
+  ],
+  "placement": {
+   "x": 140,
+   "y": 1160,
+   "w": 800,
+   "h": 300
+  }
+ },
+ "caption": "Story only. Add a poll sticker in the dashed area (guide.png). Results decide which AE test runs first (C02).",
+ "alt": [
+  "Dark story frame asking 'AI Assistant try kiya?' with a note that it is beta, uses credits and may need admin access; space for a poll sticker."
+ ],
+ "sources": [
+  {
+   "label": "Adobe Community — AE 27.0 AI Assistant",
+   "url": "https://community.adobe.com/announcements-527/new-in-ae-27-0-tidy-your-project-and-decode-expressions-with-the-after-effects-ai-assistant-1653284"
+  }
+ ],
+ "market": "IN"
+}

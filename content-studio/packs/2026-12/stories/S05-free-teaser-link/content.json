@@ -1,0 +1,43 @@
+{
+ "id": "S05",
+ "format": "story",
+ "language": "English",
+ "pillar": "Engagement / supports C08",
+ "supports": "C08",
+ "title": "Link: free 15-second teaser for SaaS teams",
+ "tag": "Free offer",
+ "top_right": "creativecut.in",
+ "slides": [
+  {
+   "layout": "quote",
+   "kicker": "For SaaS & AI teams",
+   "text": "Shipped a feature this month?",
+   "body": "We'll animate one of your product screens into a 15-second motion teaser. Free, and yours to keep.",
+   "size": 150,
+   "theme": "forest"
+  }
+ ],
+ "sticker": {
+  "type": "link",
+  "copy": "Get my free teaser",
+  "link": "https://creativecut.in",
+  "placement": {
+   "x": 240,
+   "y": 1220,
+   "w": 600,
+   "h": 160
+  }
+ },
+ "caption": "Story only. Add a link sticker in the dashed area (guide.png) pointing to the teaser landing page.",
+ "alt": [
+  "Dark green story frame: 'Shipped a feature this month?' offering a free 15-second motion teaser, with space for a link sticker."
+ ],
+ "sources": [
+  {
+   "label": "Creative Cut playbook — free teaser offer",
+   "url": "playbook/09-marketing-content-and-ads.md"
+  }
+ ],
+ "review_notes": "Confirm the link: playbook says ads go to the landing page, not the homepage. Replace https://creativecut.in with the teaser landing URL if different.",
+ "market": "US"
+}

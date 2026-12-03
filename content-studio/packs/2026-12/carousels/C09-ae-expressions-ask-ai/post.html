@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<title>C09 · 5 After Effects expressions to ask AI for, and how to check them</title>
+<!-- Editable source. Edit content.json (or the text below) and re-run: python3 scripts/build.py <post dir> -->
+<link rel="stylesheet" href="../../../../templates/base.css">
+</head><body class="noguide">
+
+
+
+
+
+
+<section class="slide  " data-slide="1" data-format="carousel">
+  <div class="grain"></div>
+  <div class="top"><span class="tag">After Effects · Expressions</span><span>01/07</span></div>
+  <div class="main ">
+  
+    <p class="kicker">AE 27 AI Assistant or any AI</p>
+    <h1 class="h1" style="font-size:196px">5 expressions to <em>ask AI</em> for</h1>
+    <p class="sub">Plus a 4-step check so a broken expression never reaches a client project. Save this one.</p>
+    
+  
+  </div>
+
+  
+  <div class="foot">
+    <div class="brand"><img src="../../../../assets/brand/mark.png" alt="">@ig_creativecut_</div>
+    <div class="swipe">SWIPE →</div>
+  </div>
+</section>
+
+<section class="slide  " data-slide="2" data-format="carousel">
+  <div class="grain"></div>
+  <div class="top"><span class="tag">After Effects · Expressions</span><span>02/07</span></div>
+  <div class="main ">
+  
+    <div class="num">01 + 02</div>
+    <p class="kicker">Loop and jitter</p>
+    <h2 class="h3">wiggle + loopOut</h2>
+    
+    <div style="margin-top:16px"><pre class="code"><span class="c">// moves up to 30px, 2 times a second</span>
+<span class="k">wiggle</span>(2, 30)
+
+<span class="c">// repeats keyframes (needs at least 2)</span>
+<span class="k">loopOut</span>(<span class="s">"cycle"</span>)</pre>
+  
+  </div>
+    <p class="body" style="margin-top:28px">Prompt: <b>“Subtle handheld shake on position, 2 per second, 30px.”</b></p>
+  
+  </div>
+
+  
+  <div class="foot">
+    <div class="brand"><img src="../../../../assets/brand/mark.png" alt="">@ig_creativecut_</div>
+    <div class="swipe">SWIPE →</div>
+  </div>
+</section>
+
+<section class="slide  " data-slide="3" data-format="carousel">
+  <div class="grain"></div>
+  <div class="top"><span class="tag">After Effects · Expressions</span><span>03/07</span></div>
+  <div class="main ">
+  
+    <div class="num">03</div>
+    <p class="kicker">Follow with a delay</p>
+    <h2 class="h3">Follow the leader</h2>
+    
+    <div style="margin-top:16px"><pre class="code"><span class="k">thisComp</span>.layer(<span class="s">"Leader"</span>)
+  .transform.position
+  .<span class="k">valueAtTime</span>(time - 0.1)</pre>
+  
+  </div>
+    <p class="body" style="margin-top:28px">Increase the delay per layer (0.1, 0.2, 0.3) and you have a cascade. Great for text reveals and UI cards.</p>
+  
+  </div>
+
+  
+  <div class="foot">
+    <div class="brand"><img src="../../../../assets/brand/mark.png" alt="">@ig_creativecut_</div>
+    <div class="swipe">SWIPE →</div>
+  </div>
+</section>
+
+<section class="slide  " data-slide="4" data-format="carousel">
+  <div class="grain"></div>
+  <div class="top"><span class="tag">After Effects · Expressions</span><span>04/07</span></div>
+  <div class="main ">
+  
+    <div class="num">04</div>
+    <p class="kicker">Slider → rotation</p>
+    <h2 class="h3"><em>Map</em> it with linear()</h2>
+    
+    <div style="margin-top:16px"><pre class="code">s = <span class="k">thisComp</span>.layer(<span class="s">"Ctrl"</span>)
+  .effect(<span class="s">"Slider Control"</span>)(<span class="s">"Slider"</span>);
+<span class="k">linear</span>(s, 0, 100, 0, 360)</pre>
+  
+  </div>
+    <p class="body" style="margin-top:28px">Slider 0–100 → rotation 0–360°. One control drives the rig. Perfect for client templates.</p>
+  
+  </div>
+
+  
+  <div class="foot">
+    <div class="brand"><img src="../../../../assets/brand/mark.png" alt="">@ig_creativecut_</div>
+    <div class="swipe">SWIPE →</div>
+  </div>
+</section>
+
+<section class="slide  " data-slide="5" data-format="carousel">
+  <div class="grain"></div>
+  <div class="top"><span class="tag">After Effects · Expressions</span><span>05/07</span></div>
+  <div class="main ">
+  
+    
+    <p class="kicker">05 · Overshoot bounce</p>
+    <h2 class="h3"><em>Bounce</em> after a keyframe</h2>
+    
+    <div style="margin-top:16px"><pre class="code">n = 0;
+<span class="k">if</span> (numKeys > 0) {
+  n = nearestKey(time).index;
+  <span class="k">if</span> (key(n).time > time) n--;
+}
+<span class="k">if</span> (n == 0) { value } <span class="k">else</span> {
+  t = time - key(n).time;
+  d = thisComp.frameDuration / 10;
+  v = velocityAtTime(key(n).time - d);
+  value + v * 0.05 *
+    Math.sin(4 * t * 2 * Math.PI) /
+    Math.exp(6 * t);
+}</pre>
+  
+  </div>
+    <p class="body" style="margin-top:28px">0.05 = amplitude, 4 = frequency, 6 = decay. Tweak only these.</p>
+  
+  </div>
+
+  
+  <div class="foot">
+    <div class="brand"><img src="../../../../assets/brand/mark.png" alt="">@ig_creativecut_</div>
+    <div class="swipe">SWIPE →</div>
+  </div>
+</section>
+
+<section class="slide  paper" data-slide="6" data-format="carousel">
+  <div class="grain"></div>
+  <div class="top"><span class="tag">After Effects · Expressions</span><span>06/07</span></div>
+  <div class="main ">
+  
+    <p class="kicker">Before you paste</p>
+    <h2 class="h3">The 4-step <em>check</em></h2>
+    <ul class="list "><li><span class="i">1</span><span><span class="t">Have AI explain it line by line</span><span class="d">AE 27's assistant reads expressions back in plain language.</span></span></li><li><span class="i">2</span><span><span class="t">Watch the error bar</span><span class="d">A yellow warning means something broke. Ask the assistant to explain the error.</span></span></li><li><span class="i">3</span><span><span class="t">Scrub the extreme frames</span><span class="d">First frame, right after a keyframe, and the last frame.</span></span></li><li><span class="i">4</span><span><span class="t">Rename-a-layer test</span><span class="d">Rename the layer: the expression shouldn't break (AE 27 can update references).</span></span></li></ul>
+  
+  </div>
+
+  
+  <div class="foot">
+    <div class="brand"><img src="../../../../assets/brand/mark.png" alt="">@ig_creativecut_</div>
+    <div class="swipe">SWIPE →</div>
+  </div>
+</section>
+
+<section class="slide  forest" data-slide="7" data-format="carousel">
+  <div class="grain"></div>
+  <div class="top"><span class="tag">After Effects · Expressions</span><span>07/07</span></div>
+  <div class="main ">
+  
+    <p class="kicker">Next</p>
+    <h2 class="cta-h">Which expression <em>breaks</em> on you?</h2>
+    <p class="body">Send it in the comments and I'll fix it in a follow-up post.</p>
+    
+    <span class="cta">Save + comment</span>
+  
+  </div>
+
+  
+  <div class="foot">
+    <div class="brand"><img src="../../../../assets/brand/mark.png" alt="">@ig_creativecut_</div>
+    
+  </div>
+</section>
+
+</body></html>

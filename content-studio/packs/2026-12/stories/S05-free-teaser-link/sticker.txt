@@ -1,0 +1,4 @@
+Sticker type: link
+Copy: Get my free teaser
+Placement: x=240 y=1220 w=600 h=160 px on the 1080x1920 frame (see guide.png)
+Link: https://creativecut.in

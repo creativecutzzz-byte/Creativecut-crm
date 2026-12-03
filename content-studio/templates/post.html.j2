@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<title>{{ post.id }} · {{ post.title }}</title>
+<!-- Editable source. Edit content.json (or the text below) and re-run: python3 scripts/build.py <post dir> -->
+<link rel="stylesheet" href="{{ css }}">
+</head><body class="{{ 'noguide' if not guides else '' }}">
+{% macro foot(s, i, n) -%}
+  <div class="foot">
+    <div class="brand"><img src="{{ root }}/assets/brand/mark.png" alt="">@ig_creativecut_</div>
+    {% if s.source %}<div class="src">{{ s.source|safe }}</div>
+    {% elif post.format == 'carousel' and i < n %}<div class="swipe">SWIPE →</div>{% endif %}
+  </div>
+{%- endmacro %}
+{% macro top(s, i, n) -%}
+  <div class="top"><span class="tag">{{ s.tag or post.tag }}</span><span>{% if post.format == 'carousel' %}{{ '%02d'|format(i) }}/{{ '%02d'|format(n) }}{% else %}{{ post.top_right or 'creativecut.in' }}{% endif %}</span></div>
+{%- endmacro %}
+{% macro visual(v) -%}
+  {% if v.type == 'timeline' %}
+  <div class="ui"><div class="bar0"><i></i><i></i><i></i><span>{{ v.title }}</span></div>
+    <div class="tl"><div class="ruler">{% for r in v.ruler %}<span>{{ r }}</span>{% endfor %}</div>
+      {% for t in v.tracks %}<div class="trk"><b>{{ t.name }}</b><div class="lane">
+        {% for c in t.clips %}<div class="clip" style="left:{{ c.x }}%;width:{{ c.w }}%;background:{{ c.color or 'var(--lime)' }};{% if c.ink %}color:var(--paper){% endif %}">{{ c.label }}</div>{% endfor %}
+      </div></div>{% endfor %}
+      {% if v.playhead is defined %}<div class="playhead" style="left:calc(112px + (100% - 132px) * {{ v.playhead }} / 100)"></div>{% endif %}
+    </div></div>
+    {% if v.legend %}<div class="legend">{% for l in v.legend %}<span><i style="background:{{ l.color }}"></i>{{ l.label }}</span>{% endfor %}</div>{% endif %}
+  {% elif v.type == 'layers' %}
+  <div class="ui"><div class="bar0"><i></i><i></i><i></i><span>{{ v.title }}</span></div>
+    <div class="layers">{% for r in v.rows %}<div class="row {{ 'on' if r.on }}"><span class="n">{{ loop.index }}</span><span>{{ r.name }}</span><span class="tagx">{{ r.tag }}</span></div>{% endfor %}</div></div>
+  {% elif v.type == 'flow' %}
+  <div class="flow">{% for st in v.steps %}<div class="step {{ 'human' if st.human }}"><div class="k">{{ st.k or loop.index }}</div><div><span class="x">{{ st.x|safe }}</span>{% if st.y %}<span class="y">{{ st.y|safe }}</span>{% endif %}</div></div>{% endfor %}</div>
+  {% if v.legend %}<div class="legend">{% for l in v.legend %}<span><i style="background:{{ l.color }}"></i>{{ l.label }}</span>{% endfor %}</div>{% endif %}
+  {% elif v.type == 'code' %}<pre class="code">{{ v.code|safe }}</pre>
+  {% elif v.type == 'chips' %}<div class="chips">{% for c in v['items'] %}<span class="chip {{ 'on' if c.on }}">{{ c.t }}</span>{% endfor %}</div>
+  {% elif v.type == 'split' %}
+  <div class="split"><div class="card lo"><h4>{{ v.left.label }}</h4>{% for p in v.left['items'] %}<p>{{ p|safe }}</p>{% endfor %}</div>
+    <div class="card hi"><h4>{{ v.right.label }}</h4>{% for p in v.right['items'] %}<p>{{ p|safe }}</p>{% endfor %}</div></div>
+  {% elif v.type == 'bars' %}
+  <div class="bars">{% for b in v['items'] %}<div class="bar"><span class="l">{{ b.label|safe }}</span><div class="track"><div class="fill {{ 'dim' if b.dim }}" style="width:{{ b.pct }}%">{{ b.display }}</div></div></div>{% endfor %}</div>
+  {% elif v.type == 'table' %}
+  <table class="t"><tr>{% for c in v.cols %}<th>{{ c }}</th>{% endfor %}</tr>
+    {% for r in v.rows %}<tr>{% for c in r %}<td class="{{ v.mono_cols and loop.index0 in v.mono_cols and 'mono' }}">{{ c|safe }}</td>{% endfor %}</tr>{% endfor %}</table>
+  {% elif v.type == 'card' %}<div class="card {{ 'hi' if v.hi }}">{{ v.html|safe }}</div>
+  {% endif %}
+  {% if v.label %}<div style="margin-top:18px"><span class="badge">{{ v.label }}</span></div>{% endif %}
+{%- endmacro %}
+
+{% set n = post.slides|length %}
+{% for s in post.slides %}{% set i = loop.index %}
+<section class="slide {{ post.format == 'story' and 'story' or '' }} {{ s.theme or '' }}" data-slide="{{ i }}" data-format="{{ post.format }}"{% if post.sticker %} data-sz="{{ post.sticker.placement.x }},{{ post.sticker.placement.y }},{{ post.sticker.placement.w }},{{ post.sticker.placement.h }}"{% endif %}>
+  <div class="grain"></div>
+  {{ top(s, i, n) }}
+  <div class="main {{ s.align or '' }}">
+  {% if s.layout == 'cover' %}
+    {% if s.kicker %}<p class="kicker">{{ s.kicker|safe }}</p>{% endif %}
+    <h1 class="h1" style="{% if s.size %}font-size:{{ s.size }}px{% endif %}">{{ s.headline|safe }}</h1>
+    {% if s.sub %}<p class="sub">{{ s.sub|safe }}</p>{% endif %}
+    {% if s.visual %}<div style="margin-top:48px">{{ visual(s.visual) }}</div>{% endif %}
+  {% elif s.layout == 'point' %}
+    {% if s.num %}<div class="num">{{ s.num }}</div>{% endif %}
+    {% if s.kicker %}<p class="kicker">{{ s.kicker|safe }}</p>{% endif %}
+    <h2 class="{{ s.hclass or 'h2' }}">{{ s.headline|safe }}</h2>
+    {% if s.body %}<p class="body">{{ s.body|safe }}</p>{% endif %}
+    {% if s.visual %}<div style="margin-top:16px">{{ visual(s.visual) }}</div>{% endif %}
+    {% if s.after %}<p class="body" style="margin-top:28px">{{ s.after|safe }}</p>{% endif %}
+  {% elif s.layout == 'list' %}
+    {% if s.kicker %}<p class="kicker">{{ s.kicker|safe }}</p>{% endif %}
+    <h2 class="{{ s.hclass or 'h3' }}">{{ s.headline|safe }}</h2>
+    <ul class="list {{ 'few' if s['items']|length <= 2 }}">{% for it in s['items'] %}<li><span class="i">{{ it.i or loop.index }}</span><span><span class="t">{{ it.t|safe }}</span>{% if it.d %}<span class="d">{{ it.d|safe }}</span>{% endif %}</span></li>{% endfor %}</ul>
+  {% elif s.layout == 'stat' %}
+    {% if s.kicker %}<p class="kicker">{{ s.kicker|safe }}</p>{% endif %}
+    <div class="stat" style="{% if s.size %}font-size:{{ s.size }}px{% endif %}">{{ s.value|safe }}</div>
+    <h2 class="h3">{{ s.headline|safe }}</h2>
+    {% if s.body %}<p class="body">{{ s.body|safe }}</p>{% endif %}
+    {% if s.visual %}<div style="margin-top:12px">{{ visual(s.visual) }}</div>{% endif %}
+  {% elif s.layout == 'quote' %}
+    {% if s.kicker %}<p class="kicker">{{ s.kicker|safe }}</p>{% endif %}
+    <p class="quote" style="{% if s.size %}font-size:{{ s.size }}px{% endif %}">{{ s.text|safe }}</p>
+    {% if s.body %}<p class="sub">{{ s.body|safe }}</p>{% endif %}
+    {% if s.visual %}<div style="margin-top:44px">{{ visual(s.visual) }}</div>{% endif %}
+  {% elif s.layout == 'cta' %}
+    {% if s.kicker %}<p class="kicker">{{ s.kicker|safe }}</p>{% endif %}
+    <h2 class="cta-h">{{ s.headline|safe }}</h2>
+    {% if s.body %}<p class="body">{{ s.body|safe }}</p>{% endif %}
+    {% if s.visual %}<div style="margin:12px 0 20px">{{ visual(s.visual) }}</div>{% endif %}
+    <span class="cta">{{ s.action|safe }}</span>
+  {% endif %}
+  </div>
+
+  {% if post.format == 'story' and post.sticker %}
+  <div class="guides">
+    <div class="safe" style="top:0;height:250px">IG UI · keep clear (250px)</div>
+    <div class="safe" style="bottom:0;height:340px">IG reply bar · keep clear (340px)</div>
+    {% set z = post.sticker.placement %}
+    <div class="sticker-zone" style="left:{{ z.x }}px;top:{{ z.y }}px;width:{{ z.w }}px;height:{{ z.h }}px">{{ post.sticker.type|upper }} STICKER<br>{{ post.sticker.copy }}</div>
+  </div>
+  {% endif %}
+  {{ foot(s, i, n) }}
+</section>
+{% endfor %}
+</body></html>

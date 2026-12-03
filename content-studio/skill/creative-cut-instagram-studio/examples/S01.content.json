@@ -1,0 +1,44 @@
+{
+ "id": "S01",
+ "format": "story",
+ "title": "Guess poll: what editors watched most",
+ "language": "Hinglish",
+ "pillar": "Engagement / supports C01",
+ "supports": "C01",
+ "tag": "Quick guess",
+ "top_right": "Results in the next post",
+ "slides": [
+  {
+   "layout": "quote",
+   "kicker": "2,654 videos · last 30 days",
+   "text": "Editors sabse zyada <em>kya</em> dekh rahe the?",
+   "size": 150,
+   "body": "Maine Premiere, After Effects, Blender aur AI ki 2,654 recent videos ka data nikala. Pehle aap guess karo 👇"
+  }
+ ],
+ "sticker": {
+  "type": "poll",
+  "copy": "Kiska median views/day zyada tha?",
+  "options": [
+   "AI / Claude workflows",
+   "Pure AE + Premiere craft"
+  ],
+  "placement": {
+   "x": 140,
+   "y": 1130,
+   "w": 800,
+   "h": 340
+  }
+ },
+ "caption": "Story only. Add the poll sticker in the dashed area (see guide.png). Reveal: AI/Claude-titled tutorials had ~26× the median views/day of craft tutorials without AI words (C01).",
+ "alt": [
+  "Dark story frame asking in large type 'Editors sabse zyada kya dekh rahe the?' with space for a poll sticker below."
+ ],
+ "sources": [
+  {
+   "label": "Creative Cut YouTube dataset",
+   "url": "research/raw/youtube.jsonl"
+  }
+ ],
+ "market": "IN"
+}

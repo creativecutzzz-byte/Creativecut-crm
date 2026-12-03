@@ -1,0 +1,26 @@
+{
+ "post": "P01",
+ "format": "static",
+ "slides": 1,
+ "fonts": {
+  "bebas": true,
+  "satoshi": true,
+  "mono": true
+ },
+ "blocking": [],
+ "detail": [
+  {
+   "w": 1080,
+   "h": 1350,
+   "minCore": 34,
+   "minMeta": 22,
+   "fill": 64,
+   "issues": [],
+   "png_size": [
+    1080,
+    1350
+   ],
+   "file": "slide-01.png"
+  }
+ ]
+}

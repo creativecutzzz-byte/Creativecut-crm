@@ -1,0 +1,156 @@
+{
+ "id": "C10",
+ "format": "carousel",
+ "language": "Hinglish",
+ "pillar": "Behind-the-scenes proof (own tool)",
+ "title": "Why I built my own After Effects caption plugin",
+ "tag": "Creative Captions · v0.9.9",
+ "slides": [
+  {
+   "layout": "cover",
+   "kicker": "Behind the scenes",
+   "headline": "Maine apna <em>caption plugin</em> kyun banaya",
+   "size": 168,
+   "sub": "Creative Cut ke kaam se nikla ek After Effects tool: Hindi, Hinglish aur English captions, bina footage upload kiye."
+  },
+  {
+   "layout": "point",
+   "kicker": "Problem",
+   "headline": "Client footage <em>upload</em> karna padta tha",
+   "hclass": "h3",
+   "body": "Zyada caption tools audio cloud pe bhejte hain. Client ka unreleased launch ya private interview? Wahan ye risk lena theek nahi lagta.",
+   "after": "Aur Hinglish captions ko har baar manually theek karna, alag sir-dard."
+  },
+  {
+   "layout": "point",
+   "kicker": "Kaise kaam karta hai",
+   "headline": "Sab kuch <em>local</em>",
+   "hclass": "h3",
+   "visual": {
+    "type": "flow",
+    "steps": [
+     {
+      "x": "AE me audio/clip select",
+      "y": "One click"
+     },
+     {
+      "x": "Speech model aapke computer pe",
+      "y": "Model sirf pehli baar download hota hai"
+     },
+     {
+      "x": "Word-level timing",
+      "y": "Har shabd apni timing pe"
+     },
+     {
+      "x": "Styled caption layers in AE",
+      "y": "Editable, on-brand, aapki comp me",
+      "human": true
+     }
+    ]
+   }
+  },
+  {
+   "layout": "point",
+   "kicker": "Specs",
+   "headline": "Kya milta hai",
+   "hclass": "h3",
+   "visual": {
+    "type": "table",
+    "cols": [
+     "",
+     ""
+    ],
+    "rows": [
+     [
+      "Styles",
+      "37+ caption styles"
+     ],
+     [
+      "Languages",
+      "22+ (Basic: English, Hindi, Hinglish)"
+     ],
+     [
+      "Sound FX",
+      "24 synced sounds (Pro)"
+     ],
+     [
+      "Works with",
+      "After Effects 2022+ · Windows & Mac"
+     ],
+     [
+      "Disk",
+      "~1 GB (up to 2 GB for larger models)"
+     ]
+    ]
+   },
+   "source": "tools.creativecut.in/captions · v0.9.9 (11 Nov 2026)"
+  },
+  {
+   "layout": "list",
+   "theme": "paper",
+   "kicker": "Honest fit check",
+   "headline": "Kiske liye <em>nahi</em> hai",
+   "items": [
+    {
+     "t": "AE 2022 se purana version",
+     "d": "Support nahi. Kuch per-word typography ke liye AE 24.3+ chahiye."
+    },
+    {
+     "t": "Sirf phone pe editing",
+     "d": "Ye After Effects plugin hai, mobile app nahi."
+    },
+    {
+     "t": "Mac pe setup",
+     "d": "Homebrew, whisper-cpp aur ffmpeg install karne padte hain."
+    }
+   ]
+  },
+  {
+   "layout": "cta",
+   "theme": "forest",
+   "kicker": "Try karna hai?",
+   "headline": "Link <em>bio</em> me",
+   "body": "First purchase pe 14-day money-back guarantee. Feature request ho to comment karo, roadmap me jayega.",
+   "action": "tools.creativecut.in",
+   "visual": {
+    "type": "chips",
+    "items": [
+     {
+      "t": "37+ styles",
+      "on": true
+     },
+     {
+      "t": "Hindi · Hinglish · English"
+     },
+     {
+      "t": "Runs locally"
+     },
+     {
+      "t": "AE 2022+"
+     }
+    ]
+   }
+  }
+ ],
+ "caption": "Creative Cut ke client kaam me ek problem baar-baar aati thi: captions ke liye footage cloud pe upload karna, aur Hinglish captions ko manually theek karna.\n\nIsliye Creative Captions banaya, ek After Effects plugin:\n• Speech → animated captions, one click\n• Transcription aapke computer pe hi (footage upload nahi hota)\n• Hindi, Hinglish, English (+22 languages in Pro)\n• 37+ styles, AE 2022+, Windows & Mac\n\nHonest note: AE 2022 se purane version pe nahi chalega, aur Mac pe thoda setup lagta hai.\n\nLink bio me: tools.creativecut.in\n\n#aftereffects #captions #hinglish #videoediting #motiondesign #creativecut",
+ "alt": [
+  "Cover: 'Maine apna caption plugin kyun banaya', behind the scenes of Creative Captions for After Effects.",
+  "Problem slide: most caption tools upload client footage to the cloud; Hinglish captions need manual fixing.",
+  "Flow: select audio in After Effects, local speech model, word-level timing, styled editable caption layers.",
+  "Specs table: 37+ styles, 22+ languages with English, Hindi and Hinglish on Basic, 24 sound effects on Pro, After Effects 2022+ on Windows and Mac, about 1 to 2 GB disk.",
+  "Light honest-fit slide: not for After Effects older than 2022, not a mobile app, Mac needs Homebrew, whisper-cpp and ffmpeg.",
+  "Closing slide: link in bio, tools.creativecut.in, 14-day money-back guarantee on first purchase."
+ ],
+ "sources": [
+  {
+   "label": "Creative Captions product page",
+   "url": "https://tools.creativecut.in/captions"
+  },
+  {
+   "label": "Creative Cut tools home (14-day guarantee)",
+   "url": "https://tools.creativecut.in"
+  }
+ ],
+ "review_notes": "All specs from Hemant's own product page (self-reported). The 'problem' slide describes a motivation inferred from the page's privacy claim; Hemant should confirm it matches why he built it. Prices intentionally left out because the page shows promotional pricing.",
+ "market": "IN"
+}

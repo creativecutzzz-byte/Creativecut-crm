@@ -1,0 +1,144 @@
+{
+ "id": "C05",
+ "format": "carousel",
+ "language": "English",
+ "pillar": "Motion breakdown (tool update)",
+ "title": "Blender 5.3: 5 updates motion designers will actually use",
+ "tag": "Blender 5.3 · Nov 2026",
+ "timely": true,
+ "slides": [
+  {
+   "layout": "cover",
+   "kicker": "Blender 5.3 · last release of 2026",
+   "headline": "5 updates <em>motion designers</em> will use",
+   "size": 160,
+   "sub": "Not all 100+ changes. Just the ones that save time on product shots, titles and client edits."
+  },
+  {
+   "layout": "point",
+   "num": "01",
+   "kicker": "Officially announced",
+   "headline": "Native <em>Gaussian splats</em>",
+   "hclass": "h2",
+   "body": "Import and render 3D Gaussian splats directly in Blender. Use case: a scanned real location as the backdrop for your product or title.",
+   "after": "<b>Note:</b> coverage says export isn't supported yet.",
+   "source": "Blender official announcement; GameFromScratch"
+  },
+  {
+   "layout": "point",
+   "num": "02",
+   "kicker": "Officially announced",
+   "headline": "<em>DLSS denoiser</em> in the viewport",
+   "hclass": "h2",
+   "body": "A DLSS denoiser for the Cycles viewport on NVIDIA GPUs. Lookdev and lighting previews clean up faster, long before the final render.",
+   "after": "Needs a recent NVIDIA driver (coverage cites 620+).",
+   "source": "Blender official announcement; Maverick Frame"
+  },
+  {
+   "layout": "list",
+   "kicker": "Reported in coverage",
+   "headline": "03–05: small but <em>useful</em>",
+   "items": [
+    {
+     "i": "03",
+     "t": "Video Sequencer ripple editing",
+     "d": "Plus initial OpenTimelineIO support, so edits move to other NLEs more easily."
+    },
+    {
+     "i": "04",
+     "t": "Loop Tools built in",
+     "d": "Three Loop Tools operators now live in Edit Mode, no add-on needed."
+    },
+    {
+     "i": "05",
+     "t": "Vulkan by default (Windows/Linux)",
+     "d": "New graphics backend. Test on older GPUs and report issues."
+    }
+   ],
+   "source": "GameFromScratch; Maverick Frame; 3DArt; Motionist (Nov 2026)"
+  },
+  {
+   "layout": "point",
+   "theme": "paper",
+   "kicker": "Upgrade rule",
+   "headline": "Mid-way through a <em>client</em> job?",
+   "hclass": "h2",
+   "body": "Finish a running project in the version you started it in. Install the new version in its own folder and test your add-ons first.",
+   "after": "Blender happily runs multiple versions side by side."
+  },
+  {
+   "layout": "point",
+   "kicker": "My test plan",
+   "headline": "Splat backdrop + <em>product</em> shot",
+   "hclass": "h3",
+   "visual": {
+    "type": "flow",
+    "steps": [
+     {
+      "x": "Scan a location on a phone",
+      "y": "Splat capture app"
+     },
+     {
+      "x": "Import into Blender 5.3",
+      "y": "Match scale and camera"
+     },
+     {
+      "x": "Product model + lighting",
+      "y": "Lookdev with the DLSS viewport"
+     },
+     {
+      "x": "Render and log the time",
+      "y": "Results next week",
+      "human": true
+     }
+    ]
+   }
+  },
+  {
+   "layout": "cta",
+   "theme": "forest",
+   "kicker": "Your turn",
+   "headline": "Which one will you try <em>first</em>?",
+   "body": "Blender's official 5.3 overview ran at 142× the channel's normal views. The interest is real.",
+   "action": "Comment: splats, DLSS or VSE?"
+  }
+ ],
+ "caption": "Blender 5.3 is out, the last release of 2026. Five updates motion designers will actually use:\n\n1. Native Gaussian splats (import + render)\n2. DLSS viewport denoiser (NVIDIA)\n3. VSE ripple editing + initial OpenTimelineIO\n4. Loop Tools built in\n5. Vulkan by default on Windows/Linux\n\n1–2 are from Blender's official announcement; 3–5 from release coverage. Check the full notes on blender.org.\n\nMid-project? Finish in the version you started, install the new one separately.\n\nWhich will you try first? 👇\n\n#blender3d #b3d #motiondesign #3dart #productanimation #creativecut",
+ "alt": [
+  "Cover: '5 updates motion designers will use' for Blender 5.3.",
+  "Feature 1: native Gaussian splats import and render, used as a scanned backdrop for product shots.",
+  "Feature 2: DLSS viewport denoiser for Cycles on NVIDIA GPUs.",
+  "Features 3 to 5: Video Sequencer ripple editing with OpenTimelineIO, built-in Loop Tools, Vulkan default.",
+  "Light slide: finish running client projects in the version you started; install new versions separately.",
+  "Test plan flow: scan a location, import splat in Blender 5.3, add product and lighting, render and note time.",
+  "Closing slide: which feature will you try first; official overview video ran 142 times Blender's normal views."
+ ],
+ "sources": [
+  {
+   "label": "Blender on X — Blender 5.3 announcement (splats, DLSS denoiser)",
+   "url": "https://x.com/Blender/status/2120186918793072864"
+  },
+  {
+   "label": "Blender — What's New in Blender 5.3 (official video, 142× channel normal)",
+   "url": "https://www.youtube.com/watch?v=pvUy69I_Xuk"
+  },
+  {
+   "label": "GameFromScratch — Blender 5.3 Released",
+   "url": "https://gamefromscratch.com/blender-5-3-released/"
+  },
+  {
+   "label": "Maverick Frame — Blender 5.3: Gaussian Splats, DLSS Denoising",
+   "url": "https://maverickframe.com/blog/blender-latest-version/"
+  },
+  {
+   "label": "Motionist — Blender 5.3 for motion designers",
+   "url": "https://motionist.studio/post/blender-5-3-release/"
+  },
+  {
+   "label": "Blender developer release notes 5.3 (direct fetch blocked, 403)",
+   "url": "https://developer.blender.org/docs/release_notes/5.3/"
+  }
+ ],
+ "review_notes": "blender.org release pages returned 403 to automated fetch. Items 1-2 confirmed via Blender's official X post snippet and official video title; items 3-5 are from secondary coverage and labeled 'reported'. Hemant: verify on blender.org before posting. Test plan (slide 6) is a promise for a later post.",
+ "market": "US"
+}

@@ -1,0 +1,155 @@
+{
+ "id": "C07",
+ "format": "carousel",
+ "language": "Hinglish",
+ "pillar": "Behind-the-scenes proof",
+ "title": "This month's posts were built by an AI pipeline. Here's what stayed human.",
+ "tag": "Behind the scenes",
+ "slides": [
+  {
+   "layout": "cover",
+   "kicker": "December ka sach",
+   "headline": "Is mahine ke posts ek <em>AI pipeline</em> ne banaye",
+   "size": 156,
+   "sub": "Research se PNG export tak. Kya automate hua, kya toota, aur kya maine human hi rakha."
+  },
+  {
+   "layout": "point",
+   "kicker": "Pipeline",
+   "headline": "Brief se 20 posts tak",
+   "hclass": "h3",
+   "visual": {
+    "type": "flow",
+    "steps": [
+     {
+      "x": "Research harvester",
+      "y": "108 searches · 2,654 YouTube videos · GitHub repos"
+     },
+     {
+      "x": "Score every idea /100",
+      "y": "Fit · momentum · save potential · proof · originality"
+     },
+     {
+      "x": "Write + design from templates",
+      "y": "One design system, HTML → PNG"
+     },
+     {
+      "x": "Automatic QA",
+      "y": "Size, overflow, text size, story safe zones"
+     },
+     {
+      "x": "Main approve karta hoon",
+      "y": "Topics, claims, final publish",
+      "human": true
+     }
+    ],
+    "legend": [
+     {
+      "color": "var(--lime)",
+      "label": "AI"
+     },
+     {
+      "color": "var(--paper)",
+      "label": "Human"
+     }
+    ]
+   }
+  },
+  {
+   "layout": "list",
+   "kicker": "Kya achha chala",
+   "headline": "AI kahan <em>strong</em> tha",
+   "items": [
+    {
+     "t": "Scale",
+     "d": "2,654 videos ka data, har creator ke normal se comparison: manually hafte lagte."
+    },
+    {
+     "t": "Consistency",
+     "d": "Saare 20 posts ek hi grid, type aur colour system me."
+    },
+    {
+     "t": "QA ne galti pakdi",
+     "d": "Ek half-empty slide aur ek story jahan text poll sticker se takra sakta tha, publish se pehle."
+    }
+   ]
+  },
+  {
+   "layout": "list",
+   "kicker": "Kya toota",
+   "headline": "AI kahan <em>atka</em>",
+   "items": [
+    {
+     "t": "Instagram data band",
+     "d": "Public profile login wall ke peeche. Isliye research YouTube + web se."
+    },
+    {
+     "t": "Official pages blocked",
+     "d": "Adobe aur Blender ke release pages ne automated access mana kiya; facts multiple sources se cross-check kiye."
+    },
+    {
+     "t": "Unverified claims drop",
+     "d": "Do 'breaking' AI news claims ka primary source nahi mila, to post hi hata diya."
+    }
+   ]
+  },
+  {
+   "layout": "point",
+   "theme": "paper",
+   "kicker": "Rules jo maine fix rakhe",
+   "headline": "Fake proof <em>zero</em>",
+   "hclass": "h2",
+   "body": "AI ne kaam tez kiya. Judgement mera raha.",
+   "visual": {
+    "type": "table",
+    "cols": [
+     "Rule",
+     "How it shows up"
+    ],
+    "rows": [
+     [
+      "No fake UI",
+      "“Diagram” label on every drawn interface"
+     ],
+     [
+      "Sourced numbers",
+      "Source line on every data slide"
+     ],
+     [
+      "Human sign-off",
+      "Nothing publishes without my approval"
+     ]
+    ]
+   }
+  },
+  {
+   "layout": "cta",
+   "theme": "forest",
+   "kicker": "Aapke liye",
+   "headline": "Full <em>breakdown</em> chahiye?",
+   "body": "Agar interest hai to pipeline ka screen-recorded walkthrough banaunga.",
+   "action": "Comment “PIPELINE”"
+  }
+ ],
+ "caption": "Sach bataun? Is mahine ke 20 posts ek AI pipeline se bane.\n\nAI ne kiya: 108 searches me 2,654 YouTube videos ka data, har idea ko 100 me score, templates se design, aur automatic QA (size, overflow, text size, story safe zones).\n\nMaine kiya: topics aur claims approve, fake proof zero (UI diagrams labelled), aur final publish.\n\nKya toota: Instagram data login wall ke peeche, Adobe/Blender pages ne automated access mana kiya, aur do unverified AI news claims drop karne pade.\n\nFull walkthrough chahiye? Comment “PIPELINE” 👇\n\n#aiworkflow #contentcreation #motiondesign #behindthescenes #automation #creativecut",
+ "alt": [
+  "Cover: 'Is mahine ke posts ek AI pipeline ne banaye', behind the scenes.",
+  "Flow diagram: research harvester, idea scoring out of 100, writing and design from templates, automatic QA, and a human approval step.",
+  "What worked: scale of data, consistent design system, QA caught a half-empty slide and a sticker collision before publishing.",
+  "What broke: Instagram data behind login, official release pages blocked automated access, unverified claims were dropped.",
+  "Light slide 'Fake proof zero' with a table of rules: no fake UI (diagrams labeled), sourced numbers, human sign-off before publishing.",
+  "Closing slide inviting comments with the word PIPELINE for a full breakdown."
+ ],
+ "sources": [
+  {
+   "label": "Creative Cut content studio run log (this pack)",
+   "url": "run-log.json"
+  },
+  {
+   "label": "Research summary",
+   "url": "research/summary.md"
+  }
+ ],
+ "review_notes": "First-hand facts from this production run. Publishing this discloses that the pack was AI-assisted; Hemant decides whether to post. 'Comment PIPELINE' commits to a follow-up video.",
+ "market": "IN"
+}

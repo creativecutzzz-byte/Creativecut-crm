@@ -1,0 +1,34 @@
+{
+ "id": "P03",
+ "format": "static",
+ "language": "English",
+ "pillar": "Original data",
+ "title": "106x: Claude + Blender tutorial vs its creator's normal",
+ "tag": "Original data",
+ "slides": [
+  {
+   "layout": "stat",
+   "kicker": "Last 30 days · YouTube",
+   "value": "106<small>×</small>",
+   "size": 330,
+   "headline": "A Claude + Blender tutorial vs its creator's <em>normal</em>",
+   "body": "Agentic 3D workflows were the fastest-moving topic in our 2,654-video scan. This month I'm testing one on a real product shot.",
+   "source": "Views/day vs median of the creator's uploads aged 3–120 days · 3 Dec 2026"
+  }
+ ],
+ "caption": "A “Claude + Blender for AI commercials” tutorial was running at 106× its creator's normal views per day in our December scan of 2,654 editing and motion videos.\n\nAgentic 3D is the fastest-moving topic right now. But views aren't client-ready results, so I'm testing it on a real product shot: time, quality, what broke.\n\nWant the results? Follow along.\n\n#blender3d #aitools #claude #motiondesign #productanimation #creativecut",
+ "alt": [
+  "Large lime '106×' stat: a Claude plus Blender tutorial versus its creator's normal views per day, with a note about testing it on a real product shot."
+ ],
+ "sources": [
+  {
+   "label": "Thomas Lundström — Claude + Blender for AI commercials",
+   "url": "https://www.youtube.com/watch?v=jc0Qh09Qrlo"
+  },
+  {
+   "label": "Creator baselines",
+   "url": "research/raw/baselines.json"
+  }
+ ],
+ "market": "US"
+}

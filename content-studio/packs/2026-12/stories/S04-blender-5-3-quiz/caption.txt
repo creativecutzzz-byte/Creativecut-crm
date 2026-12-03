@@ -1,0 +1,1 @@
+Story only. Add a quiz sticker in the dashed area (guide.png); mark 'Gaussian splats' as the correct answer.

@@ -1,0 +1,13 @@
+Creative Cut ke client kaam me ek problem baar-baar aati thi: captions ke liye footage cloud pe upload karna, aur Hinglish captions ko manually theek karna.
+
+Isliye Creative Captions banaya, ek After Effects plugin:
+• Speech → animated captions, one click
+• Transcription aapke computer pe hi (footage upload nahi hota)
+• Hindi, Hinglish, English (+22 languages in Pro)
+• 37+ styles, AE 2022+, Windows & Mac
+
+Honest note: AE 2022 se purane version pe nahi chalega, aur Mac pe thoda setup lagta hai.
+
+Link bio me: tools.creativecut.in
+
+#aftereffects #captions #hinglish #videoediting #motiondesign #creativecut

@@ -1,0 +1,44 @@
+claim,used_in,source_type,source,status
+2654 unique videos from 108 searches collected 3 Dec 2026,"C01,S01,C07,P03",own data,raw/youtube.jsonl,verified
+Median views/day 2141 for Claude titles vs 82 for craft titles without AI words,C01,own data,scripts/analyze.py on raw/youtube.jsonl,verified
+Title-pattern medians (kaise banaye 13321; INSANE 3255; full course 2780; money 1895; tested 190),C01,own data,raw/youtube.jsonl,verified
+47 hype titles and 27 money-claim titles in one month of sample,C01,own data,raw/youtube.jsonl,verified
+Blender 5.3 overview 142x channel normal,"C01,C05",own data,raw/baselines.json,verified
+Claude + Blender commercials tutorial 106x creator normal,"C01,C04,P03",own data,raw/baselines.json,verified
+Lumetri->Color Mode video 25x; motion styles 24x; Hindi Claude setup 4x,C01,own data,raw/baselines.json,verified
+GitHub stars/last push/license for 5 MCP repos (3 Dec 2026),C04,primary (GitHub API),raw/github.tsv,verified
+Original blender-mcp README points new installs to mcp-for-blender; forks and zip mirrors exist,C04,primary (repo README via search index),https://raw.githubusercontent.com/ahujasid/blender-mcp/HEAD/README.md,verified (search-indexed)
+AE 27 released 10 Nov 2026,C02,corroborated,CG Channel; PRONEWS; ProVideo Coalition,verified
+AE AI Assistant explains/writes/fixes expressions and updates references on rename,"C02,C09",corroborated (Adobe docs text via search index + Adobe Community),helpx AI Assistant overview; Adobe Community announcement,verified
+AE AI Assistant is beta / uses credits / admin enables,"C02,S03",corroborated,Adobe Community; Digital Production,verified
+AE 27 layers as 3D materials in Advanced 3D renderer,C02,corroborated,CG Channel; ProVideo Coalition,verified
+AE 27 Substance materials on 3D text and shapes,C02,corroborated,CG Channel; helpx via search,verified
+AE 27 Auto-Save; PNG compression slider; Adobe Stock panel; Contour Paint,C02,corroborated,CG Channel; helpx via search,verified
+Reviewer advises reviewing AI changes on important files,"C02,C04",secondary (single review),Digital Production 17 Nov 2026,verified as attributed
+Premiere 27 Color Mode out of beta,C03,corroborated,ProVideo Coalition; Adobe release notes via search,verified
+Lumetri Color panel retired; Lumetri effect remains editable,C03,corroborated,Premiere Pro Club; Adobe quote via search,verified
+Adobe advises finishing Lumetri-heavy projects in 26.x,C03,primary text via search index,Adobe Premiere help (Color Mode),verified (search-indexed)
+RGB curves missing (reviewer),C03,secondary (single review),ProVideo Coalition,verified as attributed
+Wacom tablet sensitivity complaint,C03,user report,Adobe Community thread,labelled as single user report
+Videomaker: not Hollywood-level but enough for most editors,C03,secondary,Videomaker,verified as attributed
+Premiere 27 preference to turn off Live Ripple Edit,"C03,P04",primary text via search index,Adobe Premiere release notes,verified (search-indexed)
+Premiere 27 Enhance Audio controls; 8 new effects incl. Bevel Alpha/Posterize/Zoom Blur; faster AI on RTX,C03,primary text via search index + Premiere Pro Club,Adobe release notes,verified (search-indexed)
+Adobe previewed official local MCP at MAX 2026; timing unclear,C04,corroborated secondary,cut.pro; Memeburn; MakeUseOf,verified; timing labelled unclear
+Blender 5.3 native Gaussian splats,"C05,S04",primary (Blender official X post snippet) + secondary,Blender on X; GameFromScratch,verified
+Blender 5.3 DLSS viewport denoiser on NVIDIA,C05,primary (Blender official X post snippet) + secondary,Blender on X; Maverick Frame,verified
+Splat export not supported yet; driver 620+,C05,secondary,Maverick Frame / coverage,labelled 'coverage says'
+VSE ripple editing + OTIO; Loop Tools built-in; Vulkan default,C05,secondary only,GameFromScratch; Maverick Frame; 3DArt,labelled 'reported in coverage'
+Blender runs multiple versions side by side,C05,common knowledge,Blender portable installs,verified
+56% of users see AI slop often; half of Gen Z unfollowed/blocked,C06,vendor research,Sprout Social 2026,verified as attributed (labelled vendor research)
+28% top grievance is unlabeled AI content,"C06,P01",vendor research,Sprout Social 2026,verified as attributed
+77.9% trust videos with real people; 84% of marketers use AI for video,C06,vendor research,Animoto survey,verified as attributed
+Creative Captions: AE 2022+; Win & Mac; v0.9.9 11 Nov 2026; 37+ styles; 22+ languages; Basic = English/Hindi/Hinglish; 24 sound FX; local transcription; ~1-2 GB; Mac needs Homebrew/whisper-cpp/ffmpeg; some typography needs AE 24.3+,C10,own product page (self-reported),https://tools.creativecut.in/captions,verified
+14-day money-back guarantee on first purchase,C10,own page,https://tools.creativecut.in,verified
+43 projects; 25+ brands; since 2022; category counts 10/9/8/5/5/4/2,P05,own site,https://creativecut.in/work,verified
+AI used 'where AI genuinely helps the final work',P01,own site,https://creativecut.in,verified
+AutoCut silence-removal tutorial ~21k views/day,P02,own data,raw/youtube.jsonl,verified
+AE expressions syntax (wiggle/loopOut/valueAtTime/linear/bounce),C09,standard AE expression language,Adobe expression reference,syntax correct; NOT executed in AE here (review note)
+Free 15-second teaser offer,"C06,C08,S05",Creative Cut playbook,playbook/09-marketing-content-and-ads.md,internal offer; confirm capacity
+Pipeline facts (QA caught under-filled slide and sticker collision; pages blocked; 2 claims dropped),C07,first-hand from this run,run-log.json,verified
+Sora app/API discontinued (Apr/Sep 2026),dropped,secondary blogs only,ocdevel/shattered.io etc.,NOT verified -> removed from pack
+Flow retires Veo 3.1 on 5 Dec 2026,dropped,secondary only,aggregator blogs,NOT verified -> removed from pack

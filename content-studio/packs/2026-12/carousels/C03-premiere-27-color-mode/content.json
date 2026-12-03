@@ -1,0 +1,209 @@
+{
+ "id": "C03",
+ "format": "carousel",
+ "language": "Hinglish",
+ "pillar": "Editing breakdown (tool update)",
+ "title": "Premiere 27: Lumetri panel retired, Color Mode explained",
+ "tag": "Premiere 27 · Nov 2026",
+ "timely": true,
+ "slides": [
+  {
+   "layout": "cover",
+   "kicker": "Premiere 27.0",
+   "headline": "Lumetri panel <em>retire</em> ho gaya. Ab kya?",
+   "sub": "Color Mode out of beta hai. Kya badla, kya missing hai, aur running projects ke saath safe upgrade kaise karein."
+  },
+  {
+   "layout": "point",
+   "kicker": "Kya badla",
+   "headline": "Grading ab edit ke <em>bagal</em> me",
+   "hclass": "h3",
+   "body": "Color Mode ek naya grading workspace hai, edit timeline ke right next to. <b>Lumetri Color panel</b> retire hua hai, lekin <b>Lumetri effect</b> abhi bhi hai aur purane grades editable rehte hain.",
+   "visual": {
+    "type": "timeline",
+    "title": "Sequence 01 · Color Mode",
+    "ruler": [
+     "00:00",
+     "00:05",
+     "00:10",
+     "00:15"
+    ],
+    "tracks": [
+     {
+      "name": "V2",
+      "clips": [
+       {
+        "x": 30,
+        "w": 22,
+        "label": "Title",
+        "color": "#9fd3ff"
+       }
+      ]
+     },
+     {
+      "name": "V1",
+      "clips": [
+       {
+        "x": 0,
+        "w": 30,
+        "label": "A-cam  ✓ graded"
+       },
+       {
+        "x": 31,
+        "w": 34,
+        "label": "B-cam  ✓ graded"
+       },
+       {
+        "x": 66,
+        "w": 34,
+        "label": "A-cam",
+        "color": "#3a3f42",
+        "ink": true
+       }
+      ]
+     },
+     {
+      "name": "A1",
+      "clips": [
+       {
+        "x": 0,
+        "w": 100,
+        "label": "VO + music",
+        "color": "#2e5a3a",
+        "ink": true
+       }
+      ]
+     }
+    ],
+    "playhead": 70,
+    "label": "Diagram · not a screenshot"
+   },
+   "source": "Adobe Premiere release notes (via ProVideo Coalition, Premiere Pro Club)"
+  },
+  {
+   "layout": "point",
+   "kicker": "26.x vs 27.0",
+   "headline": "Kahan gaya kya",
+   "hclass": "h2",
+   "visual": {
+    "type": "split",
+    "left": {
+     "label": "Pehle (26.x)",
+     "items": [
+      "Lumetri Color panel",
+      "Basic grading, finishing ke liye Resolve export",
+      "Grade = effect on clip"
+     ]
+    },
+    "right": {
+     "label": "Ab (27.0)",
+     "items": [
+      "Color Mode workspace",
+      "Zyada editors Premiere me hi finish kar sakte hain",
+      "Lumetri effect still works, Properties me edit"
+     ]
+    }
+   },
+   "source": "ProVideo Coalition; Videomaker; Premiere Pro Club"
+  },
+  {
+   "layout": "list",
+   "kicker": "Honest review",
+   "headline": "Kya abhi <em>missing</em> hai",
+   "items": [
+    {
+     "t": "RGB curves",
+     "d": "ProVideo Coalition ke reviewer ne specifically RGB curves ko miss kiya."
+    },
+    {
+     "t": "Pen tablet control",
+     "d": "Adobe forum pe ek user report: Wacom ke saath controls bahut sensitive. (User report, sab pe lagu ho zaruri nahi.)"
+    },
+    {
+     "t": "Resolve replacement?",
+     "d": "Videomaker: Hollywood-level grading ke liye nahi, par zyada editors ke liye kaafi."
+    }
+   ],
+   "source": "ProVideo Coalition; Adobe Community thread; Videomaker"
+  },
+  {
+   "layout": "point",
+   "theme": "paper",
+   "kicker": "Safe upgrade rule",
+   "headline": "Running project? <em>26.x</em> me khatam karo",
+   "hclass": "h3",
+   "body": "Adobe khud kehta hai: jo project Lumetri pe heavily depend karta hai, use pehle Premiere 26.x me complete karo, phir naye projects Color Mode me shuru karo.",
+   "after": "Creative Cloud app se purana version side-by-side install rakh sakte ho."
+  },
+  {
+   "layout": "list",
+   "kicker": "27.0 me aur kya",
+   "headline": "Ye bhi note karo",
+   "items": [
+    {
+     "t": "Enhance Audio: naye controls",
+     "d": "Plus Separate Crosstalk (Premiere Pro Club)."
+    },
+    {
+     "t": "Live Ripple Edit off kar sakte ho",
+     "d": "Naya preference: ripple trim mouse chhodne ke baad update hota hai."
+    },
+    {
+     "t": "8 naye effects",
+     "d": "Bevel Alpha, Posterize, Zoom Blur aur aur bhi."
+    },
+    {
+     "t": "NVIDIA RTX pe faster AI",
+     "d": "Enhance Audio, Auto Reframe Windows + RTX pe tez."
+    }
+   ],
+   "source": "Adobe release notes via ProVideo Coalition & Premiere Pro Club"
+  },
+  {
+   "layout": "cta",
+   "theme": "forest",
+   "kicker": "Next video aapke questions pe",
+   "headline": "Color Mode me kya <em>confuse</em> kar raha hai?",
+   "body": "Sabse common sawaalon pe screen-recorded breakdown banaunga.",
+   "action": "Comment me apna sawaal likho"
+  }
+ ],
+ "caption": "Premiere 27 me Lumetri Color panel retire ho gaya aur Color Mode out of beta aa gaya.\n\nShort version:\n• Grading ab edit timeline ke bagal me (Color Mode)\n• Lumetri effect abhi bhi kaam karta hai, purane grades editable\n• Missing: RGB curves (ProVideo Coalition review)\n• Running Lumetri-heavy project? Adobe ki salah: 26.x me khatam karo\n\nBonus: ab Live Ripple Edit off kar sakte ho, Enhance Audio ke naye controls, 8 naye effects.\n\nColor Mode me kya confuse kar raha hai? Comment karo, next breakdown unhi pe 👇\n\n#premierepro #videoediting #colorgrading #adobe #editingtips #creativecut",
+ "alt": [
+  "Cover: 'Lumetri panel retire ho gaya. Ab kya?' about Premiere 27 Color Mode.",
+  "Diagram of a Premiere timeline in Color Mode with graded A-cam and B-cam clips; text says Lumetri panel retired but Lumetri effect remains.",
+  "Before and after comparison: Premiere 26.x with Lumetri panel versus 27.0 with Color Mode workspace.",
+  "List of what's missing: RGB curves, pen tablet sensitivity (user report), not a full Resolve replacement.",
+  "Light slide with the safe upgrade rule: finish Lumetri-heavy projects in 26.x first.",
+  "Other 27.0 changes: Enhance Audio controls, option to turn off Live Ripple Edit, 8 new effects, faster AI on NVIDIA RTX.",
+  "Closing slide asking what's confusing about Color Mode, with a comment prompt."
+ ],
+ "sources": [
+  {
+   "label": "ProVideo Coalition — Adobe ships Premiere 27 with Color Mode",
+   "url": "https://www.provideocoalition.com/adobe-ships-premiere-27-with-color-mode/"
+  },
+  {
+   "label": "Premiere Pro Club — Premiere Pro 2026 updates: 27.0",
+   "url": "https://premiereproclub.com/premiere-pro-2026-updates/"
+  },
+  {
+   "label": "Videomaker — Color Mode brings real grading to Premiere",
+   "url": "https://www.videomaker.com/news/new-color-mode-page-brings-real-grading-to-adobe-premiere/"
+  },
+  {
+   "label": "Adobe Community — Introducing Color Mode (user thread incl. tablet report)",
+   "url": "https://community.adobe.com/announcements-732/available-now-in-27-0-introducing-color-mode-1557519/index7.html"
+  },
+  {
+   "label": "Adobe Premiere release notes (search-indexed; direct fetch blocked)",
+   "url": "https://helpx.adobe.com/premiere/desktop/whats-new/release-notes.html"
+  },
+  {
+   "label": "Lila — Lumetri → New Color Mode (25× creator normal)",
+   "url": "https://www.youtube.com/watch?v=nRxOQkDJKUg"
+  }
+ ],
+ "review_notes": "Adobe's 'finish in 26.x' advice is quoted from coverage of Adobe's page. Tablet issue is one user report and is labelled as such.",
+ "market": "IN"
+}

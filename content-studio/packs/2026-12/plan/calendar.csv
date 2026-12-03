@@ -1,0 +1,21 @@
+order,date,day,time_local,market,format,id,title,language,supports,timely,status
+1,2026-12-04,Fri,19:30 IST,IN,Story,S01,Guess poll: what editors watched most,Hinglish,C01,no,ready for review
+2,2026-12-05,Sat,11:00 IST,IN,Carousel,C01,Maine 2654 editing videos analyse kiye,Hinglish,,yes (data dated 3 Dec),ready for review
+3,2026-12-07,Mon,19:30 IST,IN,Carousel,C02,After Effects 27: 6 updates jo workflow badalte hain,Hinglish,,yes (AE 27 released 10 Nov),ready for review
+4,2026-12-08,Tue,19:30 IST,IN,Story,S03,Poll: AE 27 AI Assistant try kiya?,Hinglish,C02,yes,ready for review
+5,2026-12-09,Wed,12:00 ET,US,Static,P01,Our 3-question AI rule,English,,no,ready for review
+6,2026-12-10,Thu,19:30 IST,IN,Story,S02,Question box: Color Mode confusion,Hinglish,C03,yes,ready for review
+7,2026-12-11,Fri,19:30 IST,IN,Carousel,C03,Premiere 27: Lumetri panel retire ho gaya,Hinglish,,yes (Premiere 27 released Nov),ready for review
+8,2026-12-14,Mon,12:00 ET,US,Carousel,C04,5 checks before you connect Claude to AE/Blender/Premiere,English,,yes (repo data dated 3 Dec),ready for review
+9,2026-12-15,Tue,12:00 ET,US,Static,P03,106x: Claude + Blender vs creator's normal,English,C04,yes,ready for review
+10,2026-12-16,Wed,12:00 ET,US,Carousel,C09,5 After Effects expressions to ask AI for,English,,no,ready for review (test code in AE first)
+11,2026-12-17,Thu,19:30 IST,IN,Static,P04,Premiere 27 me Live Ripple off kar sakte ho,Hinglish,C03,yes,ready for review
+12,2026-12-18,Fri,12:00 ET,US,Story,S04,Quiz: what's new in Blender 5.3?,English,C05,yes,ready for review
+13,2026-12-19,Sat,11:00 ET,US,Carousel,C05,Blender 5.3: 5 updates motion designers will use,English,,yes (Blender 5.3 Nov 2026),ready for review (verify on blender.org)
+14,2026-12-21,Mon,19:30 IST,IN,Carousel,C10,Maine apna caption plugin kyun banaya,Hinglish,,no,ready for review (confirm motivation)
+15,2026-12-22,Tue,12:00 ET,US,Static,P02,AI can cut the silences. It can't find the story.,English,,no,ready for review
+16,2026-12-23,Wed,12:00 ET,US,Carousel,C08,Shipped a feature? Don't post a screenshot,English,,no,ready for review
+17,2026-12-24,Thu,12:00 ET,US,Story,S05,Link: free 15-second teaser for SaaS teams,English,C08,no,ready for review (confirm link)
+18,2026-12-28,Mon,12:00 ET,US,Carousel,C06,Your audience can spot AI slop,English,,no,ready for review
+19,2026-12-29,Tue,12:00 ET,US,Static,P05,43 projects. 7 kinds of work.,English,,no,ready for review
+20,2026-12-30,Wed,19:30 IST,IN,Carousel,C07,Is mahine ke posts ek AI pipeline ne banaye (BTS),Hinglish,,yes (month recap),ready for review (Hemant decides on disclosure)

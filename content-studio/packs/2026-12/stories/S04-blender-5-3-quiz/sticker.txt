@@ -1,0 +1,6 @@
+Sticker type: quiz
+Copy: What's new natively in Blender 5.3?
+Option: Gaussian splats ✓ (correct)
+Option: Built-in AI video generator
+Option: After Effects project import
+Placement: x=140 y=1100 w=800 h=400 px on the 1080x1920 frame (see guide.png)

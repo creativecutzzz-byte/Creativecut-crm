@@ -1,0 +1,7 @@
+Slide 1: Cover slide in bold condensed type: 'Maine 2,654 editing videos analyse kiye', subtitle about what editors watch on YouTube in the last 30 days.
+Slide 2: Method list: 108 searches across 6 niches, views divided by age, compared with niche median and with each creator's own median.
+Slide 3: Large lime number 26× comparing median views per day of videos with Claude in the title (2,141) versus craft tutorials without AI words (82).
+Slide 4: Horizontal bar chart of median views per day by title style, from 'kaise banaye' at 13,321 down to tested or review titles at 190 and craft titles at 82.
+Slide 5: Text slide: 47 hype titles and 27 money-claim titles in one month; honest real-footage tests are rare, which is the gap.
+Slide 6: Table of videos that outperformed their creator's normal: Blender 5.3 overview 142×, Claude plus Blender commercials 106×, Lumetri to Color Mode 25×, motion design styles 24×, Hindi Claude setup 4×.
+Slide 7: Closing slide on dark green: 'Hype nahi, test', with a scorecard of what each test will report (time, what broke, client-ready or not) and a save and follow button.

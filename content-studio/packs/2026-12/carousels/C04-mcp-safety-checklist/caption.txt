@@ -1,0 +1,14 @@
+Tutorials on connecting Claude to After Effects, Blender and Premiere are everywhere right now (in our scan, one Claude + Blender video was running at 106× its creator's normal views per day).
+
+Before you install an MCP server:
+1. Install only from the official repo (skip forks and zip mirrors)
+2. Check when it was last updated (AE 27 shipped in November)
+3. Read the license
+4. Understand the install command (npx/uvx runs code)
+5. Never test on a client file first: duplicate, back up, review every change
+
+Repo data: GitHub API, Dec 3 2026. Stars aren't proof of safety.
+
+Which MCP should I test this month? 👇
+
+#aitools #aftereffects #blender3d #premierepro #claude #motiondesign #creativecut

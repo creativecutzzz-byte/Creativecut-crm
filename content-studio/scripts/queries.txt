@@ -1,0 +1,56 @@
+# niche | query  (batch 1: tool releases)
+premiere | premiere pro 27 new features
+premiere | premiere pro color mode
+premiere | premiere pro generative extend
+premiere | premiere pro ai assistant
+premiere | premiere pro editing tips
+premiere | premiere pro workflow faster editing
+premiere | premiere pro captions
+premiere | premiere pro tutorial hindi
+aftereffects | after effects 27
+aftereffects | after effects ai assistant
+aftereffects | after effects 3d materials
+aftereffects | after effects expressions
+aftereffects | after effects tutorial
+aftereffects | after effects text animation
+aftereffects | after effects ui animation
+aftereffects | after effects tutorial hindi
+aftereffects | after effects mcp claude
+blender | blender 5 new features
+blender | blender geometry nodes
+blender | blender motion graphics
+blender | blender product animation
+blender | blender tutorial beginner
+blender | blender ai mcp
+blender | blender tutorial hindi
+ai | ai video editing workflow
+ai | kling 4
+ai | gemini omni video
+ai | seedance 2.5
+ai | wan 3.0 video
+ai | runway ai video
+ai | comfyui video workflow
+ai | claude code video editing
+ai | ai motion graphics
+ai | ai tools for video editors
+ai | ai for creators workflow
+ai | ai b-roll generation
+ai | ai avatar video
+ai | ai thumbnail
+ai | ai in hindi video editing
+motion | motion design breakdown
+motion | motion graphics trends
+motion | saas explainer animation
+motion | kinetic typography
+motion | logo animation
+motion | ui ux motion design
+motion | motion designer portfolio
+post | color grading workflow
+post | davinci resolve 21
+post | sound design editing
+post | video editing freelancing india
+post | video editor client
+post | how to edit reels
+post | retention editing
+post | capcut vs premiere
+post | editing workflow proxies

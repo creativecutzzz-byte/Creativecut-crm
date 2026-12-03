@@ -1,0 +1,216 @@
+{
+ "id": "C01",
+ "format": "carousel",
+ "title": "I analysed 2,654 editing videos from the last 30 days",
+ "language": "Hinglish",
+ "pillar": "Tested AI workflows / original data",
+ "tag": "Original data · Dec 2026",
+ "slides": [
+  {
+   "layout": "cover",
+   "kicker": "Last 30 days · YouTube",
+   "headline": "Maine 2,654 editing videos <em>analyse</em> kiye",
+   "size": 176,
+   "sub": "Premiere, After Effects, Blender aur AI: editors aur motion designers abhi actually kya dekh rahe hain, numbers ke saath."
+  },
+  {
+   "layout": "list",
+   "kicker": "Method",
+   "headline": "Kaise kiya (no guesswork)",
+   "items": [
+    {
+     "t": "108 searches, 6 niches",
+     "d": "Premiere · After Effects · Blender · AI tools · motion · post-production"
+    },
+    {
+     "t": "Views ÷ age = views/day",
+     "d": "3 din purani video ko 3 saal purani se compare nahi kiya"
+    },
+    {
+     "t": "Niche median se compare",
+     "d": "Har video apne hi niche ke similar-age videos ke against"
+    },
+    {
+     "t": "Creator ke normal se compare",
+     "d": "Top 84 videos ko us creator ki last ~30 uploads ke median se check kiya"
+    }
+   ],
+   "source": "Public YouTube search pages, collected 3 Dec 2026"
+  },
+  {
+   "layout": "stat",
+   "kicker": "Biggest gap",
+   "value": "26<small>×</small>",
+   "headline": "“Claude” wale titles vs pure craft tutorials",
+   "body": "Median views/day: titles with <b>“Claude”</b> = <b>2,141</b>. After Effects / Premiere / Blender / motion tutorials <b>bina AI words ke</b> = <b>82</b>.",
+   "source": "1,563 videos ≤31 days old from our searches. Not a random sample of YouTube."
+  },
+  {
+   "layout": "point",
+   "kicker": "Title style vs median views/day",
+   "headline": "Hype abhi bhi <em>jeet</em> raha hai",
+   "hclass": "h3",
+   "visual": {
+    "type": "bars",
+    "items": [
+     {
+      "label": "“…kaise banaye”",
+      "pct": 100,
+      "display": "13,321"
+     },
+     {
+      "label": "INSANE / crazy",
+      "pct": 34,
+      "display": "3,255"
+     },
+     {
+      "label": "Full course",
+      "pct": 30,
+      "display": "2,780"
+     },
+     {
+      "label": "“Claude”",
+      "pct": 26,
+      "display": "2,141"
+     },
+     {
+      "label": "Money claims",
+      "pct": 22,
+      "display": "1,895"
+     },
+     {
+      "label": "Tested / vs / review",
+      "pct": 9,
+      "display": "190",
+      "dim": true
+     },
+     {
+      "label": "Craft, no AI words",
+      "pct": 8,
+      "display": "82",
+      "dim": true
+     }
+    ]
+   },
+   "source": "Median views/day per title pattern, ≤31-day-old videos"
+  },
+  {
+   "layout": "point",
+   "kicker": "Lekin trap yahan hai",
+   "headline": "Sab ek hi video bana rahe hain",
+   "hclass": "h2",
+   "body": "Sirf hamare sample me ek mahine me <b>47</b> “INSANE / crazy” titles aur <b>27</b> money-claim titles mile. Same promise, same thumbnails.",
+   "after": "Real footage pe <b>honest test</b> — timings, kya toota, kya client ko bhejne layak tha — bahut kam log kar rahe hain. Wahi gap hai."
+  },
+  {
+   "layout": "point",
+   "kicker": "vs the creator's own normal",
+   "headline": "Kaunsi videos creator ke liye bhi outlier thi",
+   "hclass": "h3",
+   "visual": {
+    "type": "table",
+    "cols": [
+     "Video (≤31 days)",
+     "vs creator median"
+    ],
+    "mono_cols": [
+     1
+    ],
+    "rows": [
+     [
+      "Blender — official 5.3 overview",
+      "142×"
+     ],
+     [
+      "Claude + Blender for AI commercials",
+      "106×"
+     ],
+     [
+      "Lumetri → Color Mode: where everything went",
+      "25×"
+     ],
+     [
+      "5 trendy motion design styles (AE)",
+      "24×"
+     ],
+     [
+      "Claude video editing setup (Hindi)",
+      "4×"
+     ]
+    ]
+   },
+   "source": "Views/day vs median of the creator's uploads aged 3–120 days"
+  },
+  {
+   "layout": "cta",
+   "kicker": "December plan",
+   "headline": "Hype nahi,<br><em>test</em>",
+   "theme": "forest",
+   "body": "Is mahine har AI claim ko real project files pe test karunga: kitna time bacha, kya toota, kya client ko bhej sakte hain. Results yahin.",
+   "action": "Save karo + follow for the tests",
+   "visual": {
+    "type": "table",
+    "cols": [
+     "Har test me report karunga",
+     ""
+    ],
+    "rows": [
+     [
+      "⏱ Time",
+      "Manual vs AI, minutes me"
+     ],
+     [
+      "✂ Kya toota",
+      "Errors, retries, fixes"
+     ],
+     [
+      "✓ Client-ready?",
+      "Haan / nahi, aur kyun"
+     ]
+    ]
+   }
+  }
+ ],
+ "caption": "Maine pichhle 30 din ki 2,654 editing aur motion design videos ka data nikala (Premiere, After Effects, Blender, AI tools). 📊\n\nSabse bada pattern: “Claude” wale tutorials ka median views/day pure craft tutorials se ~26× zyada tha. Lekin hype titles ki bheed bhi utni hi hai — aur honest, real-footage tests bahut kam.\n\nIsliye December me main har AI claim ko apne real project files pe test karunga aur results share karunga.\n\nMethod: public YouTube search (108 queries, collected 3 Dec 2026), views ÷ age, niche median aur creator ke apne median se comparison. Ye YouTube ka random sample nahi hai — sirf hamari searches ka.\n\nAap kaunsa tool test karwana chahte ho? Comment karo 👇\n\n#videoediting #motiondesign #aftereffects #premierepro #blender3d #aitools #creativecut",
+ "alt": [
+  "Cover slide in bold condensed type: 'Maine 2,654 editing videos analyse kiye', subtitle about what editors watch on YouTube in the last 30 days.",
+  "Method list: 108 searches across 6 niches, views divided by age, compared with niche median and with each creator's own median.",
+  "Large lime number 26× comparing median views per day of videos with Claude in the title (2,141) versus craft tutorials without AI words (82).",
+  "Horizontal bar chart of median views per day by title style, from 'kaise banaye' at 13,321 down to tested or review titles at 190 and craft titles at 82.",
+  "Text slide: 47 hype titles and 27 money-claim titles in one month; honest real-footage tests are rare, which is the gap.",
+  "Table of videos that outperformed their creator's normal: Blender 5.3 overview 142×, Claude plus Blender commercials 106×, Lumetri to Color Mode 25×, motion design styles 24×, Hindi Claude setup 4×.",
+  "Closing slide on dark green: 'Hype nahi, test', with a scorecard of what each test will report (time, what broke, client-ready or not) and a save and follow button."
+ ],
+ "sources": [
+  {
+   "label": "Creative Cut YouTube dataset (2,654 videos, collected 2026-12-03)",
+   "url": "research/raw/youtube.jsonl"
+  },
+  {
+   "label": "Creator baselines for 84 shortlisted videos",
+   "url": "research/raw/baselines.json"
+  },
+  {
+   "label": "Blender — What's New in Blender 5.3 (official)",
+   "url": "https://www.youtube.com/watch?v=pvUy69I_Xuk"
+  },
+  {
+   "label": "Thomas Lundström — Claude + Blender for AI commercials",
+   "url": "https://www.youtube.com/watch?v=jc0Qh09Qrlo"
+  },
+  {
+   "label": "Lila — Lumetri → New Color Mode",
+   "url": "https://www.youtube.com/watch?v=nRxOQkDJKUg"
+  },
+  {
+   "label": "SonduckFilm — 5 Trendy Motion Design Styles",
+   "url": "https://www.youtube.com/watch?v=LCcMaNMJWHU"
+  },
+  {
+   "label": "Saurabh Saini — Claude Video Editing Setup (Hindi)",
+   "url": "https://www.youtube.com/watch?v=mrSslvR6aQw"
+  }
+ ],
+ "review_notes": "Numbers come from our own scrape; re-run scripts/analyze.py before publishing if more than 7 days pass. Promise in CTA (testing on real project files) needs Hemant's own tests through December.",
+ "market": "IN"
+}

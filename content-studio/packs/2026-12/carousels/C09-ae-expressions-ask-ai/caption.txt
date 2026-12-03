@@ -1,0 +1,15 @@
+Asking AI to write After Effects expressions is normal now (AE 27 even ships an AI Assistant). These 5 earn their place:
+
+1. wiggle(2, 30): handheld shake
+2. loopOut("cycle"): repeat keyframes
+3. valueAtTime(time - 0.1): follow with a delay
+4. linear(): map a slider to rotation
+5. Overshoot bounce
+
+Before pasting, run the 4-step check: line-by-line explanation, error bar, scrub extreme frames, rename-a-layer test.
+
+Standard AE expression syntax, but always test in your own comp.
+
+Which expression breaks on you? 👇
+
+#aftereffects #expressions #motiondesign #motiongraphics #aetips #creativecut

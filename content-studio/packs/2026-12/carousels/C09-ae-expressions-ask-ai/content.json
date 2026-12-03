@@ -1,0 +1,118 @@
+{
+ "id": "C09",
+ "format": "carousel",
+ "language": "English",
+ "pillar": "Tested AI workflow / AE technique",
+ "title": "5 After Effects expressions to ask AI for, and how to check them",
+ "tag": "After Effects · Expressions",
+ "slides": [
+  {
+   "layout": "cover",
+   "kicker": "AE 27 AI Assistant or any AI",
+   "headline": "5 expressions to <em>ask AI</em> for",
+   "size": 196,
+   "sub": "Plus a 4-step check so a broken expression never reaches a client project. Save this one."
+  },
+  {
+   "layout": "point",
+   "num": "01 + 02",
+   "kicker": "Loop and jitter",
+   "headline": "wiggle + loopOut",
+   "hclass": "h3",
+   "visual": {
+    "type": "code",
+    "code": "<span class=\"c\">// moves up to 30px, 2 times a second</span>\n<span class=\"k\">wiggle</span>(2, 30)\n\n<span class=\"c\">// repeats keyframes (needs at least 2)</span>\n<span class=\"k\">loopOut</span>(<span class=\"s\">\"cycle\"</span>)"
+   },
+   "after": "Prompt: <b>“Subtle handheld shake on position, 2 per second, 30px.”</b>"
+  },
+  {
+   "layout": "point",
+   "num": "03",
+   "kicker": "Follow with a delay",
+   "headline": "Follow the leader",
+   "hclass": "h3",
+   "visual": {
+    "type": "code",
+    "code": "<span class=\"k\">thisComp</span>.layer(<span class=\"s\">\"Leader\"</span>)\n  .transform.position\n  .<span class=\"k\">valueAtTime</span>(time - 0.1)"
+   },
+   "after": "Increase the delay per layer (0.1, 0.2, 0.3) and you have a cascade. Great for text reveals and UI cards."
+  },
+  {
+   "layout": "point",
+   "num": "04",
+   "kicker": "Slider → rotation",
+   "headline": "<em>Map</em> it with linear()",
+   "hclass": "h3",
+   "visual": {
+    "type": "code",
+    "code": "s = <span class=\"k\">thisComp</span>.layer(<span class=\"s\">\"Ctrl\"</span>)\n  .effect(<span class=\"s\">\"Slider Control\"</span>)(<span class=\"s\">\"Slider\"</span>);\n<span class=\"k\">linear</span>(s, 0, 100, 0, 360)"
+   },
+   "after": "Slider 0–100 → rotation 0–360°. One control drives the rig. Perfect for client templates."
+  },
+  {
+   "layout": "point",
+   "kicker": "05 · Overshoot bounce",
+   "headline": "<em>Bounce</em> after a keyframe",
+   "hclass": "h3",
+   "visual": {
+    "type": "code",
+    "code": "n = 0;\n<span class=\"k\">if</span> (numKeys > 0) {\n  n = nearestKey(time).index;\n  <span class=\"k\">if</span> (key(n).time > time) n--;\n}\n<span class=\"k\">if</span> (n == 0) { value } <span class=\"k\">else</span> {\n  t = time - key(n).time;\n  d = thisComp.frameDuration / 10;\n  v = velocityAtTime(key(n).time - d);\n  value + v * 0.05 *\n    Math.sin(4 * t * 2 * Math.PI) /\n    Math.exp(6 * t);\n}"
+   },
+   "after": "0.05 = amplitude, 4 = frequency, 6 = decay. Tweak only these."
+  },
+  {
+   "layout": "list",
+   "theme": "paper",
+   "kicker": "Before you paste",
+   "headline": "The 4-step <em>check</em>",
+   "items": [
+    {
+     "t": "Have AI explain it line by line",
+     "d": "AE 27's assistant reads expressions back in plain language."
+    },
+    {
+     "t": "Watch the error bar",
+     "d": "A yellow warning means something broke. Ask the assistant to explain the error."
+    },
+    {
+     "t": "Scrub the extreme frames",
+     "d": "First frame, right after a keyframe, and the last frame."
+    },
+    {
+     "t": "Rename-a-layer test",
+     "d": "Rename the layer: the expression shouldn't break (AE 27 can update references)."
+    }
+   ]
+  },
+  {
+   "layout": "cta",
+   "theme": "forest",
+   "kicker": "Next",
+   "headline": "Which expression <em>breaks</em> on you?",
+   "body": "Send it in the comments and I'll fix it in a follow-up post.",
+   "action": "Save + comment"
+  }
+ ],
+ "caption": "Asking AI to write After Effects expressions is normal now (AE 27 even ships an AI Assistant). These 5 earn their place:\n\n1. wiggle(2, 30): handheld shake\n2. loopOut(\"cycle\"): repeat keyframes\n3. valueAtTime(time - 0.1): follow with a delay\n4. linear(): map a slider to rotation\n5. Overshoot bounce\n\nBefore pasting, run the 4-step check: line-by-line explanation, error bar, scrub extreme frames, rename-a-layer test.\n\nStandard AE expression syntax, but always test in your own comp.\n\nWhich expression breaks on you? 👇\n\n#aftereffects #expressions #motiondesign #motiongraphics #aetips #creativecut",
+ "alt": [
+  "Cover: '5 expressions to ask AI for' with a 4-step check, for After Effects.",
+  "Code card: wiggle(2, 30) for a hand-held shake and loopOut('cycle') to repeat keyframes, with an example prompt.",
+  "Code card: valueAtTime(time - 0.1) on the Leader layer's position to follow with a delay for cascades.",
+  "Code card: linear() mapping a 0 to 100 slider control to 0 to 360 degrees rotation.",
+  "Code card: overshoot bounce expression using nearest keyframe velocity with amplitude, frequency and decay.",
+  "Light checklist: have AI explain line by line, watch the error bar, scrub extreme frames, test a layer rename.",
+  "Closing slide asking which expression breaks for you, with save and comment prompt."
+ ],
+ "sources": [
+  {
+   "label": "Adobe Help — After Effects AI Assistant overview (expressions)",
+   "url": "https://helpx.adobe.com/after-effects/desktop/work-with-after-effects-ai-assistant/after-effects-ai-assistant-overview.html"
+  },
+  {
+   "label": "Adobe Help — Expression language reference",
+   "url": "https://helpx.adobe.com/after-effects/using/expression-language-reference.html"
+  }
+ ],
+ "review_notes": "Expressions use standard AE expression syntax; they were not executed in After Effects in this environment. Hemant: paste each into a test comp before publishing (2 minutes).",
+ "market": "US"
+}

@@ -1,0 +1,193 @@
+{
+ "month": "2026-12",
+ "stage": "complete",
+ "items": {
+  "C01": {
+   "dir": "carousels/C01-2654-videos-data",
+   "format": "carousel",
+   "market": "IN",
+   "qa": "PASS",
+   "hash": "ee3bb52db5329e03",
+   "blocking": [],
+   "built": "2026-12-03T08:29:45+00:00"
+  },
+  "C02": {
+   "dir": "carousels/C02-after-effects-27-updates",
+   "format": "carousel",
+   "market": "IN",
+   "qa": "PASS",
+   "hash": "24e0cdedaf26abdd",
+   "blocking": [],
+   "built": "2026-12-03T08:29:46+00:00"
+  },
+  "C03": {
+   "dir": "carousels/C03-premiere-27-color-mode",
+   "format": "carousel",
+   "market": "IN",
+   "qa": "PASS",
+   "hash": "6899641fc33e7f85",
+   "blocking": [],
+   "built": "2026-12-03T08:29:48+00:00"
+  },
+  "C04": {
+   "dir": "carousels/C04-mcp-safety-checklist",
+   "format": "carousel",
+   "market": "US",
+   "qa": "PASS",
+   "hash": "673eb8e93de91a2e",
+   "blocking": [],
+   "built": "2026-12-03T08:29:49+00:00"
+  },
+  "C05": {
+   "dir": "carousels/C05-blender-5-3-motion-designers",
+   "format": "carousel",
+   "market": "US",
+   "qa": "PASS",
+   "hash": "4c511db80a33f851",
+   "blocking": [],
+   "built": "2026-12-03T08:29:51+00:00"
+  },
+  "C06": {
+   "dir": "carousels/C06-ai-slop-vs-ai-assisted",
+   "format": "carousel",
+   "market": "US",
+   "qa": "PASS",
+   "hash": "0bbd8c7d3b91acb7",
+   "blocking": [],
+   "built": "2026-12-03T08:29:52+00:00"
+  },
+  "C07": {
+   "dir": "carousels/C07-built-by-ai-pipeline-bts",
+   "format": "carousel",
+   "market": "IN",
+   "qa": "PASS",
+   "hash": "3dea9394b09d08cc",
+   "blocking": [],
+   "built": "2026-12-03T08:29:54+00:00"
+  },
+  "C08": {
+   "dir": "carousels/C08-screenshot-to-launch-video",
+   "format": "carousel",
+   "market": "US",
+   "qa": "PASS",
+   "hash": "6eaf199f0003f636",
+   "blocking": [],
+   "built": "2026-12-03T08:29:55+00:00"
+  },
+  "C09": {
+   "dir": "carousels/C09-ae-expressions-ask-ai",
+   "format": "carousel",
+   "market": "US",
+   "qa": "PASS",
+   "hash": "f304a7e77df0854e",
+   "blocking": [],
+   "built": "2026-12-03T08:29:56+00:00"
+  },
+  "C10": {
+   "dir": "carousels/C10-creative-captions-bts",
+   "format": "carousel",
+   "market": "IN",
+   "qa": "PASS",
+   "hash": "4b3e68dcd1b71038",
+   "blocking": [],
+   "built": "2026-12-03T08:29:58+00:00"
+  },
+  "P01": {
+   "dir": "static/P01-ai-3-question-rule",
+   "format": "static",
+   "market": "US",
+   "qa": "PASS",
+   "hash": "88d23e25ae31f9bd",
+   "blocking": [],
+   "built": "2026-12-03T08:29:58+00:00"
+  },
+  "P02": {
+   "dir": "static/P02-ai-cant-find-the-story",
+   "format": "static",
+   "market": "US",
+   "qa": "PASS",
+   "hash": "e5cfa6f42983c53e",
+   "blocking": [],
+   "built": "2026-12-03T08:30:47+00:00"
+  },
+  "P03": {
+   "dir": "static/P03-106x-claude-blender-stat",
+   "format": "static",
+   "market": "US",
+   "qa": "PASS",
+   "hash": "728094b352ff9356",
+   "blocking": [],
+   "built": "2026-12-03T08:30:00+00:00"
+  },
+  "P04": {
+   "dir": "static/P04-premiere-live-ripple-off",
+   "format": "static",
+   "market": "IN",
+   "qa": "PASS",
+   "hash": "ae586cfd31c3e2f8",
+   "blocking": [],
+   "built": "2026-12-03T08:30:01+00:00"
+  },
+  "P05": {
+   "dir": "static/P05-43-projects-proof",
+   "format": "static",
+   "market": "US",
+   "qa": "PASS",
+   "hash": "4d3c43f689f7d66c",
+   "blocking": [],
+   "built": "2026-12-03T08:30:01+00:00"
+  },
+  "S01": {
+   "dir": "stories/S01-guess-poll",
+   "format": "story",
+   "market": "IN",
+   "qa": "PASS",
+   "hash": "9de1fdb26ac46217",
+   "blocking": [],
+   "built": "2026-12-03T08:30:03+00:00"
+  },
+  "S02": {
+   "dir": "stories/S02-color-mode-question",
+   "format": "story",
+   "market": "IN",
+   "qa": "PASS",
+   "hash": "c030c02f334bccf4",
+   "blocking": [],
+   "built": "2026-12-03T08:30:04+00:00"
+  },
+  "S03": {
+   "dir": "stories/S03-ae-ai-assistant-poll",
+   "format": "story",
+   "market": "IN",
+   "qa": "PASS",
+   "hash": "9d57ae0676edb68d",
+   "blocking": [],
+   "built": "2026-12-03T08:30:05+00:00"
+  },
+  "S04": {
+   "dir": "stories/S04-blender-5-3-quiz",
+   "format": "story",
+   "market": "US",
+   "qa": "PASS",
+   "hash": "22a551de9852f5b9",
+   "blocking": [],
+   "built": "2026-12-03T08:30:07+00:00"
+  },
+  "S05": {
+   "dir": "stories/S05-free-teaser-link",
+   "format": "story",
+   "market": "US",
+   "qa": "PASS",
+   "hash": "4ba5706d1ed00702",
+   "blocking": [],
+   "built": "2026-12-03T08:30:08+00:00"
+  }
+ },
+ "created": "2026-12-03T08:29:43+00:00",
+ "updated": "2026-12-03T08:30:49+00:00",
+ "export": {
+  "zip": "exports/creative-cut-2026-12-content-pack.zip",
+  "at": "2026-12-03T08:30:49+00:00",
+  "items": 20
+ }
+}

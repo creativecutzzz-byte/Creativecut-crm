@@ -1,0 +1,15 @@
+Blender 5.3 is out, the last release of 2026. Five updates motion designers will actually use:
+
+1. Native Gaussian splats (import + render)
+2. DLSS viewport denoiser (NVIDIA)
+3. VSE ripple editing + initial OpenTimelineIO
+4. Loop Tools built in
+5. Vulkan by default on Windows/Linux
+
+1–2 are from Blender's official announcement; 3–5 from release coverage. Check the full notes on blender.org.
+
+Mid-project? Finish in the version you started, install the new one separately.
+
+Which will you try first? 👇
+
+#blender3d #b3d #motiondesign #3dart #productanimation #creativecut

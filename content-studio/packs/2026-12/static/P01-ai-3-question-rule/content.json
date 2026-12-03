@@ -1,0 +1,43 @@
+{
+ "id": "P01",
+ "format": "static",
+ "title": "The 3-question AI rule we use on client work",
+ "language": "English",
+ "pillar": "Point of view / client trust",
+ "tag": "How we work",
+ "slides": [
+  {
+   "layout": "list",
+   "theme": "paper",
+   "kicker": "Before AI touches client work",
+   "headline": "Our <em>3-question</em> AI rule",
+   "hclass": "h2",
+   "items": [
+    {
+     "t": "Does it make the final video better?",
+     "d": "Not just faster for us. If it doesn't improve what you see, we don't use it."
+    },
+    {
+     "t": "Can you review it before it ships?",
+     "d": "Every AI-assisted shot goes through the same review round as the rest."
+    },
+    {
+     "t": "Would we label it?",
+     "d": "If we wouldn't tell you we used AI, we don't use it."
+    }
+   ],
+   "source": "Creative Cut · creativecut.in"
+  }
+ ],
+ "caption": "AI is in almost every editing tool now. Here's the rule we use before it touches client work.\n\n1. Does it make the final video better, not just faster for us?\n2. Can you review it before it ships?\n3. Would we label it?\n\nIf any answer is no, it stays out of the project. We use AI where it genuinely helps the final work (captions, cleanup, concept frames), and keep the story, timing and taste human.\n\nWorking on a launch video? DM us “teaser”.\n\n#motiondesign #videoproduction #saasmarketing #aiworkflow #creativecut",
+ "alt": [
+  "Light editorial poster titled 'Our 3-question AI rule' listing: does it make the final video better, can you review it before it ships, would we label it."
+ ],
+ "sources": [
+  {
+   "label": "Creative Cut services page: AI 'used where AI genuinely helps the final work'",
+   "url": "https://creativecut.in"
+  }
+ ],
+ "market": "US"
+}
