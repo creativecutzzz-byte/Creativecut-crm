@@ -5,14 +5,18 @@
 <link rel="stylesheet" href="{{ css }}">
 </head><body class="{{ 'noguide' if not guides else '' }}">
 {% macro foot(s, i, n) -%}
+{% if not post.branding %}<div class="foot foot-clean"></div>{% else %}
   <div class="foot">
     <div class="brand"><img src="{{ root }}/assets/brand/mark.png" alt="">@ig_creativecut_</div>
     {% if s.source %}<div class="src">{{ s.source|safe }}</div>
     {% elif post.format == 'carousel' and i < n %}<div class="swipe">SWIPE →</div>{% endif %}
   </div>
+{% endif %}
 {%- endmacro %}
 {% macro top(s, i, n) -%}
+{% if not post.branding %}<div class="top top-clean"></div>{% else %}
   <div class="top"><span class="tag">{{ s.tag or post.tag }}</span><span>{% if post.format == 'carousel' %}{{ '%02d'|format(i) }}/{{ '%02d'|format(n) }}{% else %}{{ post.top_right or 'creativecut.in' }}{% endif %}</span></div>
+{% endif %}
 {%- endmacro %}
 {% macro visual(v) -%}
   {% if v.type == 'timeline' %}

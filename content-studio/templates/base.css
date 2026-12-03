@@ -156,3 +156,4 @@ pre.code .c { color: var(--subtle); } pre.code .k { color: var(--lime); } pre.co
 .list.few { gap: 56px; } .list.few .t { font-size: 52px; } .list.few .d { font-size: 38px; }
 table.t td.mono { white-space: nowrap; } table.t td:first-child { word-break: break-word; }
 pre.code, .mono, table.t td.mono { font-variant-ligatures: none; font-feature-settings: "calt" 0, "liga" 0; }
+.top-clean{height:24px}.foot-clean{padding:32px 0 56px}
