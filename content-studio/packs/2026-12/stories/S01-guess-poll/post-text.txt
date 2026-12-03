@@ -1,0 +1,19 @@
+S01 · Story · post 2026-12-04 19:30 IST (Fri)
+
+TITLE: Guess poll: what editors watched most
+
+CAPTION:
+Story only. Add the poll sticker in the dashed area (see guide.png). Reveal: AI/Claude-titled tutorials had ~26× the median views/day of craft tutorials without AI words (C01).
+
+ALT TEXT (one line per slide):
+Slide 1: Story frame with a black and lime 3D balance scale with a cube and a film reel at the top, then the question 'What were editors watching most?', with space for a poll sticker below.
+
+STICKER:
+Sticker type: poll
+Copy: Which had higher median views/day?
+Option: AI / Claude workflows
+Option: Pure AE + Premiere craft
+Placement: x=140 y=1250 w=800 h=310 px on the 1080x1920 frame (see guide.png)
+
+SOURCES:
+- Creative Cut YouTube dataset — research/raw/youtube.jsonl

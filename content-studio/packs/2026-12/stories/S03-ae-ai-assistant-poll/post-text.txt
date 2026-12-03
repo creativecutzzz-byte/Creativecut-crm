@@ -1,0 +1,19 @@
+S03 · Story · post 2026-12-08 19:30 IST (Tue)
+
+TITLE: Poll: tried the AE 27 AI Assistant?
+
+CAPTION:
+Story only. Add a poll sticker in the dashed area (guide.png). Results decide which AE test runs first (C02).
+
+ALT TEXT (one line per slide):
+Slide 1: Story frame with a black and lime 3D chat bubble with a sparkle at the top, then the question 'Tried the AI Assistant?', with space for a poll sticker below.
+
+STICKER:
+Sticker type: poll
+Copy: AE 27 AI Assistant?
+Option: Yes, it's useful
+Option: No access yet
+Placement: x=140 y=1250 w=800 h=310 px on the 1080x1920 frame (see guide.png)
+
+SOURCES:
+- Adobe Community — AE 27.0 AI Assistant — https://community.adobe.com/announcements-527/new-in-ae-27-0-tidy-your-project-and-decode-expressions-with-the-after-effects-ai-assistant-1653284

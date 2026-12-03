@@ -48,6 +48,7 @@ for f in sorted(glob.glob(f"{P}/*/*/content.json")):
         if pid == "P03": s.update(hero=hero("P03", 300, x=720, y=80), tw=600)
         if pid == "P04": s.update(hero=hero("P04", 330, x=700, y=90), hw=620)
         if pid == "P05": s.update(hero=hero("P05", 330, x=700, y=80), hw=620)
-        d["alt"][0] = d["alt"][0].rstrip(".") + f". A black and lime 3D {OBJ[pid]} accents the layout."
+        tail = f" Accent object: a black and lime 3D {OBJ[pid]}."
+        d["alt"][0] = re.sub(r" (A black and lime 3D .*? accents the layout|Accent object: a black and lime 3D [^.]*)\.", "", d["alt"][0]).rstrip(".") + "." + tail  # idempotent on re-runs
     json.dump(d, open(f, "w"), indent=1, ensure_ascii=False)
 print("applied")

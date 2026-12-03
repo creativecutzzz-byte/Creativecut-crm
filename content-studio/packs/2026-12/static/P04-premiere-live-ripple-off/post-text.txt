@@ -1,0 +1,21 @@
+P04 · Static · post 2026-12-17 19:30 IST (Thu)
+
+TITLE: Premiere 27 lets you turn off Live Ripple Edit
+
+CAPTION:
+Does Premiere stutter when you ripple trim on big timelines? Premiere 27.0 adds a preference to turn off Live Ripple Edit: the other clips shift only when you release the mouse.
+
+Small change, much smoother on heavy edits.
+
+Source: Adobe Premiere 27.0 release notes.
+
+#premierepro #editingtips #videoediting #premiere27
+
+ALT TEXT (one line per slide):
+Slide 1: Tip poster: 'Premiere 27 lets you turn off Live Ripple' with a timeline diagram where clips B and C wait until the trim is released. Accent object: a black and lime 3D toggle switch set to off.
+
+REVIEW BEFORE PUBLISHING:
+Exact menu location not stated because the official page could not be fetched; Hemant can add it after checking Preferences in 27.0.
+
+SOURCES:
+- Adobe Premiere release notes (search-indexed) — https://helpx.adobe.com/premiere/desktop/whats-new/release-notes.html

@@ -1,0 +1,22 @@
+P01 · Static · post 2026-12-09 12:00 ET (Wed)
+
+TITLE: The 3-question AI rule we use on client work
+
+CAPTION:
+AI is in almost every editing tool now. Here's the rule we use before it touches client work.
+
+1. Does it make the final video better, not just faster for us?
+2. Can you review it before it ships?
+3. Would we label it?
+
+If any answer is no, it stays out of the project. We use AI where it genuinely helps the final work (captions, cleanup, concept frames), and keep the story, timing and taste human.
+
+Working on a launch video? DM us “teaser”.
+
+#motiondesign #videoproduction #saasmarketing #aiworkflow #creativecut
+
+ALT TEXT (one line per slide):
+Slide 1: Light editorial poster titled 'Our 3-question AI rule' listing: does it make the final video better, can you review it before it ships, would we label it. Accent object: a black and lime 3D three question-mark sculptures.
+
+SOURCES:
+- Creative Cut services page: AI 'used where AI genuinely helps the final work' — https://creativecut.in

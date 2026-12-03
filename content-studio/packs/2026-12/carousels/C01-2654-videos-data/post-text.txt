@@ -1,0 +1,37 @@
+C01 · Carousel · post 2026-12-05 11:00 IST (Sat)
+
+TITLE: I analyzed 2,654 editing videos from the last 30 days
+
+CAPTION:
+I pulled data on 2,654 editing and motion design videos from the last 30 days (Premiere, After Effects, Blender, AI tools). 📊
+
+The biggest pattern: tutorials with "Claude" in the title had ~26× the median views/day of pure craft tutorials. But hype titles are just as crowded, and honest tests on real footage are rare.
+
+So in December I'm testing every AI claim on my own real project files and sharing the results.
+
+Method: public YouTube search (108 queries, collected 3 Dec 2026), views ÷ age, compared with the niche median and each creator's own median. Not a random sample of YouTube, only our searches.
+
+Which tool should I test first? Comment below 👇
+
+#videoediting #motiondesign #aftereffects #premierepro #blender3d #aitools
+
+ALT TEXT (one line per slide):
+Slide 1: Dark cover: 'I analyzed 2,654 editing videos'. What editors are actually watching right now. With numbers. A black and lime 3D stacked video-tile bar chart sits bottom right.
+Slide 2: Method list: 108 searches across 6 niches, views divided by age, compared with niche median and with each creator's own median.
+Slide 3: Large lime number 26× comparing median views per day of videos with Claude in the title (2,141) versus craft tutorials without AI words (82).
+Slide 4: Horizontal bar chart of median views per day by title style, from Hindi how-to titles at 13,321 down to tested or review titles at 190 and craft titles at 82.
+Slide 5: Text slide: 47 hype titles and 27 money-claim titles in one month; honest real-footage tests are rare, which is the gap.
+Slide 6: Table of videos that outperformed their creator's normal: Blender 5.3 overview 142×, Claude plus Blender commercials 106×, Lumetri to Color Mode 25×, motion design styles 24×, Hindi Claude setup 4×.
+Slide 7: Closing slide: 'No hype. Just tests', with a scorecard of what each test will report (time, what broke, client-ready or not) and a save and follow prompt.
+
+REVIEW BEFORE PUBLISHING:
+Numbers come from our own scrape; re-run scripts/analyze.py before publishing if more than 7 days pass. Promise in CTA (testing on real project files) needs Hemant's own tests through December.
+
+SOURCES:
+- Creative Cut YouTube dataset (2,654 videos, collected 2026-12-03) — research/raw/youtube.jsonl
+- Creator baselines for 84 shortlisted videos — research/raw/baselines.json
+- Blender — What's New in Blender 5.3 (official) — https://www.youtube.com/watch?v=pvUy69I_Xuk
+- Thomas Lundström — Claude + Blender for AI commercials — https://www.youtube.com/watch?v=jc0Qh09Qrlo
+- Lila — Lumetri → New Color Mode — https://www.youtube.com/watch?v=nRxOQkDJKUg
+- SonduckFilm — 5 Trendy Motion Design Styles — https://www.youtube.com/watch?v=LCcMaNMJWHU
+- Saurabh Saini — Claude Video Editing Setup (Hindi) — https://www.youtube.com/watch?v=mrSslvR6aQw

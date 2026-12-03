@@ -1,0 +1,31 @@
+C07 · Carousel · post 2026-12-30 19:30 IST (Wed)
+
+TITLE: An AI pipeline made this month's posts. Here's what stayed human.
+
+CAPTION:
+Honest confession: this month's 20 posts came out of an AI pipeline.
+
+What AI did: pulled data on 2,654 YouTube videos from 108 searches, scored every idea out of 100, designed from templates, and ran automatic QA (size, overflow, text size, story safe zones).
+
+What I did: approved topics and claims, kept fake proof at zero (UI diagrams are labeled), and made the final publish call.
+
+What broke: Instagram data sits behind a login wall, Adobe/Blender pages refused automated access, and two unverified AI news claims had to be dropped.
+
+Want the full walkthrough? Comment "PIPELINE" 👇
+
+#aiworkflow #contentcreation #motiondesign #behindthescenes #automation
+
+ALT TEXT (one line per slide):
+Slide 1: Dark cover: 'An AI pipeline made these posts'. From research to export: what got automated, what stayed human. A black and lime 3D conveyor belt with a robotic arm sits bottom right.
+Slide 2: Flow diagram: research harvester, idea scoring out of 100, writing and design from templates, automatic QA, and a human approval step.
+Slide 3: What worked: scale of data, consistent design system, QA caught a half-empty slide and a sticker collision before publishing.
+Slide 4: What broke: Instagram data behind login, official release pages blocked automated access, unverified claims were dropped.
+Slide 5: Light slide 'Fake proof zero' with a table of rules: no fake UI (diagrams labeled), sources in every caption, human sign-off before publishing.
+Slide 6: Closing slide inviting comments with the word PIPELINE for a full breakdown.
+
+REVIEW BEFORE PUBLISHING:
+First-hand facts from this production run. Publishing this discloses that the pack was AI-assisted; Hemant decides whether to post. 'Comment PIPELINE' commits to a follow-up video.
+
+SOURCES:
+- Creative Cut content studio run log (this pack) — run-log.json
+- Research summary — research/summary.md

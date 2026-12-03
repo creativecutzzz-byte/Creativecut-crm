@@ -1,0 +1,21 @@
+S05 · Story · post 2026-12-24 12:00 ET (Thu)
+
+TITLE: Link: free 15-second teaser for SaaS teams
+
+CAPTION:
+Story only. Add a link sticker in the dashed area (guide.png) pointing to the teaser landing page.
+
+ALT TEXT (one line per slide):
+Slide 1: Story frame with a black and lime 3D film clapperboard at the top, then the question 'Shipped a feature this month?', with space for a link sticker below.
+
+STICKER:
+Sticker type: link
+Copy: Get my free teaser
+Placement: x=240 y=1250 w=600 h=310 px on the 1080x1920 frame (see guide.png)
+Link: https://creativecut.in
+
+REVIEW BEFORE PUBLISHING:
+Confirm the link: playbook says ads go to the landing page, not the homepage. Replace https://creativecut.in with the teaser landing URL if different.
+
+SOURCES:
+- Creative Cut playbook — free teaser offer — playbook/09-marketing-content-and-ads.md

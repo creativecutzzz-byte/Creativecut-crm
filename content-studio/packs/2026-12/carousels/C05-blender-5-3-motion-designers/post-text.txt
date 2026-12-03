@@ -1,0 +1,40 @@
+C05 · Carousel · post 2026-12-19 11:00 ET (Sat)
+
+TITLE: Blender 5.3: 5 updates motion designers will actually use
+
+CAPTION:
+Blender 5.3 is out, the last release of 2026. Five updates motion designers will actually use:
+
+1. Native Gaussian splats (import + render)
+2. DLSS viewport denoiser (NVIDIA)
+3. VSE ripple editing + initial OpenTimelineIO
+4. Loop Tools built in
+5. Vulkan by default on Windows/Linux
+
+1–2 are from Blender's official announcement; 3–5 from release coverage. Check the full notes on blender.org.
+
+Mid-project? Finish in the version you started, install the new one separately.
+
+Which will you try first? 👇
+
+#blender3d #b3d #motiondesign #3dart #productanimation #creativecut
+
+ALT TEXT (one line per slide):
+Slide 1: Dark cover: 'Blender 5.3: 5 updates you'll use'. Not all 100+ changes. Just the ones that save motion designers time. A black and lime 3D glowing particle sphere on a pedestal sits bottom right.
+Slide 2: Feature 1: native Gaussian splats import and render, used as a scanned backdrop for product shots.
+Slide 3: Feature 2: DLSS viewport denoiser for Cycles on NVIDIA GPUs.
+Slide 4: Features 3 to 5: Video Sequencer ripple editing with OpenTimelineIO, built-in Loop Tools, Vulkan default.
+Slide 5: Light slide: finish running client projects in the version you started; install new versions separately.
+Slide 6: Test plan flow: scan a location, import splat in Blender 5.3, add product and lighting, render and note time.
+Slide 7: Closing slide: which feature will you try first; official overview video ran 142 times Blender's normal views.
+
+REVIEW BEFORE PUBLISHING:
+blender.org release pages returned 403 to automated fetch. Items 1-2 confirmed via Blender's official X post snippet and official video title; items 3-5 are from secondary coverage and labeled 'reported'. Hemant: verify on blender.org before posting. Test plan (slide 6) is a promise for a later post.
+
+SOURCES:
+- Blender on X — Blender 5.3 announcement (splats, DLSS denoiser) — https://x.com/Blender/status/2120186918793072864
+- Blender — What's New in Blender 5.3 (official video, 142× channel normal) — https://www.youtube.com/watch?v=pvUy69I_Xuk
+- GameFromScratch — Blender 5.3 Released — https://gamefromscratch.com/blender-5-3-released/
+- Maverick Frame — Blender 5.3: Gaussian Splats, DLSS Denoising — https://maverickframe.com/blog/blender-latest-version/
+- Motionist — Blender 5.3 for motion designers — https://motionist.studio/post/blender-5-3-release/
+- Blender developer release notes 5.3 (direct fetch blocked, 403) — https://developer.blender.org/docs/release_notes/5.3/

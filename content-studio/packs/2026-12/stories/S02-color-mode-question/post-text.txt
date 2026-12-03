@@ -1,0 +1,17 @@
+S02 · Story · post 2026-12-10 19:30 IST (Thu)
+
+TITLE: Question box: Color Mode confusion
+
+CAPTION:
+Story only. Add an Instagram question sticker in the dashed area (guide.png). Use answers to script the follow-up to C03.
+
+ALT TEXT (one line per slide):
+Slide 1: Story frame with a black and lime 3D colour wheel tangled in a cable at the top, then the question 'What's most confusing in Color Mode?', with space for a question sticker below.
+
+STICKER:
+Sticker type: question
+Copy: What didn't make sense in Color Mode?
+Placement: x=140 y=1250 w=800 h=310 px on the 1080x1920 frame (see guide.png)
+
+SOURCES:
+- ProVideo Coalition — Premiere 27 with Color Mode — https://www.provideocoalition.com/adobe-ships-premiere-27-with-color-mode/

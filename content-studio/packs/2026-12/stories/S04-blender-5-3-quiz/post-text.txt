@@ -1,0 +1,20 @@
+S04 · Story · post 2026-12-18 12:00 ET (Fri)
+
+TITLE: Quiz: what's new in Blender 5.3?
+
+CAPTION:
+Story only. Add a quiz sticker in the dashed area (guide.png); mark 'Gaussian splats' as the correct answer.
+
+ALT TEXT (one line per slide):
+Slide 1: Story frame with a black and lime 3D half-wireframe sphere at the top, then the question 'What's new natively in Blender 5.3?', with space for a quiz sticker below.
+
+STICKER:
+Sticker type: quiz
+Copy: What's new natively in Blender 5.3?
+Option: Gaussian splats ✓ (correct)
+Option: Built-in AI video generator
+Option: After Effects project import
+Placement: x=140 y=1250 w=800 h=310 px on the 1080x1920 frame (see guide.png)
+
+SOURCES:
+- Blender on X — 5.3 announcement — https://x.com/Blender/status/2120186918793072864

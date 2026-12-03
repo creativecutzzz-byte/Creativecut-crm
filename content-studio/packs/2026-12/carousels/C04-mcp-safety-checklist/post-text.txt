@@ -1,0 +1,41 @@
+C04 · Carousel · post 2026-12-14 12:00 ET (Mon)
+
+TITLE: 5 checks before you connect Claude to After Effects, Blender or Premiere
+
+CAPTION:
+Tutorials on connecting Claude to After Effects, Blender and Premiere are everywhere right now (in our scan, one Claude + Blender video was running at 106× its creator's normal views per day).
+
+Before you install an MCP server:
+1. Install only from the official repo (skip forks and zip mirrors)
+2. Check when it was last updated (AE 27 shipped in November)
+3. Read the license
+4. Understand the install command (npx/uvx runs code)
+5. Never test on a client file first: duplicate, back up, review every change
+
+Repo data: GitHub API, Dec 3 2026. Stars aren't proof of safety.
+
+Which MCP should I test this month? 👇
+
+#aitools #aftereffects #blender3d #premierepro #claude #motiondesign #creativecut
+
+ALT TEXT (one line per slide):
+Slide 1: Dark cover: '5 checks before you install'. AI can now drive your creative apps. That code runs next to your client files. A black and lime 3D padlock with a plug cable sits bottom right.
+Slide 2: Flow diagram: AI client, local MCP server, bridge add-on or panel, then the creative app where files are edited.
+Slide 3: Table of five GitHub MCP repos with stars, last push date and license as of 3 December 2026; the After Effects one last updated 1 April is highlighted.
+Slide 4: Checks 1 and 2: install only from the official source, and check when the repo was last updated.
+Slide 5: Checks 3 and 4: read the license and understand the install command.
+Slide 6: Light slide, check 5: never test first on a client file; note that Adobe previewed an official local MCP at MAX 2026.
+Slide 7: Closing slide asking which MCP to test, with option chips.
+
+REVIEW BEFORE PUBLISHING:
+GitHub numbers are a snapshot from 3 Dec 2026; refresh with scripts in research/ before publishing. Adobe local MCP timing is reported by third parties only.
+
+SOURCES:
+- GitHub — ahujasid/mcp-for-blender — https://github.com/ahujasid/mcp-for-blender
+- Blender MCP README (new installs → mcp-for-blender) — https://raw.githubusercontent.com/ahujasid/blender-mcp/HEAD/README.md
+- GitHub — Dakkshin/after-effects-mcp — https://github.com/Dakkshin/after-effects-mcp
+- GitHub — kumoproductions/mcp-aftereffects — https://github.com/kumoproductions/mcp-aftereffects
+- GitHub — hetpatel-11/Adobe_Premiere_Pro_MCP — https://github.com/hetpatel-11/Adobe_Premiere_Pro_MCP
+- GitHub — samuelgursky/davinci-resolve-mcp — https://github.com/samuelgursky/davinci-resolve-mcp
+- cut.pro — Adobe MAX 2026: Premiere agent, local MCP — https://cut.pro/en/blog/adobe-max-premiere-firefly-agents-mcp-2026
+- Thomas Lundström — Claude + Blender for AI commercials (106× creator normal) — https://www.youtube.com/watch?v=jc0Qh09Qrlo

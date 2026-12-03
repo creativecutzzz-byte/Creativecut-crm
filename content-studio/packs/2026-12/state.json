@@ -97,45 +97,45 @@
    "format": "static",
    "market": "US",
    "qa": "PASS",
-   "hash": "af6e580a7416aea7",
+   "hash": "f000eccf3c3685dc",
    "blocking": [],
-   "built": "2026-12-03T10:13:18+00:00"
+   "built": "2026-12-03T10:27:32+00:00"
   },
   "P02": {
    "dir": "static/P02-ai-cant-find-the-story",
    "format": "static",
    "market": "US",
    "qa": "PASS",
-   "hash": "2d74a1ae610353c9",
+   "hash": "e447cf022910a6b0",
    "blocking": [],
-   "built": "2026-12-03T10:13:19+00:00"
+   "built": "2026-12-03T10:27:33+00:00"
   },
   "P03": {
    "dir": "static/P03-106x-claude-blender-stat",
    "format": "static",
    "market": "US",
    "qa": "PASS",
-   "hash": "a1076c654a20b955",
+   "hash": "a30af7033cc872d8",
    "blocking": [],
-   "built": "2026-12-03T10:13:20+00:00"
+   "built": "2026-12-03T10:27:33+00:00"
   },
   "P04": {
    "dir": "static/P04-premiere-live-ripple-off",
    "format": "static",
    "market": "IN",
    "qa": "PASS",
-   "hash": "97629468c8e9c753",
+   "hash": "8a1aa35ed56289fc",
    "blocking": [],
-   "built": "2026-12-03T10:13:20+00:00"
+   "built": "2026-12-03T10:27:34+00:00"
   },
   "P05": {
    "dir": "static/P05-43-projects-proof",
    "format": "static",
    "market": "US",
    "qa": "PASS",
-   "hash": "cceb2168aa2a7a4f",
+   "hash": "a5f74942e1e21bc3",
    "blocking": [],
-   "built": "2026-12-03T10:13:21+00:00"
+   "built": "2026-12-03T10:27:35+00:00"
   },
   "S01": {
    "dir": "stories/S01-guess-poll",
@@ -184,10 +184,10 @@
   }
  },
  "created": "2026-12-03T08:29:43+00:00",
- "updated": "2026-12-03T10:13:51+00:00",
+ "updated": "2026-12-03T10:27:37+00:00",
  "export": {
   "zip": "exports/creative-cut-2026-12-content-pack.zip",
-  "at": "2026-12-03T10:13:51+00:00",
+  "at": "2026-12-03T10:27:37+00:00",
   "items": 20
  }
 }

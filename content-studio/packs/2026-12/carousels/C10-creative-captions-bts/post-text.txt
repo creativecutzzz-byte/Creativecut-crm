@@ -1,0 +1,33 @@
+C10 · Carousel · post 2026-12-21 19:30 IST (Mon)
+
+TITLE: Why I built my own After Effects caption plugin
+
+CAPTION:
+One problem kept coming up in Creative Cut's client work: uploading footage to the cloud just to get captions, then fixing Hinglish captions by hand.
+
+So I built Creative Captions, an After Effects plugin:
+• Speech → animated captions in one click
+• Transcription runs on your computer (no footage upload)
+• Hindi, Hinglish, English (+22 languages in Pro)
+• 37+ styles, AE 2022+, Windows & Mac
+
+Honest note: it won't run on AE older than 2022, and Mac needs a little setup.
+
+Link in bio: tools.creativecut.in
+
+#aftereffects #captions #videoediting #motiondesign #aeplugin
+
+ALT TEXT (one line per slide):
+Slide 1: Dark cover: 'Why I built my own caption plugin'. Hindi, Hinglish and English captions. No footage upload. A black and lime 3D speech bubble with caption bars and a microphone sits bottom right.
+Slide 2: Problem slide: most caption tools upload client footage to the cloud; Hinglish captions need manual fixing.
+Slide 3: Flow: select audio in After Effects, local speech model, word-level timing, styled editable caption layers.
+Slide 4: Specs table: 37+ styles, 22+ languages with English, Hindi and Hinglish on Basic, 24 sound effects on Pro, After Effects 2022+ on Windows and Mac, about 1 to 2 GB disk.
+Slide 5: Light honest-fit slide: not for After Effects older than 2022, not a mobile app, Mac needs Homebrew, whisper-cpp and ffmpeg.
+Slide 6: Closing slide: link in bio, tools.creativecut.in, 14-day money-back guarantee on first purchase.
+
+REVIEW BEFORE PUBLISHING:
+All specs from Hemant's own product page (self-reported). The 'problem' slide describes a motivation inferred from the page's privacy claim; Hemant should confirm it matches why he built it. Prices intentionally left out because the page shows promotional pricing.
+
+SOURCES:
+- Creative Captions product page — https://tools.creativecut.in/captions
+- Creative Cut tools home (14-day guarantee) — https://tools.creativecut.in

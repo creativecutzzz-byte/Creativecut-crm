@@ -1,0 +1,36 @@
+C09 · Carousel · post 2026-12-16 12:00 ET (Wed)
+
+TITLE: 5 After Effects expressions to ask AI for, and how to check them
+
+CAPTION:
+Asking AI to write After Effects expressions is normal now (AE 27 even ships an AI Assistant). These 5 earn their place:
+
+1. wiggle(2, 30): handheld shake
+2. loopOut("cycle"): repeat keyframes
+3. valueAtTime(time - 0.1): follow with a delay
+4. linear(): map a slider to rotation
+5. Overshoot bounce
+
+Before pasting, run the 4-step check: line-by-line explanation, error bar, scrub extreme frames, rename-a-layer test.
+
+Standard AE expression syntax, but always test in your own comp.
+
+Which expression breaks on you? 👇
+
+#aftereffects #expressions #motiondesign #motiongraphics #aetips #creativecut
+
+ALT TEXT (one line per slide):
+Slide 1: Dark cover: '5 expressions to ask AI for'. Plus a 4-step check before anything reaches a client project. A black and lime 3D curly braces with a bouncing ball sits bottom right.
+Slide 2: Code card: wiggle(2, 30) for a hand-held shake and loopOut('cycle') to repeat keyframes, with an example prompt.
+Slide 3: Code card: valueAtTime(time - 0.1) on the Leader layer's position to follow with a delay for cascades.
+Slide 4: Code card: linear() mapping a 0 to 100 slider control to 0 to 360 degrees rotation.
+Slide 5: Code card: overshoot bounce expression using nearest keyframe velocity with amplitude, frequency and decay.
+Slide 6: Light checklist: have AI explain line by line, watch the error bar, scrub extreme frames, test a layer rename.
+Slide 7: Closing slide asking which expression breaks for you, with save and comment prompt.
+
+REVIEW BEFORE PUBLISHING:
+Expressions use standard AE expression syntax; they were not executed in After Effects in this environment. Hemant: paste each into a test comp before publishing (2 minutes).
+
+SOURCES:
+- Adobe Help — After Effects AI Assistant overview (expressions) — https://helpx.adobe.com/after-effects/desktop/work-with-after-effects-ai-assistant/after-effects-ai-assistant-overview.html
+- Adobe Help — Expression language reference — https://helpx.adobe.com/after-effects/using/expression-language-reference.html

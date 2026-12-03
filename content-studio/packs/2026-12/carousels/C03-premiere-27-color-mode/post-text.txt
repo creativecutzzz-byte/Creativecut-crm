@@ -1,0 +1,38 @@
+C03 · Carousel · post 2026-12-11 19:30 IST (Fri)
+
+TITLE: Premiere 27: Lumetri panel retired, Color Mode explained
+
+CAPTION:
+Premiere 27 retired the Lumetri Color panel and took Color Mode out of beta.
+
+Short version:
+• Grading now sits next to the edit timeline (Color Mode)
+• The Lumetri effect still works and old grades stay editable
+• Missing: RGB curves (ProVideo Coalition review)
+• Mid-project on a Lumetri-heavy edit? Adobe's advice: finish it in 26.x
+
+Bonus: you can now turn off Live Ripple Edit, plus new Enhance Audio controls and 8 new effects.
+
+What's confusing you about Color Mode? Comment, and the next breakdown covers it 👇
+
+#premierepro #videoediting #colorgrading #adobe #editingtips
+
+ALT TEXT (one line per slide):
+Slide 1: Dark cover: 'Lumetri panel retired. Now what?'. Color Mode is out of beta. What changed, and what's missing. A black and lime 3D colour-grading trackball dials sits bottom right.
+Slide 2: Diagram of a Premiere timeline in Color Mode with graded A-cam and B-cam clips; text says Lumetri panel retired but Lumetri effect remains.
+Slide 3: Before and after comparison: Premiere 26.x with Lumetri panel versus 27.0 with Color Mode workspace.
+Slide 4: List of what's missing: RGB curves, pen tablet sensitivity (user report), not a full Resolve replacement.
+Slide 5: Light slide with the safe upgrade rule: finish Lumetri-heavy projects in 26.x first.
+Slide 6: Other 27.0 changes: Enhance Audio controls, option to turn off Live Ripple Edit, 8 new effects, faster AI on NVIDIA RTX.
+Slide 7: Closing slide asking what's confusing about Color Mode, with a comment prompt.
+
+REVIEW BEFORE PUBLISHING:
+Adobe's 'finish in 26.x' advice is quoted from coverage of Adobe's page. Tablet issue is one user report and is labelled as such.
+
+SOURCES:
+- ProVideo Coalition — Adobe ships Premiere 27 with Color Mode — https://www.provideocoalition.com/adobe-ships-premiere-27-with-color-mode/
+- Premiere Pro Club — Premiere Pro 2026 updates: 27.0 — https://premiereproclub.com/premiere-pro-2026-updates/
+- Videomaker — Color Mode brings real grading to Premiere — https://www.videomaker.com/news/new-color-mode-page-brings-real-grading-to-adobe-premiere/
+- Adobe Community — Introducing Color Mode (user thread incl. tablet report) — https://community.adobe.com/announcements-732/available-now-in-27-0-introducing-color-mode-1557519/index7.html
+- Adobe Premiere release notes (search-indexed; direct fetch blocked) — https://helpx.adobe.com/premiere/desktop/whats-new/release-notes.html
+- Lila — Lumetri → New Color Mode (25× creator normal) — https://www.youtube.com/watch?v=nRxOQkDJKUg

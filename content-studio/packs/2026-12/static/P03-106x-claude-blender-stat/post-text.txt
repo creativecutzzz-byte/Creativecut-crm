@@ -1,0 +1,19 @@
+P03 · Static · post 2026-12-15 12:00 ET (Tue)
+
+TITLE: 106x: Claude + Blender tutorial vs its creator's normal
+
+CAPTION:
+A “Claude + Blender for AI commercials” tutorial was running at 106× its creator's normal views per day in our December scan of 2,654 editing and motion videos.
+
+Agentic 3D is the fastest-moving topic right now. But views aren't client-ready results, so I'm testing it on a real product shot: time, quality, what broke.
+
+Want the results? Follow along.
+
+#blender3d #aitools #claude #motiondesign #productanimation #creativecut
+
+ALT TEXT (one line per slide):
+Slide 1: Large lime '106×' stat: a Claude plus Blender tutorial versus its creator's normal views per day, with a note about testing it on a real product shot. Accent object: a black and lime 3D bar chart with one bar shooting up.
+
+SOURCES:
+- Thomas Lundström — Claude + Blender for AI commercials — https://www.youtube.com/watch?v=jc0Qh09Qrlo
+- Creator baselines — research/raw/baselines.json

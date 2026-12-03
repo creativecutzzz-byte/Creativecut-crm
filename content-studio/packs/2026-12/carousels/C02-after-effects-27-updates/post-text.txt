@@ -1,0 +1,41 @@
+C02 · Carousel · post 2026-12-07 19:30 IST (Mon)
+
+TITLE: After Effects 27: 6 updates that change your workflow
+
+CAPTION:
+After Effects 27 (10 Nov 2026) shipped a lot. These 6 actually change your workflow:
+
+1. AI Assistant (beta): explains, writes and fixes expressions
+2. Layers as 3D materials: use a precomp as a material on a 3D object
+3. Substance materials on 3D text & shapes
+4. Auto-Save recovery
+5. PNG export compression slider
+6. Adobe Stock panel (+ Contour Paint)
+
+Before you update: back up, check your plugins, and don't blindly approve AI changes.
+
+Which should I test first? Comment the number 👇
+
+Sources: Adobe AI Assistant docs, CG Channel, ProVideo Coalition, Digital Production.
+
+#aftereffects #motiondesign #motiongraphics #adobe #aitools
+
+ALT TEXT (one line per slide):
+Slide 1: Dark cover: 'After Effects 27: 6 updates'. The ones that change your daily workflow, and what's still beta. A black and lime 3D keyframe diamond sits bottom right.
+Slide 2: Update 1, AI Assistant beta: explains, writes and fixes expressions. Code diagram shows loopOut pingpong with a plain-language explanation.
+Slide 3: Update 2: layers as 3D materials. Diagram of a layer panel where an animated UI precomp is the material for a 3D phone model.
+Slide 4: Update 3: Substance 3D materials on 3D text and shape layers.
+Slide 5: Updates 4 to 6: Auto-Save recovery, PNG export compression slider, Adobe Stock panel.
+Slide 6: Light checklist before updating: back up projects, check plugins, review AI changes yourself, AI Assistant is beta and uses credits.
+Slide 7: Closing slide asking which update to test first, with four option chips and a comment prompt.
+
+REVIEW BEFORE PUBLISHING:
+Adobe helpx pages returned 403 to automated fetch; features cross-checked across CG Channel, ProVideo Coalition, Adobe Community and search-indexed helpx text. 'Files saved in 27 won't open in older versions' is stated as a safe assumption, not an Adobe quote.
+
+SOURCES:
+- CG Channel — Adobe releases After Effects 27.0 (Nov 2026) — https://www.cgchannel.com/2026/11/adobe-releases-after-effects-27-0/
+- ProVideo Coalition — After Effects Portal, November 2026 — https://www.provideocoalition.com/after-effects-portal-november-2026/
+- Adobe Community — New in AE 27.0: AI Assistant — https://community.adobe.com/announcements-527/new-in-ae-27-0-tidy-your-project-and-decode-expressions-with-the-after-effects-ai-assistant-1653284
+- Adobe Help — After Effects AI Assistant overview (search-indexed; direct fetch blocked) — https://helpx.adobe.com/after-effects/desktop/work-with-after-effects-ai-assistant/after-effects-ai-assistant-overview.html
+- Digital Production — After Effects 27 review (17 Nov 2026) — https://digitalproduction.com/2026/11/17/after-effects-27-an-ai-assistant-because-apparently-we-needed-one/
+- Jake In Motion — All the After Effects 2027 updates (7.7× creator normal) — https://www.youtube.com/watch?v=RcNUE6lg3fE

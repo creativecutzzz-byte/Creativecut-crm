@@ -1,0 +1,34 @@
+C08 · Carousel · post 2026-12-23 12:00 ET (Wed)
+
+TITLE: Turn a feature screenshot into a 30-second launch video: 6 frames
+
+CAPTION:
+Most feature launches get announced with a static screenshot. Here's the 6-frame storyboard we use to turn that same screen into a 30-second launch video:
+
+1. Hook in your customer's words
+2. The screenshot “unfreezes”
+3. Zoom to the one action
+4. Show the result (only measured numbers)
+5. Who it's for
+6. Logo + one CTA
+
+Then plan cut-downs up front: 9:16 reel, 15s ad, 6s bumper.
+
+Shipping something this month? DM us “teaser” and we'll animate one product screen for free.
+
+#saas #productmarketing #motiondesign #explainervideo #uianimation #creativecut
+
+ALT TEXT (one line per slide):
+Slide 1: Dark cover: 'Shipped a feature? Skip the screenshot'. Our 6-frame storyboard turns one UI screen into a launch video. A black and lime 3D smartphone with a play button bursting out sits bottom right.
+Slide 2: Storyboard timeline diagram of a 30-second launch video split into six numbered frames with hook, result and CTA text marks.
+Slide 3: Frames 1 to 3: hook in the customer's words, the screenshot unfreezes, zoom to one action.
+Slide 4: Frames 4 to 6: result state with measured numbers only, who it's for, logo and one CTA.
+Slide 5: Bar diagram of cut-downs: 30-second launch video, 15 to 20 second reel, 15-second ad, 6-second bumper.
+Slide 6: Closing offer: free 15-second teaser; DM 'teaser'.
+
+REVIEW BEFORE PUBLISHING:
+Storyboard is labeled as a concept demo. Replace slide 2 diagram with a real still sequence from a Creative Cut SaaS project if client permission exists.
+
+SOURCES:
+- Creative Cut playbook — video ad script and pillars — playbook/09-marketing-content-and-ads.md
+- SonduckFilm — 5 Trendy SaaS Motion Graphics (8.6× creator normal) — https://www.youtube.com/watch?v=qe8_xGizSF0
