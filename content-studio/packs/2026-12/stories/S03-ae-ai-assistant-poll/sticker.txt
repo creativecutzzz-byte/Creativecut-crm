@@ -1,5 +1,5 @@
 Sticker type: poll
 Copy: AE 27 AI Assistant?
-Option: Haan, kaam ka hai
-Option: Abhi access nahi
-Placement: x=140 y=1160 w=800 h=300 px on the 1080x1920 frame (see guide.png)
+Option: Yes, it's useful
+Option: No access yet
+Placement: x=140 y=1250 w=800 h=310 px on the 1080x1920 frame (see guide.png)

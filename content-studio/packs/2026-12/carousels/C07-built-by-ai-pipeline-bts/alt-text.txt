@@ -1,6 +1,6 @@
-Slide 1: Cover: 'Is mahine ke posts ek AI pipeline ne banaye', behind the scenes.
+Slide 1: Dark cover: 'An AI pipeline made these posts'. From research to export: what got automated, what stayed human. A black and lime 3D conveyor belt with a robotic arm sits bottom right.
 Slide 2: Flow diagram: research harvester, idea scoring out of 100, writing and design from templates, automatic QA, and a human approval step.
 Slide 3: What worked: scale of data, consistent design system, QA caught a half-empty slide and a sticker collision before publishing.
 Slide 4: What broke: Instagram data behind login, official release pages blocked automated access, unverified claims were dropped.
-Slide 5: Light slide 'Fake proof zero' with a table of rules: no fake UI (diagrams labeled), sourced numbers, human sign-off before publishing.
+Slide 5: Light slide 'Fake proof zero' with a table of rules: no fake UI (diagrams labeled), sources in every caption, human sign-off before publishing.
 Slide 6: Closing slide inviting comments with the word PIPELINE for a full breakdown.

@@ -1,1 +1,1 @@
-Slide 1: Dark story frame asking 'What's new natively in Blender 5.3?' with space for a three-option quiz sticker.
+Slide 1: Story frame with a black and lime 3D half-wireframe sphere at the top, then the question 'What's new natively in Blender 5.3?', with space for a quiz sticker below.

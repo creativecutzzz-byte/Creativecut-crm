@@ -13,7 +13,7 @@
    "w": 1080,
    "h": 1350,
    "minCore": 44,
-   "minMeta": 24,
+   "minMeta": 26,
    "fill": 68,
    "issues": [],
    "png_size": [
@@ -26,8 +26,8 @@
    "w": 1080,
    "h": 1350,
    "minCore": 42,
-   "minMeta": 24,
-   "fill": 53,
+   "minMeta": 26,
+   "fill": 77,
    "issues": [],
    "png_size": [
     1080,
@@ -39,8 +39,8 @@
    "w": 1080,
    "h": 1350,
    "minCore": 30,
-   "minMeta": 24,
-   "fill": 72,
+   "minMeta": 26,
+   "fill": 69,
    "issues": [],
    "png_size": [
     1080,
@@ -52,8 +52,8 @@
    "w": 1080,
    "h": 1350,
    "minCore": 76,
-   "minMeta": 22,
-   "fill": 68,
+   "minMeta": 26,
+   "fill": 64,
    "issues": [],
    "png_size": [
     1080,
@@ -65,8 +65,8 @@
    "w": 1080,
    "h": 1350,
    "minCore": 34,
-   "minMeta": 24,
-   "fill": 61,
+   "minMeta": 26,
+   "fill": 58,
    "issues": [],
    "png_size": [
     1080,
@@ -78,8 +78,8 @@
    "w": 1080,
    "h": 1350,
    "minCore": 36,
-   "minMeta": 24,
-   "fill": 67,
+   "minMeta": 26,
+   "fill": 64,
    "issues": [],
    "png_size": [
     1080,

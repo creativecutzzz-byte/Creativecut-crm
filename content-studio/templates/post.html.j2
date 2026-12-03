@@ -53,8 +53,12 @@
 {% for s in post.slides %}{% set i = loop.index %}
 <section class="slide {{ post.format == 'story' and 'story' or '' }} {{ s.theme or '' }}" data-slide="{{ i }}" data-format="{{ post.format }}"{% if post.sticker %} data-sz="{{ post.sticker.placement.x }},{{ post.sticker.placement.y }},{{ post.sticker.placement.w }},{{ post.sticker.placement.h }}"{% endif %}>
   <div class="grain"></div>
+  {% if s.hero %}{% set h = s.hero %}
+  {% if h.glow is not sameas false %}<div class="hero-glow" style="left:{{ h.x + h.w/2 - h.w*0.6 }}px;top:{{ h.y + h.w*0.5 - h.w*0.6 }}px;width:{{ h.w*1.2 }}px;height:{{ h.w*1.2 }}px"></div>{% endif %}
+  <img class="hero {{ 'decor' if h.decor }}" src="../../heroes/{{ h.src }}.png" alt="" style="left:{{ h.x }}px;top:{{ h.y }}px;width:{{ h.w }}px{% if h.rot %};transform:rotate({{ h.rot }}deg){% endif %}">
+  {% endif %}
   {{ top(s, i, n) }}
-  <div class="main {{ s.align or '' }}">
+  <div class="main {{ s.align or '' }}" style="{% if s.tw %}--tw:{{ s.tw }}px;{% endif %}{% if s.hw %}--hw:{{ s.hw }}px;{% endif %}{% if s.pt %}padding-top:{{ s.pt }}px;{% endif %}">
   {% if s.layout == 'cover' %}
     {% if s.kicker %}<p class="kicker">{{ s.kicker|safe }}</p>{% endif %}
     <h1 class="h1" style="{% if s.size %}font-size:{{ s.size }}px{% endif %}">{{ s.headline|safe }}</h1>

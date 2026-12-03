@@ -1,22 +1,31 @@
 {
  "id": "C01",
  "format": "carousel",
- "title": "I analysed 2,654 editing videos from the last 30 days",
- "language": "Hinglish",
+ "title": "I analyzed 2,654 editing videos from the last 30 days",
+ "language": "English",
  "pillar": "Tested AI workflows / original data",
  "tag": "Original data · Dec 2026",
  "slides": [
   {
    "layout": "cover",
    "kicker": "Last 30 days · YouTube",
-   "headline": "Maine 2,654 editing videos <em>analyse</em> kiye",
+   "headline": "I analyzed <em>2,654</em> editing videos",
    "size": 176,
-   "sub": "Premiere, After Effects, Blender aur AI: editors aur motion designers abhi actually kya dekh rahe hain, numbers ke saath."
+   "sub": "What editors are actually watching right now. With numbers.",
+   "tw": 440,
+   "align": "start",
+   "pt": 40,
+   "hero": {
+    "src": "C01",
+    "w": 610,
+    "x": 430,
+    "y": 762
+   }
   },
   {
    "layout": "list",
    "kicker": "Method",
-   "headline": "Kaise kiya (no guesswork)",
+   "headline": "How I did it (no guesswork)",
    "items": [
     {
      "t": "108 searches, 6 niches",
@@ -24,15 +33,15 @@
     },
     {
      "t": "Views ÷ age = views/day",
-     "d": "3 din purani video ko 3 saal purani se compare nahi kiya"
+     "d": "A 3-day-old video is never compared with a 3-year-old one"
     },
     {
-     "t": "Niche median se compare",
-     "d": "Har video apne hi niche ke similar-age videos ke against"
+     "t": "Compared with the niche median",
+     "d": "Each video against similar-age videos in its own niche"
     },
     {
-     "t": "Creator ke normal se compare",
-     "d": "Top 84 videos ko us creator ki last ~30 uploads ke median se check kiya"
+     "t": "Compared with the creator's normal",
+     "d": "The top 84 checked against the median of that creator's last ~30 uploads"
     }
    ],
    "source": "Public YouTube search pages, collected 3 Dec 2026"
@@ -41,20 +50,20 @@
    "layout": "stat",
    "kicker": "Biggest gap",
    "value": "26<small>×</small>",
-   "headline": "“Claude” wale titles vs pure craft tutorials",
-   "body": "Median views/day: titles with <b>“Claude”</b> = <b>2,141</b>. After Effects / Premiere / Blender / motion tutorials <b>bina AI words ke</b> = <b>82</b>.",
+   "headline": "“Claude” titles vs pure craft tutorials",
+   "body": "Median views/day: titles with <b>“Claude”</b> = <b>2,141</b>. After Effects / Premiere / Blender / motion tutorials <b>with no AI words</b> = <b>82</b>.",
    "source": "1,563 videos ≤31 days old from our searches. Not a random sample of YouTube."
   },
   {
    "layout": "point",
    "kicker": "Title style vs median views/day",
-   "headline": "Hype abhi bhi <em>jeet</em> raha hai",
+   "headline": "Hype is still <em>winning</em>",
    "hclass": "h3",
    "visual": {
     "type": "bars",
     "items": [
      {
-      "label": "“…kaise banaye”",
+      "label": "Hindi “how to make”",
       "pct": 100,
       "display": "13,321"
      },
@@ -96,16 +105,16 @@
   },
   {
    "layout": "point",
-   "kicker": "Lekin trap yahan hai",
-   "headline": "Sab ek hi video bana rahe hain",
+   "kicker": "But here's the trap",
+   "headline": "Everyone is making the same video",
    "hclass": "h2",
-   "body": "Sirf hamare sample me ek mahine me <b>47</b> “INSANE / crazy” titles aur <b>27</b> money-claim titles mile. Same promise, same thumbnails.",
-   "after": "Real footage pe <b>honest test</b> — timings, kya toota, kya client ko bhejne layak tha — bahut kam log kar rahe hain. Wahi gap hai."
+   "body": "In our sample alone: <b>47</b> “INSANE / crazy” titles and <b>27</b> money-claim titles in one month. Same promise, same thumbnails.",
+   "after": "Very few people run <b>honest tests</b> on real footage: timings, what broke, what was client-ready. That's the gap."
   },
   {
    "layout": "point",
    "kicker": "vs the creator's own normal",
-   "headline": "Kaunsi videos creator ke liye bhi outlier thi",
+   "headline": "Which videos beat their creator's normal",
    "hclass": "h3",
    "visual": {
     "type": "table",
@@ -144,42 +153,52 @@
   {
    "layout": "cta",
    "kicker": "December plan",
-   "headline": "Hype nahi,<br><em>test</em>",
-   "theme": "forest",
-   "body": "Is mahine har AI claim ko real project files pe test karunga: kitna time bacha, kya toota, kya client ko bhej sakte hain. Results yahin.",
-   "action": "Save karo + follow for the tests",
+   "headline": "No hype.<br>Just <em>tests</em>",
+   "theme": "",
+   "body": "This month I'm testing every AI claim on real project files: time saved, what broke, whether it's client-ready. Results right here.",
+   "action": "Save + follow for the tests",
    "visual": {
     "type": "table",
     "cols": [
-     "Har test me report karunga",
+     "Every test will report",
      ""
     ],
     "rows": [
      [
       "⏱ Time",
-      "Manual vs AI, minutes me"
+      "Manual vs AI, in minutes"
      ],
      [
-      "✂ Kya toota",
+      "✂ What broke",
       "Errors, retries, fixes"
      ],
      [
       "✓ Client-ready?",
-      "Haan / nahi, aur kyun"
+      "Yes / no, and why"
      ]
     ]
-   }
+   },
+   "hero": {
+    "src": "CTA1",
+    "w": 900,
+    "x": 360,
+    "y": 1130,
+    "decor": true,
+    "glow": false
+   },
+   "align": "start",
+   "pt": 40
   }
  ],
- "caption": "Maine pichhle 30 din ki 2,654 editing aur motion design videos ka data nikala (Premiere, After Effects, Blender, AI tools). 📊\n\nSabse bada pattern: “Claude” wale tutorials ka median views/day pure craft tutorials se ~26× zyada tha. Lekin hype titles ki bheed bhi utni hi hai — aur honest, real-footage tests bahut kam.\n\nIsliye December me main har AI claim ko apne real project files pe test karunga aur results share karunga.\n\nMethod: public YouTube search (108 queries, collected 3 Dec 2026), views ÷ age, niche median aur creator ke apne median se comparison. Ye YouTube ka random sample nahi hai — sirf hamari searches ka.\n\nAap kaunsa tool test karwana chahte ho? Comment karo 👇\n\n#videoediting #motiondesign #aftereffects #premierepro #blender3d #aitools #creativecut",
+ "caption": "I pulled data on 2,654 editing and motion design videos from the last 30 days (Premiere, After Effects, Blender, AI tools). 📊\n\nThe biggest pattern: tutorials with \"Claude\" in the title had ~26× the median views/day of pure craft tutorials. But hype titles are just as crowded, and honest tests on real footage are rare.\n\nSo in December I'm testing every AI claim on my own real project files and sharing the results.\n\nMethod: public YouTube search (108 queries, collected 3 Dec 2026), views ÷ age, compared with the niche median and each creator's own median. Not a random sample of YouTube, only our searches.\n\nWhich tool should I test first? Comment below 👇\n\n#videoediting #motiondesign #aftereffects #premierepro #blender3d #aitools",
  "alt": [
-  "Cover slide in bold condensed type: 'Maine 2,654 editing videos analyse kiye', subtitle about what editors watch on YouTube in the last 30 days.",
+  "Dark cover: 'I analyzed 2,654 editing videos'. What editors are actually watching right now. With numbers. A black and lime 3D stacked video-tile bar chart sits bottom right.",
   "Method list: 108 searches across 6 niches, views divided by age, compared with niche median and with each creator's own median.",
   "Large lime number 26× comparing median views per day of videos with Claude in the title (2,141) versus craft tutorials without AI words (82).",
-  "Horizontal bar chart of median views per day by title style, from 'kaise banaye' at 13,321 down to tested or review titles at 190 and craft titles at 82.",
+  "Horizontal bar chart of median views per day by title style, from Hindi how-to titles at 13,321 down to tested or review titles at 190 and craft titles at 82.",
   "Text slide: 47 hype titles and 27 money-claim titles in one month; honest real-footage tests are rare, which is the gap.",
   "Table of videos that outperformed their creator's normal: Blender 5.3 overview 142×, Claude plus Blender commercials 106×, Lumetri to Color Mode 25×, motion design styles 24×, Hindi Claude setup 4×.",
-  "Closing slide on dark green: 'Hype nahi, test', with a scorecard of what each test will report (time, what broke, client-ready or not) and a save and follow button."
+  "Closing slide: 'No hype. Just tests', with a scorecard of what each test will report (time, what broke, client-ready or not) and a save and follow prompt."
  ],
  "sources": [
   {

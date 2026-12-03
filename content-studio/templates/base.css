@@ -157,3 +157,12 @@ pre.code .c { color: var(--subtle); } pre.code .k { color: var(--lime); } pre.co
 table.t td.mono { white-space: nowrap; } table.t td:first-child { word-break: break-word; }
 pre.code, .mono, table.t td.mono { font-variant-ligatures: none; font-feature-settings: "calt" 0, "liga" 0; }
 .top-clean{height:24px}.foot-clean{padding:32px 0 56px}
+/* hero objects (3D renders, transparent PNG) */
+.slide > .hero { position: absolute; z-index: 0; height: auto; pointer-events: none; filter: drop-shadow(0 40px 60px rgba(0,0,0,.45)); }
+.slide.paper > .hero { filter: drop-shadow(0 36px 48px rgba(0,0,0,.22)); }
+.slide > .hero-glow { position: absolute; z-index: 0; border-radius: 50%; pointer-events: none;
+  background: radial-gradient(circle, rgba(200,245,60,.16) 0%, rgba(160,170,160,.10) 35%, transparent 68%); }
+.slide.paper > .hero-glow { background: radial-gradient(circle, rgba(255,255,255,.9) 0%, rgba(255,255,255,.4) 40%, transparent 70%); }
+.slide > .main { z-index: 1; }
+.main[style*="--tw"] .sub, .main[style*="--tw"] .body, .main[style*="--tw"] .list { max-width: var(--tw); }
+.main[style*="--hw"] .h1, .main[style*="--hw"] .h2, .main[style*="--hw"] .h3, .main[style*="--hw"] .quote, .main[style*="--hw"] .cta-h { max-width: var(--hw); }

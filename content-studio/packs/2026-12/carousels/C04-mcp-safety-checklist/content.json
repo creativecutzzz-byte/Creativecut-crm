@@ -10,8 +10,17 @@
    "layout": "cover",
    "kicker": "Claude + AE / Blender / Premiere",
    "headline": "5 checks <em>before</em> you install",
-   "size": 176,
-   "sub": "MCP servers let AI drive your creative apps. Powerful, but that code runs on your machine, next to your client files."
+   "size": 184,
+   "sub": "AI can now drive your creative apps. That code runs next to your client files.",
+   "tw": 440,
+   "align": "start",
+   "pt": 40,
+   "hero": {
+    "src": "C04",
+    "w": 520,
+    "x": 520,
+    "y": 713
+   }
   },
   {
    "layout": "point",
@@ -141,7 +150,7 @@
   },
   {
    "layout": "cta",
-   "theme": "forest",
+   "theme": "",
    "kicker": "This month's test",
    "headline": "Which MCP should I <em>test</em>?",
    "visual": {
@@ -162,12 +171,22 @@
      }
     ]
    },
-   "action": "Save this + vote in the comments"
+   "action": "Save this + vote in the comments",
+   "hero": {
+    "src": "CTA1",
+    "w": 900,
+    "x": 360,
+    "y": 960,
+    "decor": true,
+    "glow": false
+   },
+   "align": "start",
+   "pt": 40
   }
  ],
  "caption": "Tutorials on connecting Claude to After Effects, Blender and Premiere are everywhere right now (in our scan, one Claude + Blender video was running at 106× its creator's normal views per day).\n\nBefore you install an MCP server:\n1. Install only from the official repo (skip forks and zip mirrors)\n2. Check when it was last updated (AE 27 shipped in November)\n3. Read the license\n4. Understand the install command (npx/uvx runs code)\n5. Never test on a client file first: duplicate, back up, review every change\n\nRepo data: GitHub API, Dec 3 2026. Stars aren't proof of safety.\n\nWhich MCP should I test this month? 👇\n\n#aitools #aftereffects #blender3d #premierepro #claude #motiondesign #creativecut",
  "alt": [
-  "Cover: '5 checks before you install' about connecting Claude to After Effects, Blender or Premiere via MCP.",
+  "Dark cover: '5 checks before you install'. AI can now drive your creative apps. That code runs next to your client files. A black and lime 3D padlock with a plug cable sits bottom right.",
   "Flow diagram: AI client, local MCP server, bridge add-on or panel, then the creative app where files are edited.",
   "Table of five GitHub MCP repos with stars, last push date and license as of 3 December 2026; the After Effects one last updated 1 April is highlighted.",
   "Checks 1 and 2: install only from the official source, and check when the repo was last updated.",

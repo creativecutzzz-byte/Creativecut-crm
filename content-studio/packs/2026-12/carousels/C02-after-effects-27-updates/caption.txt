@@ -1,16 +1,16 @@
-After Effects 27 (10 Nov 2026) me kaafi updates aaye. Ye 6 actually workflow badalte hain:
+After Effects 27 (10 Nov 2026) shipped a lot. These 6 actually change your workflow:
 
-1. AI Assistant (beta): expressions explain karta hai, likhta hai, errors dhoondhta hai
-2. Layers as 3D materials: precomp ko 3D object pe material banao
+1. AI Assistant (beta): explains, writes and fixes expressions
+2. Layers as 3D materials: use a precomp as a material on a 3D object
 3. Substance materials on 3D text & shapes
 4. Auto-Save recovery
 5. PNG export compression slider
 6. Adobe Stock panel (+ Contour Paint)
 
-Update se pehle: backup lo, plugins check karo, aur AI ke changes blindly approve mat karo.
+Before you update: back up, check your plugins, and don't blindly approve AI changes.
 
-Kaunsa pehle test karun? Comment me number likho 👇
+Which should I test first? Comment the number 👇
 
 Sources: Adobe AI Assistant docs, CG Channel, ProVideo Coalition, Digital Production.
 
-#aftereffects #motiondesign #motiongraphics #adobe #aitools #creativecut
+#aftereffects #motiondesign #motiongraphics #adobe #aitools

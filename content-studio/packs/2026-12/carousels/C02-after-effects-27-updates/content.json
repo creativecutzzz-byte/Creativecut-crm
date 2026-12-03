@@ -1,25 +1,35 @@
 {
  "id": "C02",
  "format": "carousel",
- "language": "Hinglish",
+ "language": "English",
  "pillar": "Editing / motion breakdown (tool update)",
- "title": "After Effects 27: 6 updates that change the workflow",
+ "title": "After Effects 27: 6 updates that change your workflow",
  "tag": "After Effects 27 · Nov 2026",
  "timely": true,
  "slides": [
   {
    "layout": "cover",
    "kicker": "Released 10 Nov 2026",
-   "headline": "After Effects 27: <em>6 updates</em> jo workflow badalte hain",
-   "sub": "Hype hata ke: kya daily kaam me farak dalega, kya abhi beta hai, aur update se pehle kya check karna hai."
+   "headline": "After Effects 27: <em>6 updates</em>",
+   "sub": "The ones that change your daily workflow, and what's still beta.",
+   "size": 184,
+   "tw": 440,
+   "align": "start",
+   "pt": 40,
+   "hero": {
+    "src": "C02",
+    "w": 540,
+    "x": 500,
+    "y": 702
+   }
   },
   {
    "layout": "point",
    "num": "01",
    "kicker": "AI Assistant · beta",
-   "headline": "Expressions ab <em>samjha</em> bhi deta hai",
+   "headline": "It now <em>explains</em> expressions too",
    "hclass": "h3",
-   "body": "Expression ko plain language me padh ke batata hai, description se naya likhta hai, errors explain karta hai, aur layer rename karne pe references update karta hai.",
+   "body": "It reads an expression back in plain language, writes new ones from a description, explains errors, and updates references when you rename a layer.",
    "visual": {
     "type": "code",
     "code": "<span class=\"c\">// You: \"Explain this\"</span>\n<span class=\"k\">loopOut</span>(<span class=\"s\">\"pingpong\"</span>)\n<span class=\"c\">// AI: plays keyframes forward,\n// then backward, forever.</span>",
@@ -31,9 +41,9 @@
    "layout": "point",
    "num": "02",
    "kicker": "Advanced 3D renderer",
-   "headline": "Layers ab <em>3D materials</em> ban sakte hain",
+   "headline": "Layers can now be <em>3D materials</em>",
    "hclass": "h3",
-   "body": "Animated precomp, solid, image ya video ko 3D object ka material banao. Matlab: UI animation comp seedha 3D phone ki screen pe.",
+   "body": "Use an animated precomp, solid, image or video as a 3D object's material. Translation: your UI animation comp goes straight onto a 3D phone screen.",
    "visual": {
     "type": "layers",
     "title": "Comp: Phone_Hero",
@@ -65,28 +75,28 @@
    "num": "03",
    "kicker": "3D text + shapes",
    "headline": "Substance materials on <em>3D text</em>",
-   "hclass": "h2",
-   "body": "3D text aur shape layers pe Substance 3D materials lagao. Chrome, metal ya plastic title ke liye ab har baar Blender/C4D jaane ki zarurat kam."
+   "hclass": "h1",
+   "body": "Apply Substance 3D materials to 3D text and shape layers. Chrome, metal or plastic titles with fewer trips to Blender or C4D."
   },
   {
    "layout": "list",
-   "kicker": "Chhote updates, daily kaam ke",
-   "headline": "Ye 3 bhi miss mat karna",
+   "kicker": "Small updates, daily wins",
+   "headline": "Don't miss these 3 either",
    "items": [
     {
      "i": "04",
      "t": "Auto-Save recovery",
-     "d": "Crash ke baad kaam jaldi wapas. Phir bhi apna incremental save habit mat chhodo."
+     "d": "Get work back faster after a crash. Keep your incremental-save habit anyway."
     },
     {
      "i": "05",
      "t": "PNG export compression slider",
-     "d": "Same lossless quality, file size vs export speed ka balance."
+     "d": "Same lossless quality; balance file size against export speed."
     },
     {
      "i": "06",
      "t": "Adobe Stock panel",
-     "d": "Stock assets AE ke andar se, app switch kiye bina. (Plus naya Contour Paint effect.)"
+     "d": "Stock assets inside AE, no app switching. (Plus the new Contour Paint effect.)"
     }
    ],
    "source": "CG Channel; ProVideo Coalition AE Portal, Nov 2026"
@@ -94,34 +104,34 @@
   {
    "layout": "list",
    "theme": "paper",
-   "kicker": "Update karne se pehle",
-   "headline": "Client project pe <em>seedha</em> mat jao",
+   "kicker": "Before you update",
+   "headline": "Don't go <em>straight</em> to client work",
    "items": [
     {
-     "t": "Project ka backup lo",
-     "d": "27 me save kiya file purane version me nahi khulega, assume karo."
+     "t": "Back up the project",
+     "d": "Assume a file saved in 27 won't open in older versions."
     },
     {
-     "t": "Plugins check karo",
-     "d": "Third-party plugins ka AE 27 support confirm karo."
+     "t": "Check your plugins",
+     "d": "Confirm AE 27 support for third-party plugins."
     },
     {
-     "t": "AI changes blindly approve mat karo",
-     "d": "Important files pe har expression change khud review karo."
+     "t": "Don't blindly approve AI changes",
+     "d": "Review every expression change on important files yourself."
     },
     {
      "t": "AI Assistant access",
-     "d": "Beta hai, credits use karta hai; team plans pe admin enable karta hai."
+     "d": "It's beta and uses credits; on team plans an admin enables it."
     }
    ],
    "source": "Digital Production review, 17 Nov 2026; Adobe Community"
   },
   {
    "layout": "cta",
-   "kicker": "Mera next test",
-   "headline": "Kaunsa pehle <em>test</em> karun?",
-   "theme": "forest",
-   "body": "Real client-style comp pe test karke time aur results share karunga.",
+   "kicker": "My next test",
+   "headline": "Which should I <em>test</em> first?",
+   "theme": "",
+   "body": "I'll test it on a real client-style comp and share the time and results.",
    "visual": {
     "type": "chips",
     "items": [
@@ -140,12 +150,22 @@
      }
     ]
    },
-   "action": "Comment karo: 1, 2, 3 ya 4"
+   "action": "Comment: 1, 2, 3 or 4",
+   "hero": {
+    "src": "CTA1",
+    "w": 900,
+    "x": 360,
+    "y": 960,
+    "decor": true,
+    "glow": false
+   },
+   "align": "start",
+   "pt": 40
   }
  ],
- "caption": "After Effects 27 (10 Nov 2026) me kaafi updates aaye. Ye 6 actually workflow badalte hain:\n\n1. AI Assistant (beta): expressions explain karta hai, likhta hai, errors dhoondhta hai\n2. Layers as 3D materials: precomp ko 3D object pe material banao\n3. Substance materials on 3D text & shapes\n4. Auto-Save recovery\n5. PNG export compression slider\n6. Adobe Stock panel (+ Contour Paint)\n\nUpdate se pehle: backup lo, plugins check karo, aur AI ke changes blindly approve mat karo.\n\nKaunsa pehle test karun? Comment me number likho 👇\n\nSources: Adobe AI Assistant docs, CG Channel, ProVideo Coalition, Digital Production.\n\n#aftereffects #motiondesign #motiongraphics #adobe #aitools #creativecut",
+ "caption": "After Effects 27 (10 Nov 2026) shipped a lot. These 6 actually change your workflow:\n\n1. AI Assistant (beta): explains, writes and fixes expressions\n2. Layers as 3D materials: use a precomp as a material on a 3D object\n3. Substance materials on 3D text & shapes\n4. Auto-Save recovery\n5. PNG export compression slider\n6. Adobe Stock panel (+ Contour Paint)\n\nBefore you update: back up, check your plugins, and don't blindly approve AI changes.\n\nWhich should I test first? Comment the number 👇\n\nSources: Adobe AI Assistant docs, CG Channel, ProVideo Coalition, Digital Production.\n\n#aftereffects #motiondesign #motiongraphics #adobe #aitools",
  "alt": [
-  "Cover: 'After Effects 27: 6 updates jo workflow badalte hain', released 10 November 2026.",
+  "Dark cover: 'After Effects 27: 6 updates'. The ones that change your daily workflow, and what's still beta. A black and lime 3D keyframe diamond sits bottom right.",
   "Update 1, AI Assistant beta: explains, writes and fixes expressions. Code diagram shows loopOut pingpong with a plain-language explanation.",
   "Update 2: layers as 3D materials. Diagram of a layer panel where an animated UI precomp is the material for a 3D phone model.",
   "Update 3: Substance 3D materials on 3D text and shape layers.",

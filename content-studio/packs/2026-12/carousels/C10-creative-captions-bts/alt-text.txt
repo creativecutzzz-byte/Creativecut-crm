@@ -1,4 +1,4 @@
-Slide 1: Cover: 'Maine apna caption plugin kyun banaya', behind the scenes of Creative Captions for After Effects.
+Slide 1: Dark cover: 'Why I built my own caption plugin'. Hindi, Hinglish and English captions. No footage upload. A black and lime 3D speech bubble with caption bars and a microphone sits bottom right.
 Slide 2: Problem slide: most caption tools upload client footage to the cloud; Hinglish captions need manual fixing.
 Slide 3: Flow: select audio in After Effects, local speech model, word-level timing, styled editable caption layers.
 Slide 4: Specs table: 37+ styles, 22+ languages with English, Hindi and Hinglish on Basic, 24 sound effects on Pro, After Effects 2022+ on Windows and Mac, about 1 to 2 GB disk.

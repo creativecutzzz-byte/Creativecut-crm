@@ -10,16 +10,25 @@
   {
    "layout": "cover",
    "kicker": "Blender 5.3 · last release of 2026",
-   "headline": "5 updates <em>motion designers</em> will use",
-   "size": 160,
-   "sub": "Not all 100+ changes. Just the ones that save time on product shots, titles and client edits."
+   "headline": "Blender 5.3: <em>5 updates</em> you'll use",
+   "size": 176,
+   "sub": "Not all 100+ changes. Just the ones that save motion designers time.",
+   "tw": 440,
+   "align": "start",
+   "pt": 40,
+   "hero": {
+    "src": "C05",
+    "w": 460,
+    "x": 580,
+    "y": 708
+   }
   },
   {
    "layout": "point",
    "num": "01",
    "kicker": "Officially announced",
    "headline": "Native <em>Gaussian splats</em>",
-   "hclass": "h2",
+   "hclass": "h1",
    "body": "Import and render 3D Gaussian splats directly in Blender. Use case: a scanned real location as the backdrop for your product or title.",
    "after": "<b>Note:</b> coverage says export isn't supported yet.",
    "source": "Blender official announcement; GameFromScratch"
@@ -96,16 +105,26 @@
   },
   {
    "layout": "cta",
-   "theme": "forest",
+   "theme": "",
    "kicker": "Your turn",
    "headline": "Which one will you try <em>first</em>?",
    "body": "Blender's official 5.3 overview ran at 142× the channel's normal views. The interest is real.",
-   "action": "Comment: splats, DLSS or VSE?"
+   "action": "Comment: splats, DLSS or VSE?",
+   "hero": {
+    "src": "CTA1",
+    "w": 900,
+    "x": 360,
+    "y": 960,
+    "decor": true,
+    "glow": false
+   },
+   "align": "start",
+   "pt": 40
   }
  ],
  "caption": "Blender 5.3 is out, the last release of 2026. Five updates motion designers will actually use:\n\n1. Native Gaussian splats (import + render)\n2. DLSS viewport denoiser (NVIDIA)\n3. VSE ripple editing + initial OpenTimelineIO\n4. Loop Tools built in\n5. Vulkan by default on Windows/Linux\n\n1–2 are from Blender's official announcement; 3–5 from release coverage. Check the full notes on blender.org.\n\nMid-project? Finish in the version you started, install the new one separately.\n\nWhich will you try first? 👇\n\n#blender3d #b3d #motiondesign #3dart #productanimation #creativecut",
  "alt": [
-  "Cover: '5 updates motion designers will use' for Blender 5.3.",
+  "Dark cover: 'Blender 5.3: 5 updates you'll use'. Not all 100+ changes. Just the ones that save motion designers time. A black and lime 3D glowing particle sphere on a pedestal sits bottom right.",
   "Feature 1: native Gaussian splats import and render, used as a scanned backdrop for product shots.",
   "Feature 2: DLSS viewport denoiser for Cycles on NVIDIA GPUs.",
   "Features 3 to 5: Video Sequencer ripple editing with OpenTimelineIO, built-in Loop Tools, Vulkan default.",

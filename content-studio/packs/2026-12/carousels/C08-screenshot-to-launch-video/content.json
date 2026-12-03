@@ -9,9 +9,19 @@
   {
    "layout": "cover",
    "kicker": "For SaaS & AI teams",
-   "headline": "Shipped a feature? Don't post a <em>screenshot</em>",
+   "headline": "Shipped a feature? Skip the <em>screenshot</em>",
    "size": 160,
-   "sub": "Here's the 6-frame storyboard we use to turn one UI screen into a 30-second launch video."
+   "sub": "Our 6-frame storyboard turns one UI screen into a launch video.",
+   "tw": 440,
+   "align": "start",
+   "pt": 40,
+   "hero": {
+    "src": "C08",
+    "w": 420,
+    "x": 620,
+    "y": 681,
+    "rot": 4
+   }
   },
   {
    "layout": "point",
@@ -181,16 +191,26 @@
   },
   {
    "layout": "cta",
-   "theme": "forest",
+   "theme": "",
    "kicker": "Want to see yours?",
    "headline": "Free <em>15-second</em> teaser",
    "body": "Send your product link. We'll animate one product screen, yours to keep whether or not we work together.",
-   "action": "DM us “teaser”"
+   "action": "DM us “teaser”",
+   "hero": {
+    "src": "CTA1",
+    "w": 900,
+    "x": 360,
+    "y": 960,
+    "decor": true,
+    "glow": false
+   },
+   "align": "start",
+   "pt": 40
   }
  ],
  "caption": "Most feature launches get announced with a static screenshot. Here's the 6-frame storyboard we use to turn that same screen into a 30-second launch video:\n\n1. Hook in your customer's words\n2. The screenshot “unfreezes”\n3. Zoom to the one action\n4. Show the result (only measured numbers)\n5. Who it's for\n6. Logo + one CTA\n\nThen plan cut-downs up front: 9:16 reel, 15s ad, 6s bumper.\n\nShipping something this month? DM us “teaser” and we'll animate one product screen for free.\n\n#saas #productmarketing #motiondesign #explainervideo #uianimation #creativecut",
  "alt": [
-  "Cover: 'Shipped a feature? Don't post a screenshot' for SaaS teams.",
+  "Dark cover: 'Shipped a feature? Skip the screenshot'. Our 6-frame storyboard turns one UI screen into a launch video. A black and lime 3D smartphone with a play button bursting out sits bottom right.",
   "Storyboard timeline diagram of a 30-second launch video split into six numbered frames with hook, result and CTA text marks.",
   "Frames 1 to 3: hook in the customer's words, the screenshot unfreezes, zoom to one action.",
   "Frames 4 to 6: result state with measured numbers only, who it's for, logo and one CTA.",

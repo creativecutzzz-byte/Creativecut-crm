@@ -1,4 +1,4 @@
-Slide 1: Cover: '5 expressions to ask AI for' with a 4-step check, for After Effects.
+Slide 1: Dark cover: '5 expressions to ask AI for'. Plus a 4-step check before anything reaches a client project. A black and lime 3D curly braces with a bouncing ball sits bottom right.
 Slide 2: Code card: wiggle(2, 30) for a hand-held shake and loopOut('cycle') to repeat keyframes, with an example prompt.
 Slide 3: Code card: valueAtTime(time - 0.1) on the Leader layer's position to follow with a delay for cascades.
 Slide 4: Code card: linear() mapping a 0 to 100 slider control to 0 to 360 degrees rotation.

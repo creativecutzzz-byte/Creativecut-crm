@@ -1,11 +1,11 @@
-Sach bataun? Is mahine ke 20 posts ek AI pipeline se bane.
+Honest confession: this month's 20 posts came out of an AI pipeline.
 
-AI ne kiya: 108 searches me 2,654 YouTube videos ka data, har idea ko 100 me score, templates se design, aur automatic QA (size, overflow, text size, story safe zones).
+What AI did: pulled data on 2,654 YouTube videos from 108 searches, scored every idea out of 100, designed from templates, and ran automatic QA (size, overflow, text size, story safe zones).
 
-Maine kiya: topics aur claims approve, fake proof zero (UI diagrams labelled), aur final publish.
+What I did: approved topics and claims, kept fake proof at zero (UI diagrams are labeled), and made the final publish call.
 
-Kya toota: Instagram data login wall ke peeche, Adobe/Blender pages ne automated access mana kiya, aur do unverified AI news claims drop karne pade.
+What broke: Instagram data sits behind a login wall, Adobe/Blender pages refused automated access, and two unverified AI news claims had to be dropped.
 
-Full walkthrough chahiye? Comment “PIPELINE” 👇
+Want the full walkthrough? Comment "PIPELINE" 👇
 
-#aiworkflow #contentcreation #motiondesign #behindthescenes #automation #creativecut
+#aiworkflow #contentcreation #motiondesign #behindthescenes #automation

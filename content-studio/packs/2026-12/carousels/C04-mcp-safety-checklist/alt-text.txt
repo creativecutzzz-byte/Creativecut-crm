@@ -1,4 +1,4 @@
-Slide 1: Cover: '5 checks before you install' about connecting Claude to After Effects, Blender or Premiere via MCP.
+Slide 1: Dark cover: '5 checks before you install'. AI can now drive your creative apps. That code runs next to your client files. A black and lime 3D padlock with a plug cable sits bottom right.
 Slide 2: Flow diagram: AI client, local MCP server, bridge add-on or panel, then the creative app where files are edited.
 Slide 3: Table of five GitHub MCP repos with stars, last push date and license as of 3 December 2026; the After Effects one last updated 1 April is highlighted.
 Slide 4: Checks 1 and 2: install only from the official source, and check when the repo was last updated.

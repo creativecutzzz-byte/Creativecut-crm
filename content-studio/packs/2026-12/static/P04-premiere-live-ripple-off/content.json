@@ -1,17 +1,17 @@
 {
  "id": "P04",
  "format": "static",
- "language": "Hinglish",
+ "language": "English",
  "pillar": "Editing tip",
  "title": "Premiere 27 lets you turn off Live Ripple Edit",
  "tag": "Premiere 27 tip",
  "slides": [
   {
    "layout": "point",
-   "kicker": "Ripple trim laggy lagta hai?",
-   "headline": "Premiere 27 me <em>Live Ripple</em> off kar sakte ho",
+   "kicker": "Ripple trims lagging?",
+   "headline": "Premiere 27 lets you turn off <em>Live Ripple</em>",
    "hclass": "h2",
-   "body": "Naya preference: ripple trim ka result mouse chhodne ke <b>baad</b> update hota hai. Heavy timelines pe trimming smooth.",
+   "body": "New preference: the ripple trim updates <b>after</b> you release the mouse. Smoother trimming on heavy timelines.",
    "visual": {
     "type": "timeline",
     "title": "Ripple trim · Live Ripple off",
@@ -62,12 +62,19 @@
     "playhead": 34,
     "label": "Diagram · not a screenshot"
    },
-   "source": "Adobe Premiere 27.0 release notes (via coverage)"
+   "source": "Adobe Premiere 27.0 release notes (via coverage)",
+   "hero": {
+    "src": "P04",
+    "w": 330,
+    "x": 700,
+    "y": 90
+   },
+   "hw": 620
   }
  ],
- "caption": "Bade timelines pe ripple trim karte waqt Premiere atakta hai? Premiere 27.0 me naya preference hai jisse Live Ripple Edit off ho jata hai: baaki clips tab shift hote hain jab aap mouse chhodte ho.\n\nChhota change, par heavy edits me kaafi smooth.\n\nSource: Adobe Premiere 27.0 release notes.\n\n#premierepro #editingtips #videoediting #premiere27 #creativecut",
+ "caption": "Does Premiere stutter when you ripple trim on big timelines? Premiere 27.0 adds a preference to turn off Live Ripple Edit: the other clips shift only when you release the mouse.\n\nSmall change, much smoother on heavy edits.\n\nSource: Adobe Premiere 27.0 release notes.\n\n#premierepro #editingtips #videoediting #premiere27",
  "alt": [
-  "Tip poster: 'Premiere 27 me Live Ripple off kar sakte ho' with a timeline diagram where clips B and C wait until the trim on clip A is released."
+  "Tip poster: 'Premiere 27 lets you turn off Live Ripple' with a timeline diagram where clips B and C wait until the trim is released. A black and lime 3D toggle switch set to off accents the layout. A black and lime 3D toggle switch set to off accents the layout. A black and lime 3D toggle switch set to off accents the layout."
  ],
  "sources": [
   {

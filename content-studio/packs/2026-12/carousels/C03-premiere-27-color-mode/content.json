@@ -1,7 +1,7 @@
 {
  "id": "C03",
  "format": "carousel",
- "language": "Hinglish",
+ "language": "English",
  "pillar": "Editing breakdown (tool update)",
  "title": "Premiere 27: Lumetri panel retired, Color Mode explained",
  "tag": "Premiere 27 · Nov 2026",
@@ -10,15 +10,25 @@
   {
    "layout": "cover",
    "kicker": "Premiere 27.0",
-   "headline": "Lumetri panel <em>retire</em> ho gaya. Ab kya?",
-   "sub": "Color Mode out of beta hai. Kya badla, kya missing hai, aur running projects ke saath safe upgrade kaise karein."
+   "headline": "Lumetri panel <em>retired</em>. Now what?",
+   "sub": "Color Mode is out of beta. What changed, and what's missing.",
+   "size": 176,
+   "tw": 440,
+   "align": "start",
+   "pt": 40,
+   "hero": {
+    "src": "C03",
+    "w": 600,
+    "x": 440,
+    "y": 963
+   }
   },
   {
    "layout": "point",
-   "kicker": "Kya badla",
-   "headline": "Grading ab edit ke <em>bagal</em> me",
+   "kicker": "What changed",
+   "headline": "Grading now sits <em>next to</em> the edit",
    "hclass": "h3",
-   "body": "Color Mode ek naya grading workspace hai, edit timeline ke right next to. <b>Lumetri Color panel</b> retire hua hai, lekin <b>Lumetri effect</b> abhi bhi hai aur purane grades editable rehte hain.",
+   "body": "Color Mode is a new grading workspace right next to the edit timeline. The <b>Lumetri Color panel</b> is retired, but the <b>Lumetri effect</b> stays and old grades remain editable.",
    "visual": {
     "type": "timeline",
     "title": "Sequence 01 · Color Mode",
@@ -83,24 +93,24 @@
   {
    "layout": "point",
    "kicker": "26.x vs 27.0",
-   "headline": "Kahan gaya kya",
+   "headline": "What moved where",
    "hclass": "h2",
    "visual": {
     "type": "split",
     "left": {
-     "label": "Pehle (26.x)",
+     "label": "Before (26.x)",
      "items": [
       "Lumetri Color panel",
-      "Basic grading, finishing ke liye Resolve export",
+      "Basic grading, export to Resolve to finish",
       "Grade = effect on clip"
      ]
     },
     "right": {
-     "label": "Ab (27.0)",
+     "label": "Now (27.0)",
      "items": [
       "Color Mode workspace",
-      "Zyada editors Premiere me hi finish kar sakte hain",
-      "Lumetri effect still works, Properties me edit"
+      "More editors can finish inside Premiere",
+      "Lumetri effect still works, edit it in Properties"
      ]
     }
    },
@@ -109,19 +119,19 @@
   {
    "layout": "list",
    "kicker": "Honest review",
-   "headline": "Kya abhi <em>missing</em> hai",
+   "headline": "What's still <em>missing</em>",
    "items": [
     {
      "t": "RGB curves",
-     "d": "ProVideo Coalition ke reviewer ne specifically RGB curves ko miss kiya."
+     "d": "The ProVideo Coalition reviewer specifically missed RGB curves."
     },
     {
      "t": "Pen tablet control",
-     "d": "Adobe forum pe ek user report: Wacom ke saath controls bahut sensitive. (User report, sab pe lagu ho zaruri nahi.)"
+     "d": "One user report on Adobe's forum: controls feel too sensitive with a Wacom. (A single report, may not apply to everyone.)"
     },
     {
-     "t": "Resolve replacement?",
-     "d": "Videomaker: Hollywood-level grading ke liye nahi, par zyada editors ke liye kaafi."
+     "t": "A Resolve replacement?",
+     "d": "Videomaker: not Hollywood-level grading, but enough for most editors."
     }
    ],
    "source": "ProVideo Coalition; Adobe Community thread; Videomaker"
@@ -130,47 +140,57 @@
    "layout": "point",
    "theme": "paper",
    "kicker": "Safe upgrade rule",
-   "headline": "Running project? <em>26.x</em> me khatam karo",
-   "hclass": "h3",
-   "body": "Adobe khud kehta hai: jo project Lumetri pe heavily depend karta hai, use pehle Premiere 26.x me complete karo, phir naye projects Color Mode me shuru karo.",
-   "after": "Creative Cloud app se purana version side-by-side install rakh sakte ho."
+   "headline": "Mid-project? Finish it in <em>26.x</em>",
+   "hclass": "h1",
+   "body": "Adobe's own advice: finish projects that lean heavily on Lumetri in Premiere 26.x first, then start new projects in Color Mode.",
+   "after": "You can keep the older version installed side by side from the Creative Cloud app."
   },
   {
    "layout": "list",
-   "kicker": "27.0 me aur kya",
-   "headline": "Ye bhi note karo",
+   "kicker": "Also in 27.0",
+   "headline": "Worth noting",
    "items": [
     {
-     "t": "Enhance Audio: naye controls",
+     "t": "Enhance Audio: new controls",
      "d": "Plus Separate Crosstalk (Premiere Pro Club)."
     },
     {
-     "t": "Live Ripple Edit off kar sakte ho",
-     "d": "Naya preference: ripple trim mouse chhodne ke baad update hota hai."
+     "t": "Live Ripple Edit can be turned off",
+     "d": "New preference: the ripple trim updates after you release the mouse."
     },
     {
-     "t": "8 naye effects",
-     "d": "Bevel Alpha, Posterize, Zoom Blur aur aur bhi."
+     "t": "8 new effects",
+     "d": "Bevel Alpha, Posterize, Zoom Blur and more."
     },
     {
-     "t": "NVIDIA RTX pe faster AI",
-     "d": "Enhance Audio, Auto Reframe Windows + RTX pe tez."
+     "t": "Faster AI on NVIDIA RTX",
+     "d": "Enhance Audio and Auto Reframe run faster on Windows + RTX."
     }
    ],
    "source": "Adobe release notes via ProVideo Coalition & Premiere Pro Club"
   },
   {
    "layout": "cta",
-   "theme": "forest",
-   "kicker": "Next video aapke questions pe",
-   "headline": "Color Mode me kya <em>confuse</em> kar raha hai?",
-   "body": "Sabse common sawaalon pe screen-recorded breakdown banaunga.",
-   "action": "Comment me apna sawaal likho"
+   "theme": "",
+   "kicker": "Next video answers your questions",
+   "headline": "What's <em>confusing</em> about Color Mode?",
+   "body": "I'll make a screen-recorded breakdown of the most common questions.",
+   "action": "Drop your question in the comments",
+   "hero": {
+    "src": "CTA1",
+    "w": 900,
+    "x": 360,
+    "y": 960,
+    "decor": true,
+    "glow": false
+   },
+   "align": "start",
+   "pt": 40
   }
  ],
- "caption": "Premiere 27 me Lumetri Color panel retire ho gaya aur Color Mode out of beta aa gaya.\n\nShort version:\n• Grading ab edit timeline ke bagal me (Color Mode)\n• Lumetri effect abhi bhi kaam karta hai, purane grades editable\n• Missing: RGB curves (ProVideo Coalition review)\n• Running Lumetri-heavy project? Adobe ki salah: 26.x me khatam karo\n\nBonus: ab Live Ripple Edit off kar sakte ho, Enhance Audio ke naye controls, 8 naye effects.\n\nColor Mode me kya confuse kar raha hai? Comment karo, next breakdown unhi pe 👇\n\n#premierepro #videoediting #colorgrading #adobe #editingtips #creativecut",
+ "caption": "Premiere 27 retired the Lumetri Color panel and took Color Mode out of beta.\n\nShort version:\n• Grading now sits next to the edit timeline (Color Mode)\n• The Lumetri effect still works and old grades stay editable\n• Missing: RGB curves (ProVideo Coalition review)\n• Mid-project on a Lumetri-heavy edit? Adobe's advice: finish it in 26.x\n\nBonus: you can now turn off Live Ripple Edit, plus new Enhance Audio controls and 8 new effects.\n\nWhat's confusing you about Color Mode? Comment, and the next breakdown covers it 👇\n\n#premierepro #videoediting #colorgrading #adobe #editingtips",
  "alt": [
-  "Cover: 'Lumetri panel retire ho gaya. Ab kya?' about Premiere 27 Color Mode.",
+  "Dark cover: 'Lumetri panel retired. Now what?'. Color Mode is out of beta. What changed, and what's missing. A black and lime 3D colour-grading trackball dials sits bottom right.",
   "Diagram of a Premiere timeline in Color Mode with graded A-cam and B-cam clips; text says Lumetri panel retired but Lumetri effect remains.",
   "Before and after comparison: Premiere 26.x with Lumetri panel versus 27.0 with Color Mode workspace.",
   "List of what's missing: RGB curves, pen tablet sensitivity (user report), not a full Resolve replacement.",

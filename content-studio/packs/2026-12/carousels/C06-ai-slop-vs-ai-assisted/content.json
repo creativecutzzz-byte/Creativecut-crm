@@ -10,8 +10,17 @@
    "layout": "cover",
    "kicker": "For brands and SaaS teams",
    "headline": "Your audience can spot <em>AI slop</em>",
-   "size": 176,
-   "sub": "Here's where AI genuinely improves a launch video, and where it quietly costs you trust."
+   "size": 184,
+   "sub": "Where AI helps a launch video, and where it quietly costs you trust.",
+   "tw": 440,
+   "align": "start",
+   "pt": 40,
+   "hero": {
+    "src": "C06",
+    "w": 480,
+    "x": 600,
+    "y": 741
+   }
   },
   {
    "layout": "stat",
@@ -90,16 +99,26 @@
   },
   {
    "layout": "cta",
-   "theme": "forest",
+   "theme": "",
    "kicker": "Launching something?",
    "headline": "Get a free <em>15-second</em> teaser",
    "body": "Send your product link. We'll animate one product screen, yours to keep whether or not we work together.",
-   "action": "DM us “teaser”"
+   "action": "DM us “teaser”",
+   "hero": {
+    "src": "CTA1",
+    "w": 900,
+    "x": 360,
+    "y": 960,
+    "decor": true,
+    "glow": false
+   },
+   "align": "start",
+   "pt": 40
   }
  ],
  "caption": "AI is in every editing tool now, and audiences have noticed. In Sprout Social's 2026 report, 56% of users said they see AI slop often or very often, and the top grievance was AI content posted without a label.\n\nOur line:\n✕ Fake faces, unlabeled AI voice, generic AI b-roll\n✓ Captions, cleanup, resizing, concept frames\n\nStory, timing, taste and final review stay human, and we tell clients where AI was used.\n\nLaunching a feature? DM us “teaser” for a free 15-second motion teaser of one product screen.\n\nSources: Sprout Social 2026 social media report; Animoto AI video survey (both vendor research).\n\n#saasmarketing #videomarketing #motiondesign #productmarketing #aiworkflow #creativecut",
  "alt": [
-  "Cover: 'Your audience can spot AI slop' for brands and SaaS teams.",
+  "Dark cover: 'Your audience can spot AI slop'. Where AI helps a launch video, and where it quietly costs you trust. A black and lime 3D mannequin head with a glowing glitch crack sits bottom right.",
   "Stat 56%: share of social users who see AI slop often, per Sprout Social 2026; half of Gen Z unfollowed or blocked a brand over it.",
   "Stat 77.9%: consumers who still trust videos with real people most, per Animoto, while 84% of marketers use AI for video.",
   "Comparison: what costs trust (fake faces, unlabeled AI voice, generic AI b-roll) versus what improves work (captions, cleanup, concept frames).",

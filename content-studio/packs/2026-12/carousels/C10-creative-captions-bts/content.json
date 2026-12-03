@@ -1,7 +1,7 @@
 {
  "id": "C10",
  "format": "carousel",
- "language": "Hinglish",
+ "language": "English",
  "pillar": "Behind-the-scenes proof (own tool)",
  "title": "Why I built my own After Effects caption plugin",
  "tag": "Creative Captions · v0.9.9",
@@ -9,41 +9,50 @@
   {
    "layout": "cover",
    "kicker": "Behind the scenes",
-   "headline": "Maine apna <em>caption plugin</em> kyun banaya",
-   "size": 168,
-   "sub": "Creative Cut ke kaam se nikla ek After Effects tool: Hindi, Hinglish aur English captions, bina footage upload kiye."
+   "headline": "Why I built my own <em>caption plugin</em>",
+   "size": 176,
+   "sub": "Hindi, Hinglish and English captions. No footage upload.",
+   "tw": 440,
+   "align": "start",
+   "pt": 40,
+   "hero": {
+    "src": "C10",
+    "w": 500,
+    "x": 540,
+    "y": 747
+   }
   },
   {
    "layout": "point",
    "kicker": "Problem",
-   "headline": "Client footage <em>upload</em> karna padta tha",
-   "hclass": "h3",
-   "body": "Zyada caption tools audio cloud pe bhejte hain. Client ka unreleased launch ya private interview? Wahan ye risk lena theek nahi lagta.",
-   "after": "Aur Hinglish captions ko har baar manually theek karna, alag sir-dard."
+   "headline": "Client footage had to be <em>uploaded</em>",
+   "hclass": "h1",
+   "body": "Most caption tools send audio to the cloud. A client's unreleased launch or a private interview? That's not a risk I wanted to take.",
+   "after": "And fixing Hinglish captions by hand every single time was its own headache."
   },
   {
    "layout": "point",
-   "kicker": "Kaise kaam karta hai",
-   "headline": "Sab kuch <em>local</em>",
+   "kicker": "How it works",
+   "headline": "Everything stays <em>local</em>",
    "hclass": "h3",
    "visual": {
     "type": "flow",
     "steps": [
      {
-      "x": "AE me audio/clip select",
+      "x": "Select audio/clip in AE",
       "y": "One click"
      },
      {
-      "x": "Speech model aapke computer pe",
-      "y": "Model sirf pehli baar download hota hai"
+      "x": "Speech model on your computer",
+      "y": "Downloaded once, the first time"
      },
      {
       "x": "Word-level timing",
-      "y": "Har shabd apni timing pe"
+      "y": "Every word on its own timing"
      },
      {
       "x": "Styled caption layers in AE",
-      "y": "Editable, on-brand, aapki comp me",
+      "y": "Editable, on-brand, in your comp",
       "human": true
      }
     ]
@@ -52,7 +61,7 @@
   {
    "layout": "point",
    "kicker": "Specs",
-   "headline": "Kya milta hai",
+   "headline": "What you get",
    "hclass": "h3",
    "visual": {
     "type": "table",
@@ -89,28 +98,28 @@
    "layout": "list",
    "theme": "paper",
    "kicker": "Honest fit check",
-   "headline": "Kiske liye <em>nahi</em> hai",
+   "headline": "Who it's <em>not</em> for",
    "items": [
     {
-     "t": "AE 2022 se purana version",
-     "d": "Support nahi. Kuch per-word typography ke liye AE 24.3+ chahiye."
+     "t": "AE older than 2022",
+     "d": "Not supported. Some per-word typography needs AE 24.3+."
     },
     {
-     "t": "Sirf phone pe editing",
-     "d": "Ye After Effects plugin hai, mobile app nahi."
+     "t": "Phone-only editing",
+     "d": "It's an After Effects plugin, not a mobile app."
     },
     {
-     "t": "Mac pe setup",
-     "d": "Homebrew, whisper-cpp aur ffmpeg install karne padte hain."
+     "t": "Mac setup",
+     "d": "You'll need to install Homebrew, whisper-cpp and ffmpeg."
     }
    ]
   },
   {
    "layout": "cta",
-   "theme": "forest",
-   "kicker": "Try karna hai?",
-   "headline": "Link <em>bio</em> me",
-   "body": "First purchase pe 14-day money-back guarantee. Feature request ho to comment karo, roadmap me jayega.",
+   "theme": "",
+   "kicker": "Want to try it?",
+   "headline": "Link in <em>bio</em>",
+   "body": "14-day money-back guarantee on your first purchase. Got a feature request? Comment and it goes on the roadmap.",
    "action": "tools.creativecut.in",
    "visual": {
     "type": "chips",
@@ -129,12 +138,22 @@
       "t": "AE 2022+"
      }
     ]
-   }
+   },
+   "hero": {
+    "src": "CTA1",
+    "w": 900,
+    "x": 360,
+    "y": 960,
+    "decor": true,
+    "glow": false
+   },
+   "align": "start",
+   "pt": 40
   }
  ],
- "caption": "Creative Cut ke client kaam me ek problem baar-baar aati thi: captions ke liye footage cloud pe upload karna, aur Hinglish captions ko manually theek karna.\n\nIsliye Creative Captions banaya, ek After Effects plugin:\n• Speech → animated captions, one click\n• Transcription aapke computer pe hi (footage upload nahi hota)\n• Hindi, Hinglish, English (+22 languages in Pro)\n• 37+ styles, AE 2022+, Windows & Mac\n\nHonest note: AE 2022 se purane version pe nahi chalega, aur Mac pe thoda setup lagta hai.\n\nLink bio me: tools.creativecut.in\n\n#aftereffects #captions #hinglish #videoediting #motiondesign #creativecut",
+ "caption": "One problem kept coming up in Creative Cut's client work: uploading footage to the cloud just to get captions, then fixing Hinglish captions by hand.\n\nSo I built Creative Captions, an After Effects plugin:\n• Speech → animated captions in one click\n• Transcription runs on your computer (no footage upload)\n• Hindi, Hinglish, English (+22 languages in Pro)\n• 37+ styles, AE 2022+, Windows & Mac\n\nHonest note: it won't run on AE older than 2022, and Mac needs a little setup.\n\nLink in bio: tools.creativecut.in\n\n#aftereffects #captions #videoediting #motiondesign #aeplugin",
  "alt": [
-  "Cover: 'Maine apna caption plugin kyun banaya', behind the scenes of Creative Captions for After Effects.",
+  "Dark cover: 'Why I built my own caption plugin'. Hindi, Hinglish and English captions. No footage upload. A black and lime 3D speech bubble with caption bars and a microphone sits bottom right.",
   "Problem slide: most caption tools upload client footage to the cloud; Hinglish captions need manual fixing.",
   "Flow: select audio in After Effects, local speech model, word-level timing, styled editable caption layers.",
   "Specs table: 37+ styles, 22+ languages with English, Hindi and Hinglish on Basic, 24 sound effects on Pro, After Effects 2022+ on Windows and Mac, about 1 to 2 GB disk.",

@@ -10,13 +10,21 @@
    "layout": "quote",
    "kicker": "Editing in 2026",
    "text": "AI can cut the silences. <em>It can't find the story.</em>",
-   "size": 150,
-   "body": "Tools now remove silences and bad takes automatically. Deciding what the video is actually about is still the job."
+   "size": 132,
+   "body": "Tools remove silences automatically. Deciding what the video is about is still the job.",
+   "hero": {
+    "src": "P02",
+    "w": 380,
+    "x": 660,
+    "y": 851
+   },
+   "tw": 520,
+   "hw": 620
   }
  ],
  "caption": "Silence removal, bad-take detection, auto reframe: the mechanical part of editing is getting automated fast (one AutoCut silence-removal tutorial in our December scan was pulling ~21,000 views a day).\n\nGood. That leaves more time for the part that matters: deciding what the video is about, what to cut, and when the viewer needs a beat.\n\nAgree or disagree? 👇\n\n#videoediting #editing #aiworkflow #storytelling #creativecut",
  "alt": [
-  "Bold typographic poster: 'AI can cut the silences. It can't find the story.' with a line about deciding what the video is about."
+  "Bold typographic poster: 'AI can cut the silences. It can't find the story.' with a line about deciding what the video is about. A black and lime 3D scissors cutting an audio waveform accents the layout. A black and lime 3D scissors cutting an audio waveform accents the layout. A black and lime 3D scissors cutting an audio waveform accents the layout. A black and lime 3D scissors cutting an audio waveform accents the layout. A black and lime 3D scissors cutting an audio waveform accents the layout. A black and lime 3D scissors cutting an audio waveform accents the layout. A black and lime 3D scissors cutting an audio waveform accents the layout."
  ],
  "sources": [
   {

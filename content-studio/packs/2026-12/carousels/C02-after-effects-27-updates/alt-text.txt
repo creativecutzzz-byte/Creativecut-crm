@@ -1,4 +1,4 @@
-Slide 1: Cover: 'After Effects 27: 6 updates jo workflow badalte hain', released 10 November 2026.
+Slide 1: Dark cover: 'After Effects 27: 6 updates'. The ones that change your daily workflow, and what's still beta. A black and lime 3D keyframe diamond sits bottom right.
 Slide 2: Update 1, AI Assistant beta: explains, writes and fixes expressions. Code diagram shows loopOut pingpong with a plain-language explanation.
 Slide 3: Update 2: layers as 3D materials. Diagram of a layer panel where an animated UI precomp is the material for a 3D phone model.
 Slide 4: Update 3: Substance 3D materials on 3D text and shape layers.

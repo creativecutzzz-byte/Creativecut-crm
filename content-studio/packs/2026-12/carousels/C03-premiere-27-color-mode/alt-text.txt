@@ -1,4 +1,4 @@
-Slide 1: Cover: 'Lumetri panel retire ho gaya. Ab kya?' about Premiere 27 Color Mode.
+Slide 1: Dark cover: 'Lumetri panel retired. Now what?'. Color Mode is out of beta. What changed, and what's missing. A black and lime 3D colour-grading trackball dials sits bottom right.
 Slide 2: Diagram of a Premiere timeline in Color Mode with graded A-cam and B-cam clips; text says Lumetri panel retired but Lumetri effect remains.
 Slide 3: Before and after comparison: Premiere 26.x with Lumetri panel versus 27.0 with Color Mode workspace.
 Slide 4: List of what's missing: RGB curves, pen tablet sensitivity (user report), not a full Resolve replacement.

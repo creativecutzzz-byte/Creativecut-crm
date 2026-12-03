@@ -13,8 +13,8 @@
    "w": 1080,
    "h": 1350,
    "minCore": 44,
-   "minMeta": 24,
-   "fill": 83,
+   "minMeta": 26,
+   "fill": 54,
    "issues": [],
    "png_size": [
     1080,
@@ -27,7 +27,7 @@
    "h": 1350,
    "minCore": 30,
    "minMeta": 22,
-   "fill": 80,
+   "fill": 75,
    "issues": [],
    "png_size": [
     1080,
@@ -40,7 +40,7 @@
    "h": 1350,
    "minCore": 42,
    "minMeta": 20,
-   "fill": 90,
+   "fill": 85,
    "issues": [],
    "png_size": [
     1080,
@@ -52,8 +52,8 @@
    "w": 1080,
    "h": 1350,
    "minCore": 42,
-   "minMeta": 24,
-   "fill": 57,
+   "minMeta": 26,
+   "fill": 69,
    "issues": [],
    "png_size": [
     1080,
@@ -65,8 +65,8 @@
    "w": 1080,
    "h": 1350,
    "minCore": 34,
-   "minMeta": 22,
-   "fill": 66,
+   "minMeta": 26,
+   "fill": 62,
    "issues": [],
    "png_size": [
     1080,
@@ -78,8 +78,8 @@
    "w": 1080,
    "h": 1350,
    "minCore": 34,
-   "minMeta": 22,
-   "fill": 80,
+   "minMeta": 26,
+   "fill": 71,
    "issues": [],
    "png_size": [
     1080,
@@ -91,8 +91,8 @@
    "w": 1080,
    "h": 1350,
    "minCore": 36,
-   "minMeta": 24,
-   "fill": 74,
+   "minMeta": 26,
+   "fill": 71,
    "issues": [],
    "png_size": [
     1080,

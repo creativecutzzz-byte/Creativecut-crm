@@ -1,4 +1,4 @@
-Slide 1: Cover: '5 updates motion designers will use' for Blender 5.3.
+Slide 1: Dark cover: 'Blender 5.3: 5 updates you'll use'. Not all 100+ changes. Just the ones that save motion designers time. A black and lime 3D glowing particle sphere on a pedestal sits bottom right.
 Slide 2: Feature 1: native Gaussian splats import and render, used as a scanned backdrop for product shots.
 Slide 3: Feature 2: DLSS viewport denoiser for Cycles on NVIDIA GPUs.
 Slide 4: Features 3 to 5: Video Sequencer ripple editing with OpenTimelineIO, built-in Loop Tools, Vulkan default.

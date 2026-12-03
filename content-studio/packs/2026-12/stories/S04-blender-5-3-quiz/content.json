@@ -13,8 +13,15 @@
    "kicker": "Blender 5.3 quiz",
    "text": "What's <em>new</em> natively in Blender 5.3?",
    "body": "Take a guess. The answer is on the sticker, and in tomorrow's carousel.",
-   "size": 150,
-   "theme": ""
+   "size": 124,
+   "theme": "",
+   "hero": {
+    "src": "S04",
+    "w": 380,
+    "x": 350,
+    "y": 290
+   },
+   "pt": 432
   }
  ],
  "sticker": {
@@ -27,14 +34,14 @@
   ],
   "placement": {
    "x": 140,
-   "y": 1100,
+   "y": 1250,
    "w": 800,
-   "h": 400
+   "h": 310
   }
  },
  "caption": "Story only. Add a quiz sticker in the dashed area (guide.png); mark 'Gaussian splats' as the correct answer.",
  "alt": [
-  "Dark story frame asking 'What's new natively in Blender 5.3?' with space for a three-option quiz sticker."
+  "Story frame with a black and lime 3D half-wireframe sphere at the top, then the question 'What's new natively in Blender 5.3?', with space for a quiz sticker below."
  ],
  "sources": [
   {

@@ -11,7 +11,16 @@
    "kicker": "AE 27 AI Assistant or any AI",
    "headline": "5 expressions to <em>ask AI</em> for",
    "size": 196,
-   "sub": "Plus a 4-step check so a broken expression never reaches a client project. Save this one."
+   "sub": "Plus a 4-step check before anything reaches a client project.",
+   "tw": 440,
+   "align": "start",
+   "pt": 40,
+   "hero": {
+    "src": "C09",
+    "w": 580,
+    "x": 460,
+    "y": 773
+   }
   },
   {
    "layout": "point",
@@ -86,16 +95,26 @@
   },
   {
    "layout": "cta",
-   "theme": "forest",
+   "theme": "",
    "kicker": "Next",
    "headline": "Which expression <em>breaks</em> on you?",
    "body": "Send it in the comments and I'll fix it in a follow-up post.",
-   "action": "Save + comment"
+   "action": "Save + comment",
+   "hero": {
+    "src": "CTA1",
+    "w": 900,
+    "x": 360,
+    "y": 960,
+    "decor": true,
+    "glow": false
+   },
+   "align": "start",
+   "pt": 40
   }
  ],
  "caption": "Asking AI to write After Effects expressions is normal now (AE 27 even ships an AI Assistant). These 5 earn their place:\n\n1. wiggle(2, 30): handheld shake\n2. loopOut(\"cycle\"): repeat keyframes\n3. valueAtTime(time - 0.1): follow with a delay\n4. linear(): map a slider to rotation\n5. Overshoot bounce\n\nBefore pasting, run the 4-step check: line-by-line explanation, error bar, scrub extreme frames, rename-a-layer test.\n\nStandard AE expression syntax, but always test in your own comp.\n\nWhich expression breaks on you? 👇\n\n#aftereffects #expressions #motiondesign #motiongraphics #aetips #creativecut",
  "alt": [
-  "Cover: '5 expressions to ask AI for' with a 4-step check, for After Effects.",
+  "Dark cover: '5 expressions to ask AI for'. Plus a 4-step check before anything reaches a client project. A black and lime 3D curly braces with a bouncing ball sits bottom right.",
   "Code card: wiggle(2, 30) for a hand-held shake and loopOut('cycle') to repeat keyframes, with an example prompt.",
   "Code card: valueAtTime(time - 0.1) on the Leader layer's position to follow with a delay for cascades.",
   "Code card: linear() mapping a 0 to 100 slider control to 0 to 360 degrees rotation.",

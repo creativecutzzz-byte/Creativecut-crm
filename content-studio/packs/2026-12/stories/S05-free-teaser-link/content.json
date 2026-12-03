@@ -12,9 +12,16 @@
    "layout": "quote",
    "kicker": "For SaaS & AI teams",
    "text": "Shipped a feature this month?",
-   "body": "We'll animate one of your product screens into a 15-second motion teaser. Free, and yours to keep.",
-   "size": 150,
-   "theme": "forest"
+   "body": "We'll turn one product screen into a free 15-second teaser.",
+   "size": 124,
+   "theme": "forest",
+   "hero": {
+    "src": "S05",
+    "w": 330,
+    "x": 375,
+    "y": 290
+   },
+   "pt": 454
   }
  ],
  "sticker": {
@@ -23,14 +30,14 @@
   "link": "https://creativecut.in",
   "placement": {
    "x": 240,
-   "y": 1220,
+   "y": 1250,
    "w": 600,
-   "h": 160
+   "h": 310
   }
  },
  "caption": "Story only. Add a link sticker in the dashed area (guide.png) pointing to the teaser landing page.",
  "alt": [
-  "Dark green story frame: 'Shipped a feature this month?' offering a free 15-second motion teaser, with space for a link sticker."
+  "Story frame with a black and lime 3D film clapperboard at the top, then the question 'Shipped a feature this month?', with space for a link sticker below."
  ],
  "sources": [
   {

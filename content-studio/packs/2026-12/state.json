@@ -7,187 +7,187 @@
    "format": "carousel",
    "market": "IN",
    "qa": "PASS",
-   "hash": "ee3bb52db5329e03",
+   "hash": "75f2c1f3bc530f32",
    "blocking": [],
-   "built": "2026-12-03T08:29:45+00:00"
+   "built": "2026-12-03T10:13:18+00:00"
   },
   "C02": {
    "dir": "carousels/C02-after-effects-27-updates",
    "format": "carousel",
    "market": "IN",
    "qa": "PASS",
-   "hash": "24e0cdedaf26abdd",
+   "hash": "6051515b16c65f64",
    "blocking": [],
-   "built": "2026-12-03T08:29:46+00:00"
+   "built": "2026-12-03T10:12:45+00:00"
   },
   "C03": {
    "dir": "carousels/C03-premiere-27-color-mode",
    "format": "carousel",
    "market": "IN",
    "qa": "PASS",
-   "hash": "6899641fc33e7f85",
+   "hash": "46805d12a2326125",
    "blocking": [],
-   "built": "2026-12-03T08:29:48+00:00"
+   "built": "2026-12-03T10:12:46+00:00"
   },
   "C04": {
    "dir": "carousels/C04-mcp-safety-checklist",
    "format": "carousel",
    "market": "US",
    "qa": "PASS",
-   "hash": "673eb8e93de91a2e",
+   "hash": "cfdf0d8d088b7952",
    "blocking": [],
-   "built": "2026-12-03T08:29:49+00:00"
+   "built": "2026-12-03T10:12:47+00:00"
   },
   "C05": {
    "dir": "carousels/C05-blender-5-3-motion-designers",
    "format": "carousel",
    "market": "US",
    "qa": "PASS",
-   "hash": "4c511db80a33f851",
+   "hash": "bd9d58ddf3759f17",
    "blocking": [],
-   "built": "2026-12-03T08:29:51+00:00"
+   "built": "2026-12-03T10:12:49+00:00"
   },
   "C06": {
    "dir": "carousels/C06-ai-slop-vs-ai-assisted",
    "format": "carousel",
    "market": "US",
    "qa": "PASS",
-   "hash": "0bbd8c7d3b91acb7",
+   "hash": "e57852db58c04eaf",
    "blocking": [],
-   "built": "2026-12-03T08:29:52+00:00"
+   "built": "2026-12-03T10:12:50+00:00"
   },
   "C07": {
    "dir": "carousels/C07-built-by-ai-pipeline-bts",
    "format": "carousel",
    "market": "IN",
    "qa": "PASS",
-   "hash": "3dea9394b09d08cc",
+   "hash": "fdaa74b7b6892962",
    "blocking": [],
-   "built": "2026-12-03T08:29:54+00:00"
+   "built": "2026-12-03T10:13:49+00:00"
   },
   "C08": {
    "dir": "carousels/C08-screenshot-to-launch-video",
    "format": "carousel",
    "market": "US",
    "qa": "PASS",
-   "hash": "6eaf199f0003f636",
+   "hash": "007207f759977bb1",
    "blocking": [],
-   "built": "2026-12-03T08:29:55+00:00"
+   "built": "2026-12-03T10:12:53+00:00"
   },
   "C09": {
    "dir": "carousels/C09-ae-expressions-ask-ai",
    "format": "carousel",
    "market": "US",
    "qa": "PASS",
-   "hash": "f304a7e77df0854e",
+   "hash": "056657e627061402",
    "blocking": [],
-   "built": "2026-12-03T08:29:56+00:00"
+   "built": "2026-12-03T10:12:54+00:00"
   },
   "C10": {
    "dir": "carousels/C10-creative-captions-bts",
    "format": "carousel",
    "market": "IN",
    "qa": "PASS",
-   "hash": "4b3e68dcd1b71038",
+   "hash": "67be895a7864d079",
    "blocking": [],
-   "built": "2026-12-03T08:29:58+00:00"
+   "built": "2026-12-03T10:12:56+00:00"
   },
   "P01": {
    "dir": "static/P01-ai-3-question-rule",
    "format": "static",
    "market": "US",
    "qa": "PASS",
-   "hash": "88d23e25ae31f9bd",
+   "hash": "af6e580a7416aea7",
    "blocking": [],
-   "built": "2026-12-03T08:29:58+00:00"
+   "built": "2026-12-03T10:13:18+00:00"
   },
   "P02": {
    "dir": "static/P02-ai-cant-find-the-story",
    "format": "static",
    "market": "US",
    "qa": "PASS",
-   "hash": "e5cfa6f42983c53e",
+   "hash": "2d74a1ae610353c9",
    "blocking": [],
-   "built": "2026-12-03T08:30:47+00:00"
+   "built": "2026-12-03T10:13:19+00:00"
   },
   "P03": {
    "dir": "static/P03-106x-claude-blender-stat",
    "format": "static",
    "market": "US",
    "qa": "PASS",
-   "hash": "728094b352ff9356",
+   "hash": "a1076c654a20b955",
    "blocking": [],
-   "built": "2026-12-03T08:30:00+00:00"
+   "built": "2026-12-03T10:13:20+00:00"
   },
   "P04": {
    "dir": "static/P04-premiere-live-ripple-off",
    "format": "static",
    "market": "IN",
    "qa": "PASS",
-   "hash": "ae586cfd31c3e2f8",
+   "hash": "97629468c8e9c753",
    "blocking": [],
-   "built": "2026-12-03T08:30:01+00:00"
+   "built": "2026-12-03T10:13:20+00:00"
   },
   "P05": {
    "dir": "static/P05-43-projects-proof",
    "format": "static",
    "market": "US",
    "qa": "PASS",
-   "hash": "4d3c43f689f7d66c",
+   "hash": "cceb2168aa2a7a4f",
    "blocking": [],
-   "built": "2026-12-03T08:30:01+00:00"
+   "built": "2026-12-03T10:13:21+00:00"
   },
   "S01": {
    "dir": "stories/S01-guess-poll",
    "format": "story",
    "market": "IN",
    "qa": "PASS",
-   "hash": "9de1fdb26ac46217",
+   "hash": "7ead476a073212db",
    "blocking": [],
-   "built": "2026-12-03T08:30:03+00:00"
+   "built": "2026-12-03T10:12:17+00:00"
   },
   "S02": {
    "dir": "stories/S02-color-mode-question",
    "format": "story",
    "market": "IN",
    "qa": "PASS",
-   "hash": "c030c02f334bccf4",
+   "hash": "f2586efe8bc6cdf7",
    "blocking": [],
-   "built": "2026-12-03T08:30:04+00:00"
+   "built": "2026-12-03T10:12:18+00:00"
   },
   "S03": {
    "dir": "stories/S03-ae-ai-assistant-poll",
    "format": "story",
    "market": "IN",
    "qa": "PASS",
-   "hash": "9d57ae0676edb68d",
+   "hash": "2350ad724defbfa8",
    "blocking": [],
-   "built": "2026-12-03T08:30:05+00:00"
+   "built": "2026-12-03T10:12:19+00:00"
   },
   "S04": {
    "dir": "stories/S04-blender-5-3-quiz",
    "format": "story",
    "market": "US",
    "qa": "PASS",
-   "hash": "22a551de9852f5b9",
+   "hash": "2cc3c27e9f71636e",
    "blocking": [],
-   "built": "2026-12-03T08:30:07+00:00"
+   "built": "2026-12-03T10:12:21+00:00"
   },
   "S05": {
    "dir": "stories/S05-free-teaser-link",
    "format": "story",
    "market": "US",
    "qa": "PASS",
-   "hash": "4ba5706d1ed00702",
+   "hash": "dfbb86493a45ce5a",
    "blocking": [],
-   "built": "2026-12-03T08:30:08+00:00"
+   "built": "2026-12-03T10:12:22+00:00"
   }
  },
  "created": "2026-12-03T08:29:43+00:00",
- "updated": "2026-12-03T08:30:49+00:00",
+ "updated": "2026-12-03T10:13:51+00:00",
  "export": {
   "zip": "exports/creative-cut-2026-12-content-pack.zip",
-  "at": "2026-12-03T08:30:49+00:00",
+  "at": "2026-12-03T10:13:51+00:00",
   "items": 20
  }
 }

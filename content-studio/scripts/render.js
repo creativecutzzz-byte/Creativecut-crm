@@ -11,6 +11,7 @@ const path = require('path');
   const page = await browser.newPage({ viewport: { width: 1200, height: 2000 }, deviceScaleFactor: scale });
   await page.goto('file://' + path.resolve(html));
   await page.evaluate(() => document.fonts.ready);
+  await page.evaluate(() => Promise.all(['80px Bebas', '400 40px Satoshi', '500 40px Satoshi', '700 40px Satoshi', '24px "JetBrains Mono"'].map(f => document.fonts.load(f))));
   const fonts = await page.evaluate(() => ({
     bebas: document.fonts.check('80px Bebas'), satoshi: document.fonts.check('700 40px Satoshi'),
     mono: document.fonts.check('24px "JetBrains Mono"') }));
@@ -24,6 +25,7 @@ const path = require('path');
       if (foot.bottom > R.bottom + 1) issues.push(`overflow: content pushes footer ${Math.round(foot.bottom - R.bottom)}px past slide bottom`);
       const walker = document.createTreeWalker(s, NodeFilter.SHOW_TEXT);
       let minCore = 999, minMeta = 999;
+      const heroes = [...s.querySelectorAll(':scope > .hero:not(.decor)')].map(h => { const b = h.getBoundingClientRect(), ix = b.width*.08, iy = b.height*.08; return {l:b.left+ix, r:b.right-ix, t:b.top+iy, b:b.bottom-iy}; });
       const sz = s.dataset.sz ? s.dataset.sz.split(',').map(Number) : null;
       while (walker.nextNode()) {
         const t = walker.currentNode; if (!t.textContent.trim()) continue;
@@ -36,6 +38,7 @@ const path = require('path');
         for (const r of range.getClientRects()) {
           if (r.right > R.right - 40 + 1 || r.left < R.left + 40 - 1) issues.push(`text outside side margin: "${t.textContent.trim().slice(0, 40)}"`);
           if (sz && r.right > R.left + sz[0] && r.left < R.left + sz[0] + sz[2] && r.bottom > R.top + sz[1] && r.top < R.top + sz[1] + sz[3]) issues.push(`text collides with sticker zone: "${t.textContent.trim().slice(0, 40)}"`);
+          for (const h of heroes) if (r.right > h.l && r.left < h.r && r.bottom > h.t && r.top < h.b) issues.push(`text overlaps hero image: "${t.textContent.trim().slice(0, 40)}"`);
           if (story && !e.closest('.foot') && (r.top < R.top + 250 || r.bottom > R.bottom - 340)) issues.push(`story text in IG UI zone: "${t.textContent.trim().slice(0, 40)}"`);
         }
       }
