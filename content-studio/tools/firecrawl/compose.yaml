@@ -1,0 +1,61 @@
+name: firecrawl-local
+# Host-network variant of firecrawl v2.11.890 docker-compose.yaml for this sandbox:
+# containers must reach the agent proxy on 127.0.0.1 and trust its CA. FoundationDB (optional backend) omitted.
+x-proxy: &proxy
+  PROXY_SERVER: http://127.0.0.1:39605
+  HTTPS_PROXY: http://127.0.0.1:39605
+  HTTP_PROXY: http://127.0.0.1:39605
+  NO_PROXY: localhost,127.0.0.1
+  NODE_EXTRA_CA_CERTS: /ca.crt
+  SSL_CERT_FILE: /ca.crt
+services:
+  playwright-service:
+    image: ghcr.io/firecrawl/playwright-service@sha256:227ce3d8059173925a5a0697c63a1e947662cca934a609151651f578774edd5d
+    network_mode: host
+    environment: { <<: *proxy, PORT: 3000, MAX_CONCURRENT_PAGES: 5, BLOCK_MEDIA: "true" }
+    volumes: [ "./ca.crt:/ca.crt:ro" ]
+    tmpfs: [ "/tmp/.cache:noexec,nosuid,size=1g" ]
+  api:
+    image: ghcr.io/firecrawl/firecrawl:2.11.890@sha256:e5fb1f12d40f133c1fa284fe38eff31f055e116773ad2dee1a6c042fa2793ca1
+    network_mode: host
+    environment:
+      <<: *proxy
+      REDIS_URL: redis://127.0.0.1:6379
+      REDIS_RATE_LIMIT_URL: redis://127.0.0.1:6379
+      PLAYWRIGHT_MICROSERVICE_URL: http://127.0.0.1:3000/scrape
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+      POSTGRES_DB: postgres
+      POSTGRES_HOST: 127.0.0.1
+      POSTGRES_PORT: 5432
+      NUM_WORKERS_PER_QUEUE: 4
+      CRAWL_CONCURRENT_REQUESTS: 5
+      MAX_CONCURRENT_JOBS: 3
+      BROWSER_POOL_SIZE: 3
+      USE_DB_AUTHENTICATION: "false"
+      HOST: 127.0.0.1
+      PORT: 3002
+      WORKER_PORT: 3005
+      NUQ_RABBITMQ_URL: amqp://127.0.0.1:5672
+      HARNESS_STARTUP_TIMEOUT_MS: 120000
+      ENV: local
+    volumes: [ "./ca.crt:/ca.crt:ro" ]
+    command: node dist/src/harness.js --start-docker
+    depends_on:
+      redis: { condition: service_started }
+      playwright-service: { condition: service_started }
+      rabbitmq: { condition: service_healthy }
+      nuq-postgres: { condition: service_healthy }
+  redis:
+    image: redis:alpine@sha256:5af80107c1eeecb484a2269b80a26d12bfa6521787da4663bd9f19f60a163483
+    network_mode: host
+    command: redis-server --bind 127.0.0.1
+  rabbitmq:
+    image: rabbitmq:3-management@sha256:e582c0bc7766f3342496d8485efb5a1df782b5ce3886ad017e2eaae442311f69
+    network_mode: host
+    healthcheck: { test: ["CMD", "rabbitmq-diagnostics", "-q", "check_running"], interval: 5s, timeout: 5s, retries: 20, start_period: 10s }
+  nuq-postgres:
+    image: ghcr.io/firecrawl/nuq-postgres@sha256:ee267d9b736b15939c8306029d138ec98b38896bcdfb62f7aaa54f5118b61426
+    network_mode: host
+    environment: { POSTGRES_USER: postgres, POSTGRES_PASSWORD: postgres, POSTGRES_DB: postgres }
+    healthcheck: { test: ["CMD-SHELL", "pg_isready -U postgres -d postgres"], interval: 5s, timeout: 5s, retries: 20, start_period: 5s }
