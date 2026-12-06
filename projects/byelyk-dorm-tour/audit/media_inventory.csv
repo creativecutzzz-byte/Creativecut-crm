@@ -1,0 +1,20 @@
+clip,status,width,height,codec,pix_fmt,fps,fps_float,duration_s,frames,audio_codec,audio_ch,audio_sr,peak_dbfs,rms_dbfs,has_speech,transcript,start_tc,tc_fps,capture_fps,gamma,gamut,camera
+C7752,present,3840,2160,hevc,yuv422p10le,24000/1001,23.976,7.508,180,pcm_s16be,2,48000,-7.3,-33.7,False,,13:35:13:20,24,23.98p,s-log3-cine,s-gamut3-cine,ZV-E1
+C7753,present,3840,2160,hevc,yuv422p10le,24000/1001,23.976,9.009,216,pcm_s16be,2,48000,-13.9,-32.0,False,,13:35:21:08,24,23.98p,s-log3-cine,s-gamut3-cine,ZV-E1
+C7754,present,3840,2160,hevc,yuv422p10le,24000/1001,23.976,8.008,192,pcm_s16be,2,48000,-9.1,-34.1,False,,13:35:30:08,24,23.98p,s-log3-cine,s-gamut3-cine,ZV-E1
+C7748,MISSING (not downloaded / not on disk),,,,,,,,,,,,,,,,,,,,,
+C7749,MISSING (not downloaded / not on disk),,,,,,,,,,,,,,,,,,,,,
+C7750,MISSING (not downloaded / not on disk),,,,,,,,,,,,,,,,,,,,,
+C7751,MISSING (not downloaded / not on disk),,,,,,,,,,,,,,,,,,,,,
+C7755,MISSING (not downloaded / not on disk),,,,,,,,,,,,,,,,,,,,,
+C7756,MISSING (not downloaded / not on disk),,,,,,,,,,,,,,,,,,,,,
+C7757,MISSING (not downloaded / not on disk),,,,,,,,,,,,,,,,,,,,,
+C7758,MISSING (not downloaded / not on disk),,,,,,,,,,,,,,,,,,,,,
+C7759,MISSING (not downloaded / not on disk),,,,,,,,,,,,,,,,,,,,,
+C7760,MISSING (not downloaded / not on disk),,,,,,,,,,,,,,,,,,,,,
+C7761,MISSING (not downloaded / not on disk),,,,,,,,,,,,,,,,,,,,,
+C7762,MISSING (not downloaded / not on disk),,,,,,,,,,,,,,,,,,,,,
+C7763,MISSING (not downloaded / not on disk),,,,,,,,,,,,,,,,,,,,,
+C7764,MISSING (not downloaded / not on disk),,,,,,,,,,,,,,,,,,,,,
+C7765,MISSING (not downloaded / not on disk),,,,,,,,,,,,,,,,,,,,,
+C8259,MISSING (not downloaded / not on disk),,,,,,,,,,,,,,,,,,,,,
