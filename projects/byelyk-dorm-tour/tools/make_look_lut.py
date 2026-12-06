@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Creative look LUT applied AFTER the S-Log3->709 transform (display-referred in/out).
-Gentle S-curve, warm highlights / slightly cool shadows, -8% saturation, protected skin hue."""
+Gentle S-curve, warm highlights / slight green-cyan shadows, -8% saturation, protected skin hue."""
 import sys, numpy as np
 N = 33
 g = np.linspace(0, 1, N)
@@ -15,7 +15,7 @@ out = 0.02 + out * 0.975
 # split tone (weights by luma)
 hi = np.clip((luma - 0.55) / 0.45, 0, 1)[:, None]
 lo = np.clip((0.40 - luma) / 0.40, 0, 1)[:, None]
-out = out + hi * np.array([0.020, 0.008, -0.018]) + lo * np.array([-0.012, 0.000, 0.016])
+out = out + hi * np.array([0.020, 0.008, -0.018]) + lo * np.array([-0.014, 0.012, 0.004])
 # saturation -8%, but keep skin-ish hues (r>g>b) at -2% only
 y = (out @ np.array([0.2126, 0.7152, 0.0722]))[:, None]
 skin = ((rgb[:, 0] > rgb[:, 1]) & (rgb[:, 1] > rgb[:, 2])).astype(float)[:, None]
